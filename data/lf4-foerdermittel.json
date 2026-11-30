@@ -1,0 +1,56 @@
+{
+"id":"lf4-foerdermittel","fach":"Lernfeld 4","titel":"Fördermittel & Förderhilfsmittel","quelle":"Fördermittel für den innerbetrieblichen Transport",
+"karten":[
+{"v":"Definition: Fördermittel","r":"Fördermittel sind alle Transportmittel für den innerbetrieblichen Materialfluss."},
+{"v":"Definition: Förderhilfsmittel (FHM)","r":"Unter FHM werden alle Lademittel verstanden, die das Fördergut schützen und es lade-, transport- und lagerfähig machen."},
+{"v":"Welche Mittel werden zur Realisierung der Ziele im innerbetrieblichen Materialfluss eingesetzt?","r":"Förderhilfsmittel (FHM) und Fördermittel."},
+{"v":"In welche 3 Gruppen werden Förderhilfsmittel unterteilt?","r":"Paletten, formstabile Behälter, formlabile Packmittel."},
+{"v":"Welche Palettenarten gibt es?","r":"Einwegpaletten, Mehrwegpaletten, Gitterboxpaletten, Sonderpaletten."},
+{"v":"Beispiele für formstabile Behälter?","r":"Lagerkästen, Boxen, Tablare, Fässer, Kanister."},
+{"v":"Beispiele für formlabile Packmittel?","r":"Netze, Säcke, Beutel, Planen."},
+{"v":"In welche 2 Hauptgruppen werden Fördermittel unterteilt?","r":"Unstetige Fördermittel und stetige Fördermittel (Stetigförderer)."},
+{"v":"Welche 4 Gruppen unstetiger Fördermittel gibt es?","r":"Flurförderfahrzeuge, Hebezeuge, Regalförderzeuge, Aufzüge."},
+{"v":"Welche 3 Arten von Flurförderfahrzeugen gibt es? (mit Beispiel)","r":"Gleislose (z. B. Hubwagen, Stapler)\nGleisgebundene (z. B. Plattformwagen, Kipploren)\nSpurgeführte (z. B. fahrerlose Transportsysteme)"},
+{"v":"Beispiel für ein Hebezeug?","r":"Kran."},
+{"v":"Beispiel für ein Regalförderzeug?","r":"Regalbediengerät."},
+{"v":"Was ist typisch für Aufzüge?","r":"Sie arbeiten senkrecht (vertikal), mit begrenztem Volumen und begrenzter Tragfähigkeit."},
+{"v":"Welche 2 Arten stetiger Fördermittel gibt es?","r":"Flurfreie Stetigförderer (an der Decke) und flurgebundene Stetigförderer (am bzw. im Boden)."}
+],
+"fragen":[
+{"f":"Zu welcher Gruppe der Förderhilfsmittel gehört eine Gitterboxpalette?","a":["Paletten","Formstabile Behälter","Formlabile Packmittel","Flurförderfahrzeuge"],"k":0,"e":"Paletten: Einweg-, Mehrweg-, Gitterbox- und Sonderpaletten."},
+{"f":"Zu welcher Gruppe der Förderhilfsmittel gehört ein Kanister?","a":["Formstabile Behälter","Formlabile Packmittel","Paletten","Hebezeuge"],"k":0,"e":"Formstabil = behält seine Form: Lagerkästen, Boxen, Tablare, Fässer, Kanister."},
+{"f":"Zu welcher Gruppe der Förderhilfsmittel gehört ein Sack?","a":["Formlabile Packmittel","Formstabile Behälter","Paletten","Regalförderzeuge"],"k":0,"e":"Formlabil = nicht formfest: Netze, Säcke, Beutel, Planen."},
+{"f":"Ein Tablar ist ein …","a":["formstabiler Behälter","formlabiles Packmittel","Flurförderfahrzeug","Stetigförderer"],"k":0,"e":"Tablare gehören zu den formstabilen Behältern."},
+{"f":"Eine Plane gehört zu den …","a":["formlabilen Packmitteln","formstabilen Behältern","Paletten","Fördermitteln"],"k":0,"e":"Netze, Säcke, Beutel und Planen sind formlabil."},
+{"f":"Ein Gabelstapler ist ein …","a":["gleisloses Flurförderfahrzeug","gleisgebundenes Flurförderfahrzeug","spurgeführtes Flurförderfahrzeug","Hebezeug"],"k":0,"e":"Gleislos: Hubwagen und Stapler fahren frei ohne Schienen."},
+{"f":"Ein fahrerloses Transportsystem (FTS) ist ein …","a":["spurgeführtes Flurförderfahrzeug","gleisloses Flurförderfahrzeug","gleisgebundenes Flurförderfahrzeug","Regalförderzeug"],"k":0,"e":"FTS folgen einer vorgegebenen Spur."},
+{"f":"Plattformwagen und Kipploren sind …","a":["gleisgebundene Flurförderfahrzeuge","gleislose Flurförderfahrzeuge","spurgeführte Flurförderfahrzeuge","Stetigförderer"],"k":0,"e":"Sie fahren auf Gleisen."},
+{"f":"Ein Kran gehört zu den …","a":["Hebezeugen","Regalförderzeugen","Flurförderfahrzeugen","Stetigförderern"],"k":0,"e":"Hebezeuge, z. B. Kran."},
+{"f":"Ein Regalbediengerät gehört zu den …","a":["Regalförderzeugen","Hebezeugen","Aufzügen","Förderhilfsmitteln"],"k":0,"e":"Regalförderzeuge, z. B. Regalbediengerät."},
+{"f":"Welche Aussage über Förderhilfsmittel ist richtig?","a":["Sie schützen das Fördergut und machen es lade-, transport- und lagerfähig","Sie transportieren Güter selbstständig durch den Betrieb","Es sind immer Fahrzeuge","Sie werden nur im außerbetrieblichen Materialfluss genutzt"],"k":0,"e":"FHM sind Lademittel, die selbst nichts bewegen."},
+{"f":"Welches davon ist ein Fördermittel (kein Förderhilfsmittel)?","a":["Hubwagen","Europalette","Fass","Plane"],"k":0,"e":"Der Hubwagen transportiert. Palette, Fass und Plane sind Lademittel (FHM)."},
+{"f":"Was ist typisch für Aufzüge?","a":["Sie arbeiten vertikal mit begrenztem Volumen und Tragfähigkeit","Sie fahren waagerecht auf Schienen","Sie haben unbegrenzte Tragfähigkeit","Sie sind formlabile Packmittel"],"k":0,"e":"Aufzüge arbeiten senkrecht und sind in Volumen und Tragfähigkeit begrenzt."},
+{"f":"Fördermittel werden unterteilt in …","a":["unstetige und stetige Fördermittel","Paletten und Behälter","innerbetriebliche und außerbetriebliche","formstabile und formlabile"],"k":0,"e":"Unstetig (z. B. Stapler) und stetig (Stetigförderer)."}
+],
+"pruefung":[
+{"f":"Nenne die zwei Mittel, die zur Realisierung der Ziele im innerbetrieblichen Materialfluss eingesetzt werden.","n":2,"g":[["foerderhilfsmittel","fhm"],["foerdermittel"]],"l":"Förderhilfsmittel (FHM) und Fördermittel"},
+{"f":"Nenne die drei Gruppen der Förderhilfsmittel.","n":3,"g":[["palette"],["formstabil"],["formlabil"]],"l":"Paletten, formstabile Behälter, formlabile Packmittel"},
+{"f":"Nenne vier Palettenarten.","n":4,"g":[["einweg"],["mehrweg"],["gitterbox"],["sonder"],["europalette"]],"l":"Einwegpaletten, Mehrwegpaletten, Gitterboxpaletten, Sonderpaletten"},
+{"f":"Nenne vier formstabile Behälter.","n":4,"g":[["kasten","kaesten","kiste"],["box"],["tablar"],["fass","faesser"],["kanister"]],"l":"Lagerkästen, Boxen, Tablare, Fässer, Kanister"},
+{"f":"Nenne drei formlabile Packmittel.","n":3,"g":[["netz"],["sack","saecke"],["beutel"],["plane"]],"l":"Netze, Säcke, Beutel, Planen"},
+{"f":"Nenne die zwei Hauptgruppen der Fördermittel.","n":2,"g":[["unstetig"],["stetig"]],"l":"Unstetige und stetige Fördermittel"},
+{"f":"Nenne die vier Gruppen der unstetigen Fördermittel.","n":4,"g":[["flurfoerder"],["hebezeug"],["regalfoerder","regalbedien"],["aufzug","aufzuege"]],"l":"Flurförderfahrzeuge, Hebezeuge, Regalförderzeuge, Aufzüge"},
+{"f":"Nenne die drei Arten von Flurförderfahrzeugen.","n":3,"g":[["gleislos"],["gleisgebunden"],["spurgefuehrt"]],"l":"Gleislose, gleisgebundene, spurgeführte"},
+{"f":"Nenne zwei Beispiele für gleislose Flurförderfahrzeuge.","n":2,"g":[["stapler"],["hubwagen"]],"l":"Hubwagen, Stapler"},
+{"f":"Nenne ein Beispiel für ein spurgeführtes Flurförderfahrzeug.","n":1,"g":[["fahrerlos","fts"]],"l":"Fahrerloses Transportsystem (FTS)"},
+{"f":"Nenne ein Beispiel für ein Hebezeug.","n":1,"g":[["kran"]],"l":"Kran"},
+{"f":"Nenne ein Beispiel für ein Regalförderzeug.","n":1,"g":[["regalbedien","rbg"]],"l":"Regalbediengerät"},
+{"f":"Definiere den Begriff Förderhilfsmittel.","t":"b","p":2,"l":"Unter FHM werden alle Lademittel verstanden, die das Fördergut schützen und es lade-, transport- und lagerfähig machen."}
+],
+"frei":[
+{"f":"Erkläre den Unterschied zwischen Fördermitteln und Förderhilfsmitteln. Nenne je zwei Beispiele.","l":"Fördermittel sind Transportmittel, die Güter bewegen (z. B. Stapler, Kran). Förderhilfsmittel sind Lademittel, die das Gut schützen und lade-, transport- und lagerfähig machen (z. B. Palette, Kanister)."},
+{"f":"Ordne zu: Fass, Netz, Einwegpalette, Box, Beutel.","l":"Paletten: Einwegpalette. Formstabile Behälter: Fass, Box. Formlabile Packmittel: Netz, Beutel."},
+{"f":"Nenne die vier Gruppen der unstetigen Fördermittel mit je einem Beispiel.","l":"Flurförderfahrzeuge (Stapler), Hebezeuge (Kran), Regalförderzeuge (Regalbediengerät), Aufzüge."},
+{"f":"Nenne die drei Arten von Flurförderfahrzeugen mit Beispielen.","l":"Gleislos: Hubwagen, Stapler. Gleisgebunden: Plattformwagen, Kipploren. Spurgeführt: fahrerlose Transportsysteme."}
+]
+}

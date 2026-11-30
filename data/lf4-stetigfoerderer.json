@@ -1,0 +1,50 @@
+{
+"id":"lf4-stetigfoerderer","fach":"Lernfeld 4","titel":"Stetigförderer","quelle":"Arbeitsblatt Stetigförderer (23.11.)",
+"karten":[
+{"v":"Was machen flurfreie Stetigförderer?","r":"Sie befördern das Gut an einer Deckenschiene."},
+{"v":"Beispiele für flurfreie Stetigförderer?","r":"Kreiskettenförderer, Power-and-Free-Förderer, Elektrohängebahn."},
+{"v":"Was machen flurgebundene Stetigförderer?","r":"Sie befördern das Gut am Boden bzw. im Boden."},
+{"v":"Beispiele für flurgebundene Stetigförderer?","r":"Unterflurschleppkettenförderer, Rollenbahnen / Röllchenbahnen, Kettenförderer, Gurtförderer."},
+{"v":"Wie arbeiten Stetigförderer? (3 Punkte)","r":"1. Sie haben einen linienförmigen, gleichbleibenden Förderweg.\n2. Sie transportieren die Güter ständig oder taktweise.\n3. Das Fördergut kann manuell oder automatisch auf den sich bewegenden Stetigförderer gelegt bzw. entnommen werden."},
+{"v":"Wann sind Stetigförderer geeignet?","r":"Wenn große Stückzahlen befördert werden müssen (Massenfertigung)."},
+{"v":"Vorteile von Stetigförderern (5)","r":"Dauernde Beförderungsbereitschaft, niedriger Personalbedarf, hohe Automation, keine Leerfahrten, relativ niedrige Betriebskosten."},
+{"v":"Nachteile von Stetigförderern (6)","r":"Hohe Investitionskosten bei Automatisierung, ortsgebunden, wenig flexibel, erst bei großer Auslastung wirtschaftlich, nur für bestimmtes Fördergut geeignet, Stillstand des Materialflusses bei Ausfall."},
+{"v":"Welche Stetigförderer waren auf dem Bilder-Arbeitsblatt (Seite 1)?","r":"Kettenförderer, Rollenbahn, Unterflurschleppkettenförderer, Röllchenbahn, Gurtförderer, Becherwerk."},
+{"v":"Woran erkennt man einen Power-and-Free-Förderer?","r":"Flurfrei an der Decke: Eine umlaufende Kette (Power Chain) zieht Laufwagen (Trolleys), die an Stoppstationen angehalten und wieder mitgenommen werden können."}
+],
+"fragen":[
+{"f":"Eine Elektrohängebahn ist ein …","a":["flurfreier Stetigförderer","flurgebundener Stetigförderer","gleisloses Flurförderfahrzeug","Hebezeug"],"k":0,"e":"Sie hängt an einer Deckenschiene."},
+{"f":"Ein Gurtförderer ist ein …","a":["flurgebundener Stetigförderer","flurfreier Stetigförderer","Regalförderzeug","Förderhilfsmittel"],"k":0,"e":"Er fördert am Boden."},
+{"f":"Ein Unterflurschleppkettenförderer ist ein …","a":["flurgebundener Stetigförderer","flurfreier Stetigförderer","spurgeführtes Flurförderfahrzeug","Aufzug"],"k":0,"e":"Die Kette läuft im Boden, deshalb flurgebunden."},
+{"f":"Ein Power-and-Free-Förderer ist ein …","a":["flurfreier Stetigförderer","flurgebundener Stetigförderer","gleisgebundenes Flurförderfahrzeug","Hebezeug"],"k":0,"e":"Er läuft an der Decke."},
+{"f":"Ein Kreiskettenförderer ist ein …","a":["flurfreier Stetigförderer","flurgebundener Stetigförderer","Regalförderzeug","formstabiler Behälter"],"k":0,"e":"Kreiskettenförderer laufen an einer Deckenschiene."},
+{"f":"Rollenbahnen und Röllchenbahnen sind …","a":["flurgebundene Stetigförderer","flurfreie Stetigförderer","Hebezeuge","Förderhilfsmittel"],"k":0,"e":"Sie stehen am Boden."},
+{"f":"Welche Anlage ist ein Stetigförderer?","a":["Becherwerk","Gabelstapler","Kran","Hubwagen"],"k":0,"e":"Stapler und Hubwagen sind Flurförderfahrzeuge, der Kran ist ein Hebezeug."},
+{"f":"Wann sind Stetigförderer vorteilhaft?","a":["Wenn große Stückzahlen befördert werden müssen (Massenfertigung)","Bei Einzelstücken mit ständig wechselnder Größe","Wenn sich die Förderwege häufig ändern","Nur im außerbetrieblichen Materialfluss"],"k":0,"e":"Sie lohnen sich erst bei großer Auslastung."},
+{"f":"Welcher ist ein VORTEIL von Stetigförderern?","a":["Keine Leerfahrten","Hohe Flexibilität","Niedrige Investitionskosten bei Automatisierung","Für jedes Fördergut geeignet"],"k":0,"e":"Weitere Vorteile: dauernde Beförderungsbereitschaft, niedriger Personalbedarf, hohe Automation, relativ niedrige Betriebskosten."},
+{"f":"Welcher ist ein NACHTEIL von Stetigförderern?","a":["Stillstand des Materialflusses bei Ausfall","Hoher Personalbedarf","Viele Leerfahrten","Hohe Betriebskosten"],"k":0,"e":"Fällt die Anlage aus, steht der ganze Materialfluss."},
+{"f":"Wie ist der Förderweg eines Stetigförderers?","a":["Linienförmig und gleichbleibend","Frei wählbar","Ändert sich mit jedem Auftrag","Nur senkrecht"],"k":0,"e":"Deshalb sind sie auch ortsgebunden und wenig flexibel."},
+{"f":"Wie transportieren Stetigförderer die Güter?","a":["Ständig oder taktweise","Nur auf Abruf mit einem Fahrer","Nur einmal pro Schicht","Nur nachts"],"k":0,"e":"Sie laufen dauernd oder im Takt."},
+{"f":"Warum gelten Stetigförderer als „wenig flexibel“?","a":["Sie sind ortsgebunden und haben einen festen Förderweg","Sie brauchen viel Personal","Sie machen viele Leerfahrten","Sie können nur Paletten transportieren"],"k":0,"e":"Der Förderweg ist fest eingebaut."},
+{"f":"Wie kommt das Fördergut auf den Stetigförderer?","a":["Manuell oder automatisch, während er sich bewegt","Nur mit einem Kran","Nur wenn die Anlage stillsteht","Nur automatisch"],"k":0,"e":"Auflegen und Entnehmen geht manuell oder automatisch."}
+],
+"pruefung":[
+{"f":"Nenne die zwei Arten von Stetigförderern.","n":2,"g":[["flurfrei"],["flurgebunden"]],"l":"Flurfreie und flurgebundene Stetigförderer"},
+{"f":"Nenne drei flurfreie Stetigförderer.","n":3,"g":[["kreiskette"],["power"],["elektrohaenge","ehb"]],"l":"Kreiskettenförderer, Power-and-Free-Förderer, Elektrohängebahn"},
+{"f":"Nenne drei flurgebundene Stetigförderer.","n":3,"g":[["unterflur"],["rollenbahn","roellchen","rollbahn"],["kettenfoerder"],["gurt","band"],["becherwerk"]],"l":"Unterflurschleppkettenförderer, Rollen-/Röllchenbahn, Kettenförderer, Gurtförderer"},
+{"f":"Nenne drei Vorteile von Stetigförderern.","n":3,"g":[["bereitschaft","dauernd"],["personal"],["automation","automatisch"],["leerfahrt"],["betriebskosten"]],"l":"Dauernde Beförderungsbereitschaft, niedriger Personalbedarf, hohe Automation, keine Leerfahrten, relativ niedrige Betriebskosten"},
+{"f":"Nenne drei Nachteile von Stetigförderern.","n":3,"g":[["investition","anschaffung"],["ortsgebunden","ortsfest"],["flexib"],["auslastung"],["bestimmt","foerdergut"],["stillstand","ausfall"]],"l":"Hohe Investitionskosten, ortsgebunden, wenig flexibel, erst bei großer Auslastung wirtschaftlich, nur für bestimmtes Fördergut, Stillstand bei Ausfall"},
+{"f":"Nenne, wann Stetigförderer besonders geeignet sind.","n":1,"g":[["stueckzahl","massenfertigung","massenproduktion","grosse menge"]],"l":"Wenn große Stückzahlen befördert werden müssen (Massenfertigung)"},
+{"f":"Nenne, wo flurfreie Stetigförderer das Gut befördern.","n":1,"g":[["decke"]],"l":"An einer Deckenschiene"},
+{"f":"Nenne, wo flurgebundene Stetigförderer das Gut befördern.","n":1,"g":[["boden"]],"l":"Am Boden bzw. im Boden"},
+{"f":"Nenne die zwei Arten, wie Stetigförderer Güter transportieren.","n":2,"g":[["staendig","dauernd","kontinuierlich"],["takt"]],"l":"Ständig oder taktweise"},
+{"f":"Nenne den Stetigförderer, bei dem Laufwagen an Stoppstationen angehalten werden können.","n":1,"g":[["power"]],"l":"Power-and-Free-Förderer"},
+{"f":"Beschreibe die Arbeitsweise von Stetigförderern.","t":"b","p":3,"l":"1. Linienförmiger, gleichbleibender Förderweg. 2. Transport ständig oder taktweise. 3. Fördergut wird manuell oder automatisch aufgelegt bzw. entnommen."}
+],
+"frei":[
+{"f":"Nenne je drei Vor- und Nachteile von Stetigförderern.","l":"Vorteile z. B.: dauernde Beförderungsbereitschaft, niedriger Personalbedarf, keine Leerfahrten (auch: hohe Automation, relativ niedrige Betriebskosten). Nachteile z. B.: hohe Investitionskosten bei Automatisierung, wenig flexibel, Stillstand des Materialflusses bei Ausfall (auch: ortsgebunden, erst bei großer Auslastung wirtschaftlich, nur für bestimmtes Fördergut)."},
+{"f":"Erkläre den Unterschied zwischen flurfreien und flurgebundenen Stetigförderern. Nenne je zwei Beispiele.","l":"Flurfrei: befördern das Gut an einer Deckenschiene, z. B. Elektrohängebahn, Kreiskettenförderer. Flurgebunden: befördern das Gut am bzw. im Boden, z. B. Gurtförderer, Rollenbahn."},
+{"f":"Beschreibe die Arbeitsweise von Stetigförderern.","l":"Linienförmiger, gleichbleibender Förderweg. Transport ständig oder taktweise. Fördergut wird manuell oder automatisch aufgelegt bzw. entnommen."},
+{"f":"Ein Betrieb stellt Einzelanfertigungen in wechselnden Größen her. Ist ein Stetigförderer sinnvoll? Begründe.","l":"Eher nicht: Stetigförderer lohnen sich bei großen Stückzahlen (Massenfertigung), sind erst bei großer Auslastung wirtschaftlich, wenig flexibel und nur für bestimmtes Fördergut geeignet."}
+]
+}

@@ -1,0 +1,52 @@
+{
+"id":"lf4-materialfluss","fach":"Lernfeld 4","titel":"Materialfluss & Informationsfluss","quelle":"Güter im Betrieb transportieren (S. 178–181)",
+"karten":[
+{"v":"Was ist der innerbetriebliche Materialfluss?","r":"Er dient der Beförderung von Gütern innerhalb des Betriebes (z. B. mit Schienen, Gabelstaplern, Schleppern und Fließbändern)."},
+{"v":"Nenne Beispiele für innerbetrieblichen Materialfluss.","r":"Zwischen Lager und Produktion, zwischen Lagerplatz und Verpackung, von Arbeitsplatz zu Arbeitsplatz."},
+{"v":"Was ist der außerbetriebliche Materialfluss?","r":"Er dient der Beförderung von Gütern außerhalb des Betriebes (per Straße, Schiene, Wasser etc.), z. B. zwischen dem Standort und anderen Ländern oder im eigenen Land."},
+{"v":"Wovon hängt die Gestaltung des innerbetrieblichen Materialflusses ab?","r":"Von den zu befördernden Gütern, vom Förderweg, von der Förderzeit und von den Förderkosten."},
+{"v":"Nenne die 5 Ziele des Materialflusses.","r":"1. Verkürzung der Durchlaufzeit\n2. Verminderung des Ausschusses\n3. Verbesserung der Arbeitsbedingungen\n4. Einsparung der Kosten\n5. Vermeidung von Energieverschwendung und Umweltbelastung"},
+{"v":"Wie hängen Materialfluss und Informationsfluss zusammen?","r":"Zu einem Materialfluss gehört stets ein Informationsfluss. Ohne Informationsfluss ist kein reibungsloser Materialfluss möglich."},
+{"v":"Auf welchen Wegen können Informationen weitergegeben werden?","r":"Mündlich, schriftlich oder elektronisch."},
+{"v":"Welche 4 Arten von Informationsfluss gibt es?","r":"Vorausgehender, begleitender, nachfolgender und entgegenlaufender Informationsfluss."},
+{"v":"Vorausgehender Informationsfluss – Beispiele?","r":"Produktion fordert telefonisch Teile im Lager an. Einkauf bestellt Ware im Internet. Staplerfahrer erhalten über das Terminal am Stapler Einlagerungsaufträge."},
+{"v":"Begleitender Informationsfluss – Beispiele?","r":"Barcode auf der Verpackung, RFID-Code auf der Palette, Warenbegleitscheine bei LKW- und Staplerfahrten."},
+{"v":"Nachfolgender Informationsfluss – Beispiele?","r":"Lieferanten senden die Rechnung an Kunden. Kommissionierer verbuchen Warenentnahmen auf Lagerfachkarten bzw. im Warenwirtschaftssystem."},
+{"v":"Entgegenlaufender Informationsfluss – Beispiele?","r":"Kunde reklamiert per Mail eine mangelhafte Lieferung. Kunde fragt per Internet den Verbleib einer Sendung ab."}
+],
+"fragen":[
+{"f":"Ein Barcode auf der Verpackung ist welche Art von Informationsfluss?","a":["Begleitend","Vorausgehend","Nachfolgend","Entgegenlaufend"],"k":0,"e":"Die Information reist zusammen mit der Ware."},
+{"f":"Ein Kunde reklamiert per Mail eine mangelhafte Lieferung. Welcher Informationsfluss ist das?","a":["Entgegenlaufend","Begleitend","Vorausgehend","Nachfolgend"],"k":0,"e":"Die Information läuft gegen die Richtung der Ware, vom Kunden zurück."},
+{"f":"Der Lieferant schickt dem Kunden die Rechnung. Welcher Informationsfluss ist das?","a":["Nachfolgend","Vorausgehend","Begleitend","Entgegenlaufend"],"k":0,"e":"Die Rechnung kommt nach der Ware."},
+{"f":"Die Produktion fordert telefonisch Teile im Lager an. Welcher Informationsfluss ist das?","a":["Vorausgehend","Nachfolgend","Begleitend","Entgegenlaufend"],"k":0,"e":"Die Anforderung kommt, bevor sich die Ware bewegt."},
+{"f":"Ein RFID-Code auf der Palette ist ein …","a":["begleitender Informationsfluss","vorausgehender Informationsfluss","nachfolgender Informationsfluss","entgegenlaufender Informationsfluss"],"k":0,"e":"Der Code ist direkt an der Ware und reist mit."},
+{"f":"Ein Kommissionierer verbucht eine Warenentnahme im Warenwirtschaftssystem. Das ist ein …","a":["nachfolgender Informationsfluss","vorausgehender Informationsfluss","begleitender Informationsfluss","entgegenlaufender Informationsfluss"],"k":0,"e":"Die Buchung passiert nach der Entnahme."},
+{"f":"Ein Staplerfahrer erhält über das Terminal am Stapler einen Einlagerungsauftrag. Das ist ein …","a":["vorausgehender Informationsfluss","begleitender Informationsfluss","nachfolgender Informationsfluss","entgegenlaufender Informationsfluss"],"k":0,"e":"Der Auftrag kommt, bevor die Ware bewegt wird."},
+{"f":"Ein Kunde fragt im Internet nach, wo seine Sendung ist. Welcher Informationsfluss ist das?","a":["Entgegenlaufend","Begleitend","Vorausgehend","Nachfolgend"],"k":0,"e":"Die Anfrage kommt vom Empfänger zurück zum Absender."},
+{"f":"Welches ist KEIN Ziel des Materialflusses?","a":["Erhöhung der Lagerbestände","Verkürzung der Durchlaufzeit","Verminderung des Ausschusses","Verbesserung der Arbeitsbedingungen"],"k":0,"e":"Die Ziele sind: Durchlaufzeit verkürzen, Ausschuss vermindern, Arbeitsbedingungen verbessern, Kosten sparen, Energieverschwendung und Umweltbelastung vermeiden."},
+{"f":"Ware wird vom Lagerplatz zur Verpackung gebracht. Welche Materialflussart ist das?","a":["Innerbetrieblicher Materialfluss","Außerbetrieblicher Materialfluss","Entgegenlaufender Informationsfluss","Begleitender Informationsfluss"],"k":0,"e":"Der Transport bleibt innerhalb des Betriebes."},
+{"f":"Ware wird per Schiff an einen Kunden im Ausland geliefert. Welche Materialflussart ist das?","a":["Außerbetrieblicher Materialfluss","Innerbetrieblicher Materialfluss","Vorausgehender Informationsfluss","Stetiger Materialfluss"],"k":0,"e":"Beförderung außerhalb des Betriebes, per Straße, Schiene oder Wasser."},
+{"f":"Wovon hängt die Gestaltung des innerbetrieblichen Materialflusses NICHT ab?","a":["Von der Anzahl der Mitarbeiter in der Verwaltung","Von den zu befördernden Gütern","Vom Förderweg","Von den Förderkosten"],"k":0,"e":"Sie hängt ab von Gütern, Förderweg, Förderzeit und Förderkosten."},
+{"f":"Was passiert ohne Informationsfluss?","a":["Ein reibungsloser Materialfluss ist nicht möglich","Der Materialfluss wird schneller","Nur der außerbetriebliche Materialfluss stoppt","Es ändert sich nichts"],"k":0,"e":"Zu jedem Materialfluss gehört stets ein Informationsfluss."},
+{"f":"Wie können Informationen dem Materialfluss vorausgehen, ihn begleiten oder ihm folgen?","a":["Mündlich, schriftlich oder elektronisch","Nur elektronisch","Nur schriftlich auf Lieferscheinen","Nur mündlich zwischen Mitarbeitern"],"k":0,"e":"Alle drei Wege sind möglich."}
+],
+"pruefung":[
+{"f":"Nenne die zwei Materialflussarten.","n":2,"g":[["innerbetrieb"],["ausserbetrieb","aussenbetrieb"]],"l":"Innerbetrieblicher und außerbetrieblicher Materialfluss"},
+{"f":"Nenne vier Ziele des Materialflusses.","n":4,"g":[["durchlaufzeit"],["ausschuss"],["arbeitsbeding"],["kosten"],["energie","umwelt"]],"l":"Verkürzung der Durchlaufzeit, Verminderung des Ausschusses, Verbesserung der Arbeitsbedingungen, Einsparung der Kosten, Vermeidung von Energieverschwendung und Umweltbelastung"},
+{"f":"Nenne die vier Arten des Informationsflusses.","n":4,"g":[["vorausgeh","vorrausgeh"],["begleit"],["nachfolg"],["entgegen"]],"l":"Vorausgehend, begleitend, nachfolgend, entgegenlaufend"},
+{"f":"Nenne die drei Wege, auf denen Informationen weitergegeben werden können.","n":3,"g":[["muendlich"],["schriftlich"],["elektronisch","digital"]],"l":"Mündlich, schriftlich, elektronisch"},
+{"f":"Nenne die vier Faktoren, von denen die Gestaltung des innerbetrieblichen Materialflusses abhängt.","n":4,"g":[["gueter","foerdergut","ware"],["weg"],["zeit"],["kosten"]],"l":"Zu befördernde Güter, Förderweg, Förderzeit, Förderkosten"},
+{"f":"Nenne zwei Beispiele für einen begleitenden Informationsfluss.","n":2,"g":[["barcode","strichcode"],["rfid"],["begleitschein","lieferschein"]],"l":"Barcode auf der Verpackung, RFID-Code auf der Palette, Warenbegleitschein"},
+{"f":"Nenne zwei Beispiele für einen entgegenlaufenden Informationsfluss.","n":2,"g":[["reklam","beschwer"],["verbleib","sendungsverfolg","tracking"]],"l":"Kunde reklamiert eine mangelhafte Lieferung, Kunde fragt den Verbleib einer Sendung ab"},
+{"f":"Nenne ein Beispiel für einen vorausgehenden Informationsfluss.","n":1,"g":[["anforder","fordert","bestell","einlagerungsauftrag","auftrag"]],"l":"Z. B. Produktion fordert Teile im Lager an, Einkauf bestellt Ware, Staplerfahrer erhält Einlagerungsauftrag"},
+{"f":"Nenne ein Beispiel für einen nachfolgenden Informationsfluss.","n":1,"g":[["rechnung","verbuch","buchung","lagerfachkarte","warenwirtschaft"]],"l":"Z. B. Lieferant schickt die Rechnung, Kommissionierer verbucht die Entnahme"},
+{"f":"Nenne zwei Beispiele für innerbetrieblichen Materialfluss.","n":2,"g":[["produktion"],["verpackung"],["arbeitsplatz"]],"l":"Zwischen Lager und Produktion, Lagerplatz und Verpackung, von Arbeitsplatz zu Arbeitsplatz"},
+{"f":"Beschreibe den Zusammenhang zwischen Materialfluss und Informationsfluss.","t":"b","p":2,"l":"Zu jedem Materialfluss gehört stets ein Informationsfluss. Ohne Informationsfluss ist kein reibungsloser Materialfluss möglich."}
+],
+"frei":[
+{"f":"Nenne die fünf Ziele des Materialflusses.","l":"Verkürzung der Durchlaufzeit, Verminderung des Ausschusses, Verbesserung der Arbeitsbedingungen, Einsparung der Kosten, Vermeidung von Energieverschwendung und Umweltbelastung."},
+{"f":"Erkläre den Unterschied zwischen innerbetrieblichem und außerbetrieblichem Materialfluss. Nenne je ein Beispiel.","l":"Innerbetrieblich: Beförderung innerhalb des Betriebes, z. B. vom Lager in die Produktion. Außerbetrieblich: Beförderung außerhalb des Betriebes per Straße, Schiene oder Wasser, z. B. vom Standort zu einem Kunden in einem anderen Land."},
+{"f":"Nenne die vier Arten des Informationsflusses mit je einem Beispiel.","l":"Vorausgehend: Produktion fordert telefonisch Teile an. Begleitend: Barcode auf der Verpackung. Nachfolgend: Lieferant schickt die Rechnung. Entgegenlaufend: Kunde reklamiert per Mail."},
+{"f":"Warum gehört zu jedem Materialfluss ein Informationsfluss?","l":"Ohne Informationen (was, wohin, wann, wie viel) kann die Ware nicht reibungslos bewegt, zugeordnet und verbucht werden. Ohne Informationsfluss ist kein reibungsloser Materialfluss möglich."}
+]
+}
