@@ -147,6 +147,17 @@ footer{margin-top:36px;font-size:.8rem;color:var(--muted)}
 .pc .con h4{color:var(--bad)}
 .pc ul{margin:0;padding-left:1.1em;display:grid;gap:4px}
 @media (max-width:520px){.pc{grid-template-columns:1fr}.step{grid-template-columns:auto 1fr;gap:12px;padding:14px}.step .num{width:36px;height:36px}.path::before{left:32px}.step .go{grid-column:2;justify-self:start}.step.big b{font-size:1.4rem}.blk{padding:16px}}
+.mixcard{display:flex;justify-content:space-between;align-items:center;gap:14px;width:100%;text-align:left;padding:16px 18px;border-radius:12px;border:2px dashed var(--accent);margin-bottom:12px;flex-wrap:wrap}
+.mixcard b{font-family:var(--display);font-size:1.2rem}
+.mixsec{margin:22px 0}
+.picks{display:grid;gap:8px}
+.pick{display:flex;gap:14px;align-items:center;padding:14px 16px;border:1px solid var(--line);border-radius:12px;background:var(--surface);cursor:pointer}
+.pick input{width:20px;height:20px;accent-color:var(--accent);flex:none}
+.pick:has(input:checked){border-color:var(--accent);box-shadow:inset 0 0 0 1px var(--accent)}
+.seg{display:flex;gap:8px;flex-wrap:wrap}
+.seg button[aria-pressed="true"]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.row button:disabled{opacity:.5;cursor:not-allowed}
+.src{color:var(--accent);text-transform:none;letter-spacing:0}
 @media (max-width:600px){
   .tree.many>div{min-width:0!important}
   .tree.many .links{display:none}
@@ -197,20 +208,61 @@ function home(){
   if(!faecher.includes(FACH))FACH='Alle';
   const list=SETS.filter(s=>FACH==='Alle'||s.fach===FACH);
   app.innerHTML=`<div class="chips" role="group" aria-label="Fach">${faecher.map(f=>`<button class="chip" aria-pressed="${f===FACH}" data-f="${esc(f)}">${esc(f)}</button>`).join('')}</div>
+  ${[...new Set(list.map(s=>s.fach))].filter(f=>SETS.filter(s=>s.fach===f).length>1).map(f=>`<button class="mixcard" data-mix="${esc(f)}"><span><span class="lbl" style="margin:0 0 2px">${esc(f)}</span><b>Gesamttest</b><br><span class="muted small">Mehrere Themen auswählen und gemischt abfragen</span></span><span class="go">Zusammenstellen →</span></button>`).join('')}
   <div class="list">${list.map(s=>{const p=prog(s),d=stepsDone(s,p);
     return `<button class="set" data-id="${esc(s.id)}"><div class="t"><span class="tag">${esc(s.fach)}</span>${esc(s.titel)}</div>
     <div class="meta"><span class="dots">${d.map(x=>`<i class="${x?'on':''}"></i>`).join('')}</span>${d.every(Boolean)?'Alle Schritte geschafft':`Schritt ${d.indexOf(false)+1} von 3`} · ${s.lernen.length} Themen · ${s.fragen.length} Testfragen · ${s.pruefung.length} Prüfungsaufgaben</div>
     <div class="score">${p.pruefBest!=null?p.pruefBest+' %':p.last!=null?p.last+' %':'<span class="muted small">neu</span>'}</div></button>`}).join('')||'<div class="empty">Noch keine Lernsets in diesem Fach.</div>'}</div>`;
   app.querySelectorAll('.chip').forEach(b=>b.onclick=()=>{FACH=b.dataset.f;home()});
   app.querySelectorAll('.set').forEach(b=>b.onclick=()=>setView(SETS.find(s=>s.id===b.dataset.id)));
+  app.querySelectorAll('[data-mix]').forEach(b=>b.onclick=()=>mix(b.dataset.mix));
 }
 
-function back(s){return `<button class="link" id="back">← ${s?'Zurück zum Lernset':'Alle Lernsets'}</button>`}
+function buildMix(fach,ids,art,len){
+  const sets=SETS.filter(s=>ids.includes(s.id)),pool=art==='p'?'pruefung':'fragen';
+  const per=shuffle(sets.map(s=>shuffle(s[pool].filter(q=>q.t!=='b').map(q=>({...q,src:s.titel})))));
+  const besch=shuffle(sets.flatMap(s=>s[pool].filter(q=>q.t==='b').map(q=>({...q,src:s.titel}))));
+  const want=art==='p'&&besch.length?len-1:len,picked=[];let k=0;
+  while(picked.length<want&&per.some(a=>a.length)){const a=per[k++%per.length];if(a.length)picked.push(a.pop())}
+  if(art==='p'&&besch.length)picked.push(besch[0]);
+  const v={id:'mix:'+fach,virtual:true,fach,titel:'Gesamttest '+fach,lernen:[],karten:[],frei:[],fragen:[],pruefung:[]};
+  v[pool]=picked;
+  v.regen=()=>{const n=buildMix(fach,ids,art,len);art==='p'?pruefung(n):test(n,false)};
+  return v;
+}
+
+function mix(fach){
+  keyFn=null;
+  const sets=SETS.filter(s=>s.fach===fach);
+  let sel=(store.get('mixsel:'+fach,null)||[]).filter(id=>sets.some(s=>s.id===id));if(!sel.length)sel=sets.map(s=>s.id);
+  let art=store.get('mixart','p'),len=store.get('mixlen',12);
+  const render=()=>{
+    const n=sets.filter(s=>sel.includes(s.id)).reduce((a,s)=>a+(art==='p'?s.pruefung.length:s.fragen.length),0);
+    app.innerHTML=`${back()}<span class="lbl" style="margin:10px 0 2px">${esc(fach)}</span><h2>Gesamttest</h2>
+    <p class="muted small" style="margin:4px 0 0">Wähle die Themen, die zusammen abgefragt werden sollen. Jeder Test wird neu gemischt, gleichmäßig aus allen gewählten Themen.</p>
+    <div class="mixsec"><span class="lbl">1. Themen</span><div class="picks">${sets.map(s=>`<label class="pick"><input type="checkbox" id="pk-${esc(s.id)}" value="${esc(s.id)}" ${sel.includes(s.id)?'checked':''}><span><b>${esc(s.titel)}</b><br><span class="muted small">${s.pruefung.length} Prüfungsaufgaben · ${s.fragen.length} Testfragen</span></span></label>`).join('')}</div>
+    <button class="link small" id="all">${sel.length===sets.length?'Alle abwählen':'Alle auswählen'}</button></div>
+    <div class="mixsec"><span class="lbl">2. Art</span><div class="seg"><button data-a="p" aria-pressed="${art==='p'}">Prüfung · Nenne &amp; Beschreibe</button><button data-a="t" aria-pressed="${art==='t'}">Einfacher Test · Ankreuzen</button></div></div>
+    <div class="mixsec"><span class="lbl">3. Länge</span><div class="seg">${[[8,'Kurz'],[12,'Normal'],[18,'Lang']].map(([v,t])=>`<button data-l="${v}" aria-pressed="${len===v}">${t} · ${v} Aufgaben</button>`).join('')}</div></div>
+    <div class="row"><button class="primary" id="mk" ${sel.length?'':'disabled'}>Test erstellen</button></div>
+    <p class="small muted">${sel.length} ${sel.length===1?'Thema':'Themen'} ausgewählt · ${n} Aufgaben zur Auswahl${sel.length&&n<len?' · der Test wird etwas kürzer':''}</p>`;
+    bindBack();
+    app.querySelectorAll('.pick input').forEach(c=>c.onchange=()=>{sel=[...app.querySelectorAll('.pick input:checked')].map(x=>x.value);store.set('mixsel:'+fach,sel);render()});
+    document.getElementById('all').onclick=()=>{sel=sel.length===sets.length?[]:sets.map(s=>s.id);store.set('mixsel:'+fach,sel);render()};
+    app.querySelectorAll('[data-a]').forEach(b=>b.onclick=()=>{art=b.dataset.a;store.set('mixart',art);render()});
+    app.querySelectorAll('[data-l]').forEach(b=>b.onclick=()=>{len=+b.dataset.l;store.set('mixlen',len);render()});
+    document.getElementById('mk').onclick=()=>{const v=buildMix(fach,sel,art,len);art==='p'?pruefung(v):test(v,false)};
+  };
+  render();window.scrollTo(0,0);
+}
+
+function back(s){return `<button class="link" id="back">← ${s?(s.virtual?'Zurück zur Themenauswahl':'Zurück zum Lernset'):'Alle Lernsets'}</button>`}
 function bindBack(s){document.getElementById('back').onclick=()=>s?setView(s):home()}
 
 const stepsDone=(s,p)=>[!!p.read||!s.lernen.length,(p.best??0)>=67,(p.pruefBest??0)>=67];
 
 function setView(s){
+  if(s.virtual)return mix(s.fach);
   keyFn=null;const p=prog(s),known=Object.values(p.karten).filter(v=>v).length,d=stepsDone(s,p);
   const steps=[
     {k:'lernen',t:'Wichtiges',x:`${s.lernen.length} Themen mit Übersichten zum Lernen`,st:p.read?'Gelesen':'',on:s.lernen.length},
@@ -284,7 +336,7 @@ function test(s,onlyWrong){
   function show(){
     if(pos>=qs.length)return finish();
     const q=qs[pos],opts=shuffle(q.a.map((t,o)=>({t,o})));let answered=false;
-    app.innerHTML=`${back(s)}<div class="top"><h2>${onlyWrong?'Fehler wiederholen':'Einfacher Test'}</h2><span class="muted small">Frage ${pos+1} von ${qs.length} · ${right} richtig</span></div>
+    app.innerHTML=`${back(s)}<div class="top"><h2>${onlyWrong?'Fehler wiederholen':s.virtual?esc(s.titel):'Einfacher Test'}</h2><span class="muted small">Frage ${pos+1} von ${qs.length} · ${right} richtig</span></div>
     <div class="bar"><i style="width:${pos/qs.length*100}%"></i></div>
     <div class="q"><p class="f">${esc(q.f)}</p><div class="opts">${opts.map((o,n)=>`<button class="opt" data-o="${o.o}"><kbd>${n+1}</kbd><span>${esc(o.t)}</span></button>`).join('')}</div><div id="after"></div></div>`;
     bindBack(s);
@@ -306,7 +358,7 @@ function test(s,onlyWrong){
     save(s,p);keyFn=e=>{if(e.key==='Enter')setView(s)};
     app.innerHTML=`${back(s)}<div class="q result"><div class="big">${pct} %</div><p class="muted">${right} von ${qs.length} richtig</p><span class="note">Note ${note(pct)} (Richtwert)</span>
     <div class="row">${!onlyWrong&&pct>=67&&s.pruefung.length?'<button class="primary" id="go3">Weiter zur Prüfung</button>':''}${p.wrong.length?`<button id="fw">${p.wrong.length} Fehler wiederholen</button>`:''}<button id="nt">Neuer Durchgang</button></div>${!onlyWrong&&pct<67?'<p class="small muted" style="margin:14px 0 0">Ab 67 % ist der Schritt geschafft und es geht weiter zur Prüfung.</p>':''}</div>`;
-    bindBack(s);document.getElementById('nt').onclick=()=>test(s,false);
+    bindBack(s);document.getElementById('nt').onclick=()=>s.regen?s.regen():test(s,false);
     const g3=document.getElementById('go3');if(g3)g3.onclick=()=>pruefung(s);
     const fw=document.getElementById('fw');if(fw)fw.onclick=()=>test(s,true);
   }
@@ -346,10 +398,10 @@ function pruefung(s){
   const qs=shuffle(s.pruefung.filter(q=>q.t!=='b').map(q=>({...q}))).concat(s.pruefung.filter(q=>q.t==='b').map(q=>({...q})));
   const pts=q=>q.t==='b'?q.p:q.n,max=qs.reduce((a,q)=>a+pts(q),0),bestBefore=prog(s).pruefBest;
   const verb=f=>esc(f).replace(/^(\S+)/,'<span class="verb">$1</span>');
-  app.innerHTML=`${back(s)}<div class="top"><h2>Prüfung</h2><span class="muted small">${qs.length} Aufgaben · ${max} Punkte</span></div>
+  app.innerHTML=`${back(s)}<div class="top"><h2>${s.virtual?esc(s.titel):'Prüfung'}</h2><span class="muted small">${qs.length} Aufgaben · ${max} Punkte</span></div>
   <p class="muted small" style="margin:4px 0 16px">Antworte in Stichpunkten, ein Begriff pro Zeile. Kleine Tippfehler werden toleriert. Enter springt zur nächsten Zeile.</p>
   <div id="sum"></div>
-  <div class="sheet">${qs.map((q,i)=>`<div class="task" id="t${i}"><div class="task-h"><span class="nr">Aufgabe ${i+1}</span><span class="pts" id="p${i}">${pts(q)} P.</span></div><p class="f">${verb(q.f)}</p>${q.t==='b'?`<textarea id="a${i}_0" aria-label="Antwort Aufgabe ${i+1}" placeholder="Deine Beschreibung …"></textarea>`:`<div class="lines">${Array.from({length:q.n},(_,j)=>`<label class="line" id="l${i}_${j}"><span>${j+1}.</span><input id="a${i}_${j}" autocomplete="off" spellcheck="false" aria-label="Aufgabe ${i+1}, Antwort ${j+1}"></label>`).join('')}</div>`}<div id="r${i}"></div></div>`).join('')}</div>
+  <div class="sheet">${qs.map((q,i)=>`<div class="task" id="t${i}"><div class="task-h"><span class="nr">Aufgabe ${i+1}${q.src?` · <span class="src">${esc(q.src)}</span>`:''}</span><span class="pts" id="p${i}">${pts(q)} P.</span></div><p class="f">${verb(q.f)}</p>${q.t==='b'?`<textarea id="a${i}_0" aria-label="Antwort Aufgabe ${i+1}" placeholder="Deine Beschreibung …"></textarea>`:`<div class="lines">${Array.from({length:q.n},(_,j)=>`<label class="line" id="l${i}_${j}"><span>${j+1}.</span><input id="a${i}_${j}" autocomplete="off" spellcheck="false" aria-label="Aufgabe ${i+1}, Antwort ${j+1}"></label>`).join('')}</div>`}<div id="r${i}"></div></div>`).join('')}</div>
   <div class="submitbar" id="bar"><span class="muted small" id="cnt"></span><button class="primary" id="submit">Abgeben</button></div>`;
   bindBack(s);
   const inputs=[...app.querySelectorAll('.sheet input,.sheet textarea')];
@@ -375,7 +427,7 @@ function pruefung(s){
       badge(i)});
     summary();
     document.getElementById('bar').innerHTML=`<button id="again">Neue Prüfung</button><button class="primary" id="done">Fertig</button>`;
-    document.getElementById('again').onclick=()=>pruefung(s);document.getElementById('done').onclick=()=>setView(s);
+    document.getElementById('again').onclick=()=>s.regen?s.regen():pruefung(s);document.getElementById('done').onclick=()=>setView(s);
     window.scrollTo({top:0,behavior:'smooth'});
   };
 }
