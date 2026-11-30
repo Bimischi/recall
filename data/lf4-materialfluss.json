@@ -1,5 +1,18 @@
 {
 "id":"lf4-materialfluss","fach":"Lernfeld 4","titel":"Materialfluss & Informationsfluss","quelle":"Güter im Betrieb transportieren (S. 178–181)",
+"lernen":[
+{"t":"baum","titel":"Materialflussarten","wurzel":"Materialfluss","aeste":[
+ {"n":"Innerbetrieblicher Materialfluss","d":"Beförderung von Gütern innerhalb des Betriebes","b":["Lager → Produktion","Lagerplatz → Verpackung","Arbeitsplatz → Arbeitsplatz"],"x":"Mittel: Schienen, Gabelstapler, Schlepper, Fließbänder"},
+ {"n":"Außerbetrieblicher Materialfluss","d":"Beförderung von Gütern außerhalb des Betriebes, per Straße, Schiene, Wasser","b":["Standort ↔ andere Länder","Transporte im eigenen Land"]}]},
+{"t":"liste","titel":"Die Gestaltung des innerbetrieblichen Materialflusses hängt ab von …","punkte":["den zu befördernden Gütern","dem Förderweg","der Förderzeit","den Förderkosten"]},
+{"t":"liste","titel":"Ziele des Materialflusses","punkte":["Verkürzung der Durchlaufzeit","Verminderung des Ausschusses","Verbesserung der Arbeitsbedingungen","Einsparung der Kosten","Vermeidung von Energieverschwendung und Umweltbelastung"]},
+{"t":"merke","titel":"Materialfluss & Informationsfluss","text":"Zu jedem Materialfluss gehört stets ein Informationsfluss. Ohne Informationsfluss ist kein reibungsloser Materialfluss möglich. Informationen werden mündlich, schriftlich oder elektronisch weitergegeben."},
+{"t":"baum","titel":"Arten des Informationsflusses","wurzel":"Informationsfluss","aeste":[
+ {"n":"Vorausgehend","d":"Info kommt vor der Ware","b":["Produktion fordert telefonisch Teile an","Einkauf bestellt Ware im Internet","Stapler-Terminal: Einlagerungsauftrag"]},
+ {"n":"Begleitend","d":"Info reist mit der Ware","b":["Barcode auf der Verpackung","RFID-Code auf der Palette","Warenbegleitschein"]},
+ {"n":"Nachfolgend","d":"Info kommt nach der Ware","b":["Lieferant schickt Rechnung","Entnahme im Warenwirtschaftssystem verbuchen"]},
+ {"n":"Entgegenlaufend","d":"Info läuft gegen die Warenrichtung zurück","b":["Kunde reklamiert per Mail","Kunde fragt Sendungsverbleib ab"]}]}
+],
 "karten":[
 {"v":"Was ist der innerbetriebliche Materialfluss?","r":"Er dient der Beförderung von Gütern innerhalb des Betriebes (z. B. mit Schienen, Gabelstaplern, Schleppern und Fließbändern)."},
 {"v":"Nenne Beispiele für innerbetrieblichen Materialfluss.","r":"Zwischen Lager und Produktion, zwischen Lagerplatz und Verpackung, von Arbeitsplatz zu Arbeitsplatz."},

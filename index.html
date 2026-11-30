@@ -95,6 +95,66 @@ footer{margin-top:36px;font-size:.8rem;color:var(--muted)}
 .sol{margin-top:12px;padding:10px 12px;border-left:4px solid var(--mark);background:var(--bg);border-radius:0 8px 8px 0;font-size:.95rem}
 .submitbar{position:sticky;bottom:0;margin-top:16px;padding-block:14px calc(14px + env(safe-area-inset-bottom,0px));background:linear-gradient(transparent,var(--bg) 30%);display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap}
 .submitbar button{min-width:160px}
+.lbl{display:block;font-size:.72rem;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);margin-bottom:8px}
+.path{display:grid;gap:12px;margin:18px 0 8px;position:relative}
+.path::before{content:"";position:absolute;left:39px;top:36px;bottom:36px;width:2px;background:var(--line)}
+.step{position:relative;display:grid;grid-template-columns:auto 1fr auto;align-items:center;gap:16px;text-align:left;padding:18px;border-radius:14px}
+.step .num{width:42px;height:42px;border-radius:50%;display:grid;place-items:center;font-family:var(--display);font-weight:800;font-size:1.15rem;background:var(--surface);border:2px solid var(--line)}
+.step.done .num{background:var(--good-bg);border-color:var(--good);color:var(--good)}
+.step.next{border:2px solid var(--accent);box-shadow:0 10px 30px -18px var(--accent)}
+.step.next .num{background:var(--accent);border-color:var(--accent);color:var(--accent-ink)}
+.step .sb{display:grid;gap:2px;min-width:0}
+.step .sl{font-size:.72rem;letter-spacing:.08em;text-transform:uppercase;color:var(--muted)}
+.step b{font-family:var(--display);font-size:1.25rem}
+.step.big{padding-block:24px}
+.step.big b{font-size:1.7rem}
+.step .st{font-size:.85rem;color:var(--muted)}
+.step.done .st{color:var(--good)}
+.go{background:var(--accent);color:var(--accent-ink);padding:.4em .9em;border-radius:999px;font-weight:600;font-size:.9rem;white-space:nowrap}
+.allgood{margin:10px 0 0;padding:12px 14px;border-radius:10px;background:var(--good-bg);color:var(--good);font-weight:600}
+.extras{margin-top:26px;padding-top:16px;border-top:1px solid var(--line)}
+.xrow{display:flex;gap:8px;flex-wrap:wrap}
+.xbtn{font-size:.9rem;padding:.5em .9em;display:inline-flex;gap:8px;align-items:center}
+.xbtn span{color:var(--muted);font-variant-numeric:tabular-nums}
+.xbtn:disabled{opacity:.45;cursor:not-allowed}
+.dots{display:inline-flex;gap:4px;vertical-align:middle;margin-right:6px}
+.dots i{width:8px;height:8px;border-radius:50%;background:var(--line)}
+.dots i.on{background:var(--good)}
+.blk{background:var(--surface);border:1px solid var(--line);border-radius:16px;padding:22px;margin-bottom:16px}
+.blk h3{font-family:var(--display);font-size:1.2rem;margin:0 0 16px;text-wrap:balance}
+.tree{overflow-x:auto}
+.root{display:table;margin:0 auto;background:var(--accent);color:var(--accent-ink);font-family:var(--display);font-weight:700;font-size:1.1rem;padding:.55em 1.2em;border-radius:12px;text-align:center;max-width:90%}
+.links{display:block;width:100%;height:46px}
+.links line{stroke:var(--accent);stroke-width:2;vector-effect:non-scaling-stroke;stroke-linecap:round}
+.branches{display:grid;grid-template-columns:repeat(var(--n),minmax(0,1fr));gap:12px}
+.br{background:var(--bg);border-radius:12px;padding:14px;border-top:3px solid var(--accent);min-width:0}
+.bn{font-family:var(--display);font-weight:700;font-size:1.05rem;margin-bottom:6px}
+.bd{margin:0 0 10px;font-size:.92rem}
+.bx ul{margin:0;padding-left:1.1em;font-size:.92rem;display:grid;gap:2px}
+.bx li::marker{color:var(--accent)}
+.checks{list-style:none;padding:0;margin:0;display:grid;gap:10px}
+.checks li{display:flex;gap:12px;align-items:flex-start}
+.checks li::before{content:"";flex:none;width:8px;height:8px;margin-top:.6em;border-radius:2px;background:var(--accent);transform:rotate(45deg)}
+.merke{border-left:6px solid var(--mark)}
+.merke h3{margin-bottom:8px}
+.tagm{display:inline-block;background:var(--mark);color:var(--ink);font-size:.72rem;letter-spacing:.08em;text-transform:uppercase;font-weight:700;padding:.15em .55em;border-radius:4px;margin-bottom:10px}
+.pc{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.pc>div{border-radius:12px;padding:14px}
+.pc .pro{background:var(--good-bg)}
+.pc .con{background:var(--bad-bg)}
+.pc h4{margin:0 0 8px;font-family:var(--display);font-size:1.05rem}
+.pc .pro h4{color:var(--good)}
+.pc .con h4{color:var(--bad)}
+.pc ul{margin:0;padding-left:1.1em;display:grid;gap:4px}
+@media (max-width:520px){.pc{grid-template-columns:1fr}.step{grid-template-columns:auto 1fr;gap:12px;padding:14px}.step .num{width:36px;height:36px}.path::before{left:32px}.step .go{grid-column:2;justify-self:start}.step.big b{font-size:1.4rem}.blk{padding:16px}}
+@media (max-width:600px){
+  .tree.many>div{min-width:0!important}
+  .tree.many .links{display:none}
+  .tree.many .root{margin:0;display:inline-block}
+  .tree.many .branches{grid-template-columns:1fr;margin-left:22px;padding:14px 0 0 18px;border-left:2px solid var(--accent)}
+  .tree.many .br{position:relative}
+  .tree.many .br::before{content:"";position:absolute;left:-18px;top:22px;width:18px;height:2px;background:var(--accent)}
+}
 @media (max-width:520px){h1{font-size:1.6rem}.card{font-size:1.1rem;min-height:200px}.big{font-size:3rem}}
 @media (prefers-reduced-motion:reduce){*{transition:none!important}}
 </style>
@@ -125,7 +185,7 @@ async function load(){
   try{
     const idx=await (await fetch('data/index.json',{cache:'no-store'})).json();
     const res=await Promise.all(idx.sets.map(f=>fetch('data/'+f,{cache:'no-store'}).then(r=>r.json()).catch(()=>null)));
-    SETS=res.filter(Boolean).map(s=>({karten:[],fragen:[],frei:[],pruefung:[],...s}));
+    SETS=res.filter(Boolean).map(s=>({lernen:[],karten:[],fragen:[],frei:[],pruefung:[],...s}));
     document.getElementById('stand').textContent=SETS.length+' Lernset'+(SETS.length===1?'':'s');
     home();
   }catch(e){app.innerHTML='<div class="empty">Die Lernsets konnten nicht geladen werden. Lade die Seite neu.</div>'}
@@ -137,9 +197,9 @@ function home(){
   if(!faecher.includes(FACH))FACH='Alle';
   const list=SETS.filter(s=>FACH==='Alle'||s.fach===FACH);
   app.innerHTML=`<div class="chips" role="group" aria-label="Fach">${faecher.map(f=>`<button class="chip" aria-pressed="${f===FACH}" data-f="${esc(f)}">${esc(f)}</button>`).join('')}</div>
-  <div class="list">${list.map(s=>{const p=prog(s),known=Object.values(p.karten).filter(v=>v).length;
+  <div class="list">${list.map(s=>{const p=prog(s),d=stepsDone(s,p);
     return `<button class="set" data-id="${esc(s.id)}"><div class="t"><span class="tag">${esc(s.fach)}</span>${esc(s.titel)}</div>
-    <div class="meta">${s.karten.length} Karten · ${s.pruefung.length} Prüfungsaufgaben · ${s.fragen.length} Testfragen${s.karten.length?` · ${known}/${s.karten.length} gelernt`:''}${p.wrong.length?` · ${p.wrong.length} Fehler offen`:''}</div>
+    <div class="meta"><span class="dots">${d.map(x=>`<i class="${x?'on':''}"></i>`).join('')}</span>${d.every(Boolean)?'Alle Schritte geschafft':`Schritt ${d.indexOf(false)+1} von 3`} · ${s.lernen.length} Themen · ${s.fragen.length} Testfragen · ${s.pruefung.length} Prüfungsaufgaben</div>
     <div class="score">${p.pruefBest!=null?p.pruefBest+' %':p.last!=null?p.last+' %':'<span class="muted small">neu</span>'}</div></button>`}).join('')||'<div class="empty">Noch keine Lernsets in diesem Fach.</div>'}</div>`;
   app.querySelectorAll('.chip').forEach(b=>b.onclick=()=>{FACH=b.dataset.f;home()});
   app.querySelectorAll('.set').forEach(b=>b.onclick=()=>setView(SETS.find(s=>s.id===b.dataset.id)));
@@ -148,20 +208,49 @@ function home(){
 function back(s){return `<button class="link" id="back">← ${s?'Zurück zum Lernset':'Alle Lernsets'}</button>`}
 function bindBack(s){document.getElementById('back').onclick=()=>s?setView(s):home()}
 
+const stepsDone=(s,p)=>[!!p.read||!s.lernen.length,(p.best??0)>=67,(p.pruefBest??0)>=67];
+
 function setView(s){
-  keyFn=null;const p=prog(s),known=Object.values(p.karten).filter(v=>v).length;
-  app.innerHTML=`${back()}<h2 style="margin-top:8px">${esc(s.titel)}</h2><p class="muted small">${esc(s.fach)}${s.quelle?' · '+esc(s.quelle):''}${p.pruefBest!=null?` · Beste Prüfung: ${p.pruefBest} %`:''}</p>
-  <div class="modes">
-    <button class="mode feature" data-m="pruefung" ${s.pruefung.length?'':'disabled'}><span class="badge">Wie in der Arbeit</span><b>Prüfung</b><span class="muted small">${s.pruefung.length} Aufgaben zum Selberschreiben, mit Punkten und Note</span></button>
-    <button class="mode" data-m="karten" ${s.karten.length?'':'disabled'}><b>Karteikarten</b><span class="muted small">${known} von ${s.karten.length} gelernt</span></button>
-    <button class="mode" data-m="test" ${s.fragen.length?'':'disabled'}><b>Einfacher Test</b><span class="muted small">${s.fragen.length} Fragen zum Ankreuzen${p.best!=null?` · Bestes: ${p.best} %`:''}</span></button>
-    <button class="mode" data-m="fehler" ${p.wrong.length?'':'disabled'}><b>Fehler wiederholen</b><span class="muted small">${p.wrong.length?p.wrong.length+' offene Fragen':'Keine offenen Fehler'}</span></button>
-    <button class="mode" data-m="frei" ${s.frei.length?'':'disabled'}><b>Freie Fragen</b><span class="muted small">Selbst formulieren, mit Musterlösung</span></button>
-  </div>
-  ${s.karten.length&&known?'<button class="link" id="reset">Karteikarten-Fortschritt zurücksetzen</button>':''}`;
+  keyFn=null;const p=prog(s),known=Object.values(p.karten).filter(v=>v).length,d=stepsDone(s,p);
+  const steps=[
+    {k:'lernen',t:'Wichtiges',x:`${s.lernen.length} Themen mit Übersichten zum Lernen`,st:p.read?'Gelesen':'',on:s.lernen.length},
+    {k:'test',t:'Testaufgaben',x:`${s.fragen.length} Fragen zum Ankreuzen · ab 67 % geschafft`,st:p.best!=null?`Bestes Ergebnis: ${p.best} %`:'',on:s.fragen.length},
+    {k:'pruefung',t:'Prüfung',x:`${s.pruefung.length} Aufgaben wie in der Arbeit · mit Punkten und Note`,st:p.pruefBest!=null?`Bestes Ergebnis: ${p.pruefBest} % · Note ${note(p.pruefBest)}`:'',on:s.pruefung.length}];
+  const next=steps.findIndex((x,i)=>!d[i]&&x.on);
+  app.innerHTML=`${back()}<h2 style="margin-top:8px">${esc(s.titel)}</h2><p class="muted small">${esc(s.fach)}${s.quelle?' · '+esc(s.quelle):''}</p>
+  <div class="path">${steps.map((x,i)=>`<button class="step ${i===0?'big':''} ${d[i]?'done':''} ${i===next?'next':''}" data-m="${x.k}" ${x.on?'':'disabled'}><span class="num">${d[i]?'✓':i+1}</span><span class="sb"><span class="sl">Schritt ${i+1}</span><b>${x.t}</b><span class="muted small">${x.x}</span>${x.st?`<span class="st">${x.st}</span>`:''}</span>${i===next?'<span class="go">Weiter →</span>':''}</button>`).join('')}</div>
+  ${next<0?'<p class="allgood">Alle drei Schritte geschafft. Du bist bereit für die Arbeit!</p>':''}
+  <div class="extras"><span class="lbl">Extras zum Üben</span><div class="xrow">
+    <button class="xbtn" data-m="karten" ${s.karten.length?'':'disabled'}>Karteikarten <span>${known}/${s.karten.length}</span></button>
+    <button class="xbtn" data-m="fehler" ${p.wrong.length?'':'disabled'}>Fehler wiederholen <span>${p.wrong.length}</span></button>
+    <button class="xbtn" data-m="frei" ${s.frei.length?'':'disabled'}>Freie Fragen <span>${s.frei.length}</span></button>
+  </div>${s.karten.length&&known?'<button class="link small" id="reset">Karteikarten-Fortschritt zurücksetzen</button>':''}</div>`;
   bindBack();
-  app.querySelectorAll('.mode').forEach(b=>b.onclick=()=>({pruefung:()=>pruefung(s),karten:()=>karten(s),test:()=>test(s,false),fehler:()=>test(s,true),frei:()=>frei(s)})[b.dataset.m]());
+  app.querySelectorAll('[data-m]').forEach(b=>b.onclick=()=>({lernen:()=>lernen(s),pruefung:()=>pruefung(s),karten:()=>karten(s),test:()=>test(s,false),fehler:()=>test(s,true),frei:()=>frei(s)})[b.dataset.m]());
   const r=document.getElementById('reset');if(r)r.onclick=()=>{const p=prog(s);p.karten={};save(s,p);setView(s)};
+  window.scrollTo(0,0);
+}
+
+function lernen(s){
+  keyFn=null;
+  const li=a=>a.map(x=>`<li>${esc(x)}</li>`).join('');
+  const blk=b=>{const h=`<h3>${esc(b.titel)}</h3>`;
+    if(b.t==='baum'){const n=b.aeste.length;
+      return `<section class="blk">${h}<div class="tree${n>2?' many':''}"><div style="--n:${n}${n>2?`;min-width:${n*165}px`:''}"><div class="root">${esc(b.wurzel)}</div>
+      <svg class="links" viewBox="0 0 100 40" preserveAspectRatio="none" aria-hidden="true">${b.aeste.map((_,i)=>`<line x1="50" y1="1" x2="${(i+.5)/n*100}" y2="40"/>`).join('')}</svg>
+      <div class="branches">${b.aeste.map(a=>`<div class="br"><div class="bn">${esc(a.n)}</div>${a.d?`<p class="bd">${esc(a.d)}</p>`:''}${a.b?`<div class="bx"><span class="lbl">${a.d?'Beispiele':'Dazu gehören'}</span><ul>${li(a.b)}</ul></div>`:''}${a.x?`<p class="bd muted" style="margin:10px 0 0">${esc(a.x)}</p>`:''}</div>`).join('')}</div></div></div></section>`}
+    if(b.t==='liste')return `<section class="blk">${h}<ul class="checks">${li(b.punkte)}</ul></section>`;
+    if(b.t==='merke')return `<section class="blk merke"><span class="tagm">Merke</span>${h}<p style="margin:0">${esc(b.text)}</p></section>`;
+    if(b.t==='pc')return `<section class="blk">${h}<div class="pc"><div class="pro"><h4>+ Vorteile</h4><ul>${li(b.pro)}</ul></div><div class="con"><h4>− Nachteile</h4><ul>${li(b.contra)}</ul></div></div></section>`;
+    return ''};
+  app.innerHTML=`${back(s)}<span class="lbl" style="margin:10px 0 2px">Schritt 1 von 3</span><h2>Wichtiges: ${esc(s.titel)}</h2>
+  <p class="muted small" style="margin:4px 0 18px">Lies dir alles in Ruhe durch. Genau das kommt in den Tests dran.</p>
+  ${s.lernen.map(blk).join('')}
+  <div class="row"><button id="b2">Zurück zum Lernweg</button><button class="primary" id="go2">Verstanden, weiter zu den Testaufgaben</button></div>`;
+  bindBack(s);
+  document.getElementById('b2').onclick=()=>setView(s);
+  document.getElementById('go2').onclick=()=>{const p=prog(s);p.read=1;save(s,p);s.fragen.length?test(s,false):setView(s)};
+  window.scrollTo(0,0);
 }
 
 function karten(s){
@@ -216,8 +305,9 @@ function test(s,onlyWrong){
     else{p.wrong=wrongNow;p.last=pct;p.best=Math.max(p.best??0,pct)}
     save(s,p);keyFn=e=>{if(e.key==='Enter')setView(s)};
     app.innerHTML=`${back(s)}<div class="q result"><div class="big">${pct} %</div><p class="muted">${right} von ${qs.length} richtig</p><span class="note">Note ${note(pct)} (Richtwert)</span>
-    <div class="row">${p.wrong.length?`<button class="primary" id="fw">${p.wrong.length} Fehler wiederholen</button>`:''}<button id="nt">Neuer Durchgang</button></div></div>`;
+    <div class="row">${!onlyWrong&&pct>=67&&s.pruefung.length?'<button class="primary" id="go3">Weiter zur Prüfung</button>':''}${p.wrong.length?`<button id="fw">${p.wrong.length} Fehler wiederholen</button>`:''}<button id="nt">Neuer Durchgang</button></div>${!onlyWrong&&pct<67?'<p class="small muted" style="margin:14px 0 0">Ab 67 % ist der Schritt geschafft und es geht weiter zur Prüfung.</p>':''}</div>`;
     bindBack(s);document.getElementById('nt').onclick=()=>test(s,false);
+    const g3=document.getElementById('go3');if(g3)g3.onclick=()=>pruefung(s);
     const fw=document.getElementById('fw');if(fw)fw.onclick=()=>test(s,true);
   }
   show();

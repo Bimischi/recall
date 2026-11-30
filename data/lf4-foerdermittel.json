@@ -1,5 +1,26 @@
 {
 "id":"lf4-foerdermittel","fach":"Lernfeld 4","titel":"Fördermittel & Förderhilfsmittel","quelle":"Fördermittel für den innerbetrieblichen Transport",
+"lernen":[
+{"t":"baum","titel":"Mittel im innerbetrieblichen Materialfluss","wurzel":"Zur Realisierung der Ziele werden eingesetzt","aeste":[
+ {"n":"Förderhilfsmittel (FHM)","d":"Alle Lademittel, die das Fördergut schützen und es lade-, transport- und lagerfähig machen","b":["Palette","Kanister","Sack"]},
+ {"n":"Fördermittel","d":"Alle Transportmittel für den innerbetrieblichen Materialfluss","b":["Stapler","Kran","Gurtförderer"]}]},
+{"t":"baum","titel":"Förderhilfsmittel","wurzel":"Förderhilfsmittel (FHM)","aeste":[
+ {"n":"Paletten","b":["Einwegpaletten","Mehrwegpaletten","Gitterboxpaletten","Sonderpaletten"]},
+ {"n":"Formstabile Behälter","d":"behalten ihre Form","b":["Lagerkästen","Boxen","Tablare","Fässer","Kanister"]},
+ {"n":"Formlabile Packmittel","d":"nicht formfest, weich","b":["Netze","Säcke","Beutel","Planen"]}]},
+{"t":"baum","titel":"Fördermittel","wurzel":"Fördermittel","aeste":[
+ {"n":"Unstetige Fördermittel","b":["Flurförderfahrzeuge","Hebezeuge","Regalförderzeuge","Aufzüge"]},
+ {"n":"Stetige Fördermittel (Stetigförderer)","b":["Flurfreie Stetigförderer (an der Decke)","Flurgebundene Stetigförderer (am/im Boden)"]}]},
+{"t":"baum","titel":"Unstetige Fördermittel","wurzel":"Unstetige Fördermittel","aeste":[
+ {"n":"Flurförderfahrzeuge","b":["Stapler","Hubwagen","FTS"]},
+ {"n":"Hebezeuge","b":["Kran"]},
+ {"n":"Regalförderzeuge","b":["Regalbediengerät"]},
+ {"n":"Aufzüge","d":"arbeiten vertikal, mit begrenztem Volumen und begrenzter Tragfähigkeit"}]},
+{"t":"baum","titel":"Flurförderfahrzeuge","wurzel":"Flurförderfahrzeuge","aeste":[
+ {"n":"Gleislos","b":["Hubwagen","Stapler"]},
+ {"n":"Gleisgebunden","b":["Plattformwagen","Kipploren"]},
+ {"n":"Spurgeführt","b":["Fahrerlose Transportsysteme (FTS)"]}]}
+],
 "karten":[
 {"v":"Definition: Fördermittel","r":"Fördermittel sind alle Transportmittel für den innerbetrieblichen Materialfluss."},
 {"v":"Definition: Förderhilfsmittel (FHM)","r":"Unter FHM werden alle Lademittel verstanden, die das Fördergut schützen und es lade-, transport- und lagerfähig machen."},

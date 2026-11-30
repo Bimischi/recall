@@ -1,5 +1,14 @@
 {
 "id":"lf4-stetigfoerderer","fach":"Lernfeld 4","titel":"Stetigförderer","quelle":"Arbeitsblatt Stetigförderer (23.11.)",
+"lernen":[
+{"t":"baum","titel":"Aufgliederung der Stetigförderer","wurzel":"Stetigförderer","aeste":[
+ {"n":"Flurfreie Stetigförderer","d":"befördern das Gut an einer Deckenschiene","b":["Kreiskettenförderer","Power-and-Free-Förderer","Elektrohängebahn"]},
+ {"n":"Flurgebundene Stetigförderer","d":"befördern das Gut am Boden bzw. im Boden","b":["Unterflurschleppkettenförderer","Rollenbahn / Röllchenbahn","Kettenförderer","Gurtförderer"]}]},
+{"t":"liste","titel":"Arbeitsweise","punkte":["Linienförmiger, gleichbleibender Förderweg","Transportieren die Güter ständig oder taktweise","Fördergut wird manuell oder automatisch aufgelegt bzw. entnommen"]},
+{"t":"merke","titel":"Eignung","text":"Stetigförderer sind vorteilhaft, wenn große Stückzahlen befördert werden müssen (Massenfertigung)."},
+{"t":"pc","titel":"Vorteile und Nachteile","pro":["Dauernde Beförderungsbereitschaft","Niedriger Personalbedarf","Hohe Automation","Keine Leerfahrten","Relativ niedrige Betriebskosten"],"contra":["Hohe Investitionskosten bei Automatisierung","Ortsgebunden","Wenig flexibel","Erst bei großer Auslastung wirtschaftlich","Nur für bestimmtes Fördergut geeignet","Stillstand des Materialflusses bei Ausfall"]},
+{"t":"merke","titel":"Vom Bilderblatt","text":"Auch das Becherwerk ist ein Stetigförderer. Power-and-Free-Förderer erkennt man an Laufwagen (Trolleys), die von einer umlaufenden Kette gezogen und an Stoppstationen angehalten werden."}
+],
 "karten":[
 {"v":"Was machen flurfreie Stetigförderer?","r":"Sie befördern das Gut an einer Deckenschiene."},
 {"v":"Beispiele für flurfreie Stetigförderer?","r":"Kreiskettenförderer, Power-and-Free-Förderer, Elektrohängebahn."},
