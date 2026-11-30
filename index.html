@@ -24,7 +24,19 @@
 *{box-sizing:border-box}
 body{background:var(--bg);color:var(--ink);font-family:var(--body);font-size:16px;line-height:1.55}
 .wrap{max-width:860px;margin:0 auto;padding-block:28px 60px;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
-header{display:flex;align-items:baseline;justify-content:space-between;gap:12px;flex-wrap:wrap;margin-bottom:22px}
+header{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap;margin-bottom:22px}
+.brand{display:flex;align-items:center;gap:18px;flex-wrap:wrap}
+.tabs{display:flex;gap:4px;background:var(--surface);border:1px solid var(--line);border-radius:999px;padding:4px}
+.tab{border:none;border-radius:999px;padding:.4em 1.05em;background:transparent;font-weight:500}
+.tab[aria-selected="true"]{background:var(--ink);color:var(--bg)}
+.mixbtn{border-radius:999px;border:1.5px solid var(--accent);color:var(--accent);font-weight:600;padding:.45em 1.05em;background:var(--surface)}
+.mixbtn:hover{background:var(--accent);color:var(--accent-ink)}
+.mods{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:12px}
+.mod{display:grid;gap:6px;align-content:start;text-align:left;padding:18px;border-radius:14px}
+.mod b{font-family:var(--display);font-size:1.15rem}
+.mod .st{font-size:.82rem;color:var(--muted);margin-top:4px}
+.mod .st.ok{color:var(--good)}
+.lf{margin-bottom:24px}
 h1{font-family:var(--display);font-weight:800;font-size:2rem;margin:0;letter-spacing:-.01em}
 h1 span{background:linear-gradient(transparent 55%,var(--mark) 55%);padding:0 .1em}
 h2{font-family:var(--display);font-weight:700;font-size:1.45rem;margin:0;text-wrap:balance}
@@ -69,7 +81,8 @@ textarea{width:100%;min-height:120px;font:inherit;padding:12px;border-radius:10p
 .big{font-family:var(--display);font-weight:800;font-size:4rem;line-height:1;font-variant-numeric:tabular-nums}
 .note{display:inline-block;margin-top:8px;background:var(--mark);padding:.15em .6em;border-radius:6px;font-weight:600}
 .empty{padding:28px;border:2px dashed var(--line);border-radius:14px;text-align:center;color:var(--muted)}
-footer{margin-top:36px;font-size:.8rem;color:var(--muted)}
+footer{margin-top:36px;font-size:.8rem;color:var(--muted);display:flex;justify-content:space-between;align-items:flex-end;gap:16px;flex-wrap:wrap}
+footer #stand{font-variant-numeric:tabular-nums;white-space:nowrap;margin-left:auto}
 .mode.feature{border:2px solid var(--accent);background:linear-gradient(135deg,var(--surface) 70%,var(--mark) 300%)}
 .mode .badge{justify-self:start;font-size:.7rem;letter-spacing:.06em;text-transform:uppercase;font-weight:600;background:var(--accent);color:var(--accent-ink);padding:.1em .55em;border-radius:6px}
 .sheet{display:grid;gap:14px}
@@ -174,11 +187,12 @@ footer{margin-top:36px;font-size:.8rem;color:var(--muted)}
 
 <div class="wrap">
   <header>
-    <h1><span>Recall</span></h1>
-    <span class="muted small" id="stand"></span>
+    <div class="brand"><h1><span>Recall</span></h1>
+      <nav class="tabs" aria-label="Bereiche"><button class="tab" data-tab="weg" aria-selected="true">Lernweg</button><button class="tab" data-tab="lernen" aria-selected="false">Lernen</button></nav></div>
+    <button class="mixbtn" id="mixbtn" hidden>Gesamttest</button>
   </header>
   <main id="app"><p class="muted">Lernsets werden geladen …</p></main>
-  <footer>Dein Fortschritt wird nur in diesem Browser gespeichert. Tastatur: Leertaste dreht Karten um, 1–4 wählt Antworten, Enter geht weiter.</footer>
+  <footer><span>Dein Fortschritt wird nur in diesem Browser gespeichert. Tastatur: Leertaste dreht Karten um, 1–4 wählt Antworten, Enter geht weiter.</span><span id="stand"></span></footer>
 </div>
 
 <script>
@@ -198,24 +212,45 @@ async function load(){
     const res=await Promise.all(idx.sets.map(f=>fetch('data/'+f,{cache:'no-store'}).then(r=>r.json()).catch(()=>null)));
     SETS=res.filter(Boolean).map(s=>({lernen:[],karten:[],fragen:[],frei:[],pruefung:[],...s}));
     document.getElementById('stand').textContent=SETS.length+' Lernset'+(SETS.length===1?'':'s');
+    document.getElementById('mixbtn').hidden=!mixFaecher().length;
+    document.getElementById('mixbtn').onclick=mixStart;
+    document.querySelectorAll('.tab').forEach(b=>b.onclick=()=>b.dataset.tab==='lernen'?lernTab():home());
     home();
   }catch(e){app.innerHTML='<div class="empty">Die Lernsets konnten nicht geladen werden. Lade die Seite neu.</div>'}
 }
 
-function home(){
+let TAB='weg';
+function setTab(t){TAB=t;document.querySelectorAll('.tab').forEach(b=>b.setAttribute('aria-selected',String(b.dataset.tab===t)))}
+const mixFaecher=()=>[...new Set(SETS.map(s=>s.fach))].filter(f=>SETS.filter(s=>s.fach===f).length>1).sort();
+function mixStart(){
+  const fs=mixFaecher();if(fs.length===1)return mix(fs[0]);
   keyFn=null;
+  app.innerHTML=`${back()}<h2 style="margin-top:8px">Gesamttest</h2><p class="muted small">Wähle das Lernfeld.</p><div class="list">${fs.map(f=>`<button class="set" data-f="${esc(f)}"><div class="t">${esc(f)}</div><div class="meta">${SETS.filter(s=>s.fach===f).length} Themen</div></button>`).join('')}</div>`;
+  bindBack();app.querySelectorAll('[data-f]').forEach(b=>b.onclick=()=>mix(b.dataset.f));
+}
+
+function lernTab(){
+  setTab('lernen');keyFn=null;
+  const faecher=[...new Set(SETS.map(s=>s.fach))].sort();
+  app.innerHTML=`<h2 style="margin:4px 0 2px">Lernen</h2><p class="muted small" style="margin:0 0 20px">Das Wichtigste aus allen Modulen. Tippe ein Modul an, um die Übersichten zu öffnen.</p>
+  ${faecher.map(f=>{const mods=SETS.filter(s=>s.fach===f&&s.lernen.length);return mods.length?`<section class="lf"><span class="lbl">${esc(f)}</span><div class="mods">${mods.map(s=>{const p=prog(s);
+    return `<button class="mod" data-id="${esc(s.id)}"><b>${esc(s.titel)}</b><span class="muted small">${s.lernen.map(b=>esc(b.titel)).join(' · ')}</span><span class="st ${p.read?'ok':''}">${p.read?'✓ Gelesen':s.lernen.length+' Übersichten'}</span></button>`}).join('')}</div></section>`:''}).join('')||'<div class="empty">Noch keine Lerninhalte.</div>'}`;
+  app.querySelectorAll('.mod').forEach(b=>b.onclick=()=>lernen(SETS.find(s=>s.id===b.dataset.id)));
+  window.scrollTo(0,0);
+}
+
+function home(){
+  setTab('weg');keyFn=null;
   const faecher=['Alle',...[...new Set(SETS.map(s=>s.fach))].sort()];
   if(!faecher.includes(FACH))FACH='Alle';
   const list=SETS.filter(s=>FACH==='Alle'||s.fach===FACH);
   app.innerHTML=`<div class="chips" role="group" aria-label="Fach">${faecher.map(f=>`<button class="chip" aria-pressed="${f===FACH}" data-f="${esc(f)}">${esc(f)}</button>`).join('')}</div>
-  ${[...new Set(list.map(s=>s.fach))].filter(f=>SETS.filter(s=>s.fach===f).length>1).map(f=>`<button class="mixcard" data-mix="${esc(f)}"><span><span class="lbl" style="margin:0 0 2px">${esc(f)}</span><b>Gesamttest</b><br><span class="muted small">Mehrere Themen auswählen und gemischt abfragen</span></span><span class="go">Zusammenstellen →</span></button>`).join('')}
   <div class="list">${list.map(s=>{const p=prog(s),d=stepsDone(s,p);
     return `<button class="set" data-id="${esc(s.id)}"><div class="t"><span class="tag">${esc(s.fach)}</span>${esc(s.titel)}</div>
     <div class="meta"><span class="dots">${d.map(x=>`<i class="${x?'on':''}"></i>`).join('')}</span>${d.every(Boolean)?'Alle Schritte geschafft':`Schritt ${d.indexOf(false)+1} von 3`} · ${s.lernen.length} Themen · ${s.fragen.length} Testfragen · ${s.pruefung.length} Prüfungsaufgaben</div>
     <div class="score">${p.pruefBest!=null?p.pruefBest+' %':p.last!=null?p.last+' %':'<span class="muted small">neu</span>'}</div></button>`}).join('')||'<div class="empty">Noch keine Lernsets in diesem Fach.</div>'}</div>`;
   app.querySelectorAll('.chip').forEach(b=>b.onclick=()=>{FACH=b.dataset.f;home()});
   app.querySelectorAll('.set').forEach(b=>b.onclick=()=>setView(SETS.find(s=>s.id===b.dataset.id)));
-  app.querySelectorAll('[data-mix]').forEach(b=>b.onclick=()=>mix(b.dataset.mix));
 }
 
 function buildMix(fach,ids,art,len){
@@ -295,13 +330,14 @@ function lernen(s){
     if(b.t==='merke')return `<section class="blk merke"><span class="tagm">Merke</span>${h}<p style="margin:0">${esc(b.text)}</p></section>`;
     if(b.t==='pc')return `<section class="blk">${h}<div class="pc"><div class="pro"><h4>+ Vorteile</h4><ul>${li(b.pro)}</ul></div><div class="con"><h4>− Nachteile</h4><ul>${li(b.contra)}</ul></div></div></section>`;
     return ''};
-  app.innerHTML=`${back(s)}<span class="lbl" style="margin:10px 0 2px">Schritt 1 von 3</span><h2>Wichtiges: ${esc(s.titel)}</h2>
+  const fromTab=TAB==='lernen';
+  app.innerHTML=`${fromTab?'<button class="link" id="back">← Zurück zu Lernen</button>':back(s)}<span class="lbl" style="margin:10px 0 2px">${fromTab?esc(s.fach):'Schritt 1 von 3'}</span><h2>Wichtiges: ${esc(s.titel)}</h2>
   <p class="muted small" style="margin:4px 0 18px">Lies dir alles in Ruhe durch. Genau das kommt in den Tests dran.</p>
   ${s.lernen.map(blk).join('')}
-  <div class="row"><button id="b2">Zurück zum Lernweg</button><button class="primary" id="go2">Verstanden, weiter zu den Testaufgaben</button></div>`;
-  bindBack(s);
-  document.getElementById('b2').onclick=()=>setView(s);
-  document.getElementById('go2').onclick=()=>{const p=prog(s);p.read=1;save(s,p);s.fragen.length?test(s,false):setView(s)};
+  <div class="row"><button id="b2">${fromTab?'Zurück zu Lernen':'Zurück zum Lernweg'}</button><button class="primary" id="go2">Verstanden, weiter zu den Testaufgaben</button></div>`;
+  if(fromTab)document.getElementById('back').onclick=lernTab;else bindBack(s);
+  document.getElementById('b2').onclick=()=>fromTab?lernTab():setView(s);
+  document.getElementById('go2').onclick=()=>{const p=prog(s);p.read=1;save(s,p);setTab('weg');s.fragen.length?test(s,false):setView(s)};
   window.scrollTo(0,0);
 }
 
