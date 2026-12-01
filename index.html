@@ -82,7 +82,10 @@ textarea{width:100%;min-height:120px;font:inherit;padding:12px;border-radius:10p
 .note{display:inline-block;margin-top:8px;background:var(--mark);padding:.15em .6em;border-radius:6px;font-weight:600}
 .empty{padding:28px;border:2px dashed var(--line);border-radius:14px;text-align:center;color:var(--muted)}
 footer{margin-top:36px;font-size:.8rem;color:var(--muted);display:flex;justify-content:space-between;align-items:flex-end;gap:16px;flex-wrap:wrap}
-footer #stand{font-variant-numeric:tabular-nums;white-space:nowrap;margin-left:auto}
+footer .fr{margin-left:auto;display:flex;gap:14px;align-items:baseline;white-space:nowrap}
+footer #stand{font-variant-numeric:tabular-nums}
+button.flink{font-size:inherit;color:var(--muted);text-decoration:underline;text-underline-offset:2px;padding:0}
+.legal{max-width:560px;line-height:1.6}.legal h3{font-size:1rem;margin:22px 0 4px}.legal p{margin:0 0 8px}.legal a{color:var(--accent)}
 .mode.feature{border:2px solid var(--accent);background:linear-gradient(135deg,var(--surface) 70%,var(--mark) 300%)}
 .mode .badge{justify-self:start;font-size:.7rem;letter-spacing:.06em;text-transform:uppercase;font-weight:600;background:var(--accent);color:var(--accent-ink);padding:.1em .55em;border-radius:6px}
 .sheet{display:grid;gap:14px}
@@ -192,7 +195,7 @@ footer #stand{font-variant-numeric:tabular-nums;white-space:nowrap;margin-left:a
     <button class="mixbtn" id="mixbtn" hidden>Gesamttest</button>
   </header>
   <main id="app"><p class="muted">Lernsets werden geladen …</p></main>
-  <footer><span>Dein Fortschritt wird nur in diesem Browser gespeichert. Tastatur: Leertaste dreht Karten um, 1–4 wählt Antworten, Enter geht weiter.</span><span id="stand"></span></footer>
+  <footer><span>Dein Fortschritt wird nur in diesem Browser gespeichert. Tastatur: Leertaste dreht Karten um, 1–4 wählt Antworten, Enter geht weiter.</span><span class="fr"><button class="link flink" id="imp">Impressum</button><span id="stand"></span></span></footer>
 </div>
 
 <script>
@@ -205,6 +208,7 @@ const prog=s=>Object.assign({karten:{},wrong:[],best:null,last:null},store.get('
 const save=(s,p)=>store.set('p:'+s.id,p);
 const note=p=>p>=92?1:p>=81?2:p>=67?3:p>=50?4:p>=30?5:6;
 document.addEventListener('keydown',e=>{if(keyFn&&!(e.target.tagName==='TEXTAREA'))keyFn(e)});
+document.getElementById('imp').onclick=()=>impressum();
 
 async function load(){
   try{
@@ -227,6 +231,16 @@ function mixStart(){
   keyFn=null;
   app.innerHTML=`${back()}<h2 style="margin-top:8px">Gesamttest</h2><p class="muted small">Wähle das Lernfeld.</p><div class="list">${fs.map(f=>`<button class="set" data-f="${esc(f)}"><div class="t">${esc(f)}</div><div class="meta">${SETS.filter(s=>s.fach===f).length} Themen</div></button>`).join('')}</div>`;
   bindBack();app.querySelectorAll('[data-f]').forEach(b=>b.onclick=()=>mix(b.dataset.f));
+}
+
+function impressum(){
+  setTab('');keyFn=null;
+  app.innerHTML=`${back()}<section class="legal"><h2 style="margin:8px 0 2px">Impressum</h2><p class="muted small" style="margin-bottom:18px">Angaben gemäß § 5 DDG</p>
+  <p>Dustin Lucas<br>Hopfenmarkt 3<br>06449 Aschersleben</p>
+  <p>E-Mail: <a href="mailto:dustin.lucas@outlook.de">dustin.lucas@outlook.de</a></p>
+  <h3>Hinweis</h3><p>Recall ist ein privates, nicht-kommerzielles Lernprojekt. Die Inhalte sind eigene Zusammenfassungen aus dem Berufsschulunterricht und ohne Gewähr auf Vollständigkeit oder Richtigkeit.</p>
+  <h3>Datenschutz</h3><p>Dein Lernfortschritt wird nur lokal in deinem Browser gespeichert und nicht an mich übertragen. Es gibt keine Cookies, kein Tracking und keine Werbung. Die Seite wird über GitHub Pages bereitgestellt; GitHub verarbeitet beim Aufruf technisch notwendige Daten wie deine IP-Adresse. Die Schriften werden von Google Fonts geladen.</p></section>`;
+  bindBack();window.scrollTo(0,0);
 }
 
 function lernTab(){
