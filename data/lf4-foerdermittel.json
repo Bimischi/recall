@@ -1,5 +1,5 @@
 {
-"id":"lf4-foerdermittel","fach":"Lernfeld 4","titel":"Fördermittel & Förderhilfsmittel","quelle":"Fördermittel für den innerbetrieblichen Transport",
+"id":"lf4-foerdermittel","fach":"Lernfeld 4","titel":"Fördermittel (unstetig & stetig) und Förderhilfsmittel","quelle":"Fördermittel für den innerbetrieblichen Transport · Arbeitsblatt Stetigförderer (23.11.)",
 "lernen":[
 {"t":"baum","titel":"Mittel im innerbetrieblichen Materialfluss","wurzel":"Zur Realisierung der Ziele werden eingesetzt","aeste":[
  {"n":"Förderhilfsmittel (FHM)","d":"Alle Lademittel, die das Fördergut schützen und es lade-, transport- und lagerfähig machen","b":["Palette","Kanister","Sack"]},
@@ -8,9 +8,10 @@
  {"n":"Paletten","b":["Einwegpaletten","Mehrwegpaletten","Gitterboxpaletten","Sonderpaletten"]},
  {"n":"Formstabile Behälter","d":"behalten ihre Form","b":["Lagerkästen","Boxen","Tablare","Fässer","Kanister"]},
  {"n":"Formlabile Packmittel","d":"nicht formfest, weich","b":["Netze","Säcke","Beutel","Planen"]}]},
-{"t":"baum","titel":"Fördermittel","wurzel":"Fördermittel","aeste":[
- {"n":"Unstetige Fördermittel","b":["Flurförderfahrzeuge","Hebezeuge","Regalförderzeuge","Aufzüge"]},
- {"n":"Stetige Fördermittel (Stetigförderer)","b":["Flurfreie Stetigförderer (an der Decke)","Flurgebundene Stetigförderer (am/im Boden)"]}]},
+{"t":"baum","titel":"Fördermittel: unstetig und stetig","wurzel":"Fördermittel","aeste":[
+ {"n":"Unstetige Fördermittel","d":"befördern das Gut in einzelnen Fahrten, frei einsetzbar","b":["Flurförderfahrzeuge","Hebezeuge","Regalförderzeuge","Aufzüge"]},
+ {"n":"Stetige Fördermittel (Stetigförderer)","d":"befördern das Gut ständig oder taktweise auf einem festen Weg","b":["Flurfreie Stetigförderer (an der Decke)","Flurgebundene Stetigförderer (am/im Boden)"]}]},
+{"t":"merke","titel":"Unstetig oder stetig?","text":"Unstetige Fördermittel (z. B. Stapler, Kran) fahren einzelne Transporte. Sie sind flexibel, haben aber Leerfahrten und brauchen meist einen Fahrer. Stetigförderer (z. B. Gurtförderer, Rollenbahn) fördern ständig oder taktweise auf einem festen Weg: keine Leerfahrten und wenig Personal, aber ortsgebunden und wenig flexibel."},
 {"t":"baum","titel":"Unstetige Fördermittel","wurzel":"Unstetige Fördermittel","aeste":[
  {"n":"Flurförderfahrzeuge","b":["Stapler","Hubwagen","FTS"]},
  {"n":"Hebezeuge","b":["Kran"]},
@@ -19,7 +20,14 @@
 {"t":"baum","titel":"Flurförderfahrzeuge","wurzel":"Flurförderfahrzeuge","aeste":[
  {"n":"Gleislos","b":["Hubwagen","Stapler"]},
  {"n":"Gleisgebunden","b":["Plattformwagen","Kipploren"]},
- {"n":"Spurgeführt","b":["Fahrerlose Transportsysteme (FTS)"]}]}
+ {"n":"Spurgeführt","b":["Fahrerlose Transportsysteme (FTS)"]}]},
+{"t":"baum","titel":"Stetige Fördermittel (Stetigförderer)","wurzel":"Stetigförderer","aeste":[
+ {"n":"Flurfreie Stetigförderer","d":"befördern das Gut an einer Deckenschiene","b":["Kreiskettenförderer","Power-and-Free-Förderer","Elektrohängebahn"]},
+ {"n":"Flurgebundene Stetigförderer","d":"befördern das Gut am Boden bzw. im Boden","b":["Unterflurschleppkettenförderer","Rollenbahn / Röllchenbahn","Kettenförderer","Gurtförderer"]}]},
+{"t":"liste","titel":"Arbeitsweise der Stetigförderer","punkte":["Linienförmiger, gleichbleibender Förderweg","Transportieren die Güter ständig oder taktweise","Fördergut wird manuell oder automatisch aufgelegt bzw. entnommen"]},
+{"t":"merke","titel":"Eignung der Stetigförderer","text":"Stetigförderer sind vorteilhaft, wenn große Stückzahlen befördert werden müssen (Massenfertigung)."},
+{"t":"pc","titel":"Stetigförderer: Vorteile und Nachteile","pro":["Dauernde Beförderungsbereitschaft","Niedriger Personalbedarf","Hohe Automation","Keine Leerfahrten","Relativ niedrige Betriebskosten"],"contra":["Hohe Investitionskosten bei Automatisierung","Ortsgebunden","Wenig flexibel","Erst bei großer Auslastung wirtschaftlich","Nur für bestimmtes Fördergut geeignet","Stillstand des Materialflusses bei Ausfall"]},
+{"t":"merke","titel":"Vom Bilderblatt","text":"Auch das Becherwerk ist ein Stetigförderer. Power-and-Free-Förderer erkennt man an Laufwagen (Trolleys), die von einer umlaufenden Kette gezogen und an Stoppstationen angehalten werden."}
 ],
 "karten":[
 {"v":"Definition: Fördermittel","r":"Fördermittel sind alle Transportmittel für den innerbetrieblichen Materialfluss."},
@@ -35,7 +43,17 @@
 {"v":"Beispiel für ein Hebezeug?","r":"Kran."},
 {"v":"Beispiel für ein Regalförderzeug?","r":"Regalbediengerät."},
 {"v":"Was ist typisch für Aufzüge?","r":"Sie arbeiten senkrecht (vertikal), mit begrenztem Volumen und begrenzter Tragfähigkeit."},
-{"v":"Welche 2 Arten stetiger Fördermittel gibt es?","r":"Flurfreie Stetigförderer (an der Decke) und flurgebundene Stetigförderer (am bzw. im Boden)."}
+{"v":"Welche 2 Arten stetiger Fördermittel gibt es?","r":"Flurfreie Stetigförderer (an der Decke) und flurgebundene Stetigförderer (am bzw. im Boden)."},
+{"v":"Was machen flurfreie Stetigförderer?","r":"Sie befördern das Gut an einer Deckenschiene."},
+{"v":"Beispiele für flurfreie Stetigförderer?","r":"Kreiskettenförderer, Power-and-Free-Förderer, Elektrohängebahn."},
+{"v":"Was machen flurgebundene Stetigförderer?","r":"Sie befördern das Gut am Boden bzw. im Boden."},
+{"v":"Beispiele für flurgebundene Stetigförderer?","r":"Unterflurschleppkettenförderer, Rollenbahnen / Röllchenbahnen, Kettenförderer, Gurtförderer."},
+{"v":"Wie arbeiten Stetigförderer? (3 Punkte)","r":"1. Sie haben einen linienförmigen, gleichbleibenden Förderweg.\n2. Sie transportieren die Güter ständig oder taktweise.\n3. Das Fördergut kann manuell oder automatisch auf den sich bewegenden Stetigförderer gelegt bzw. entnommen werden."},
+{"v":"Wann sind Stetigförderer geeignet?","r":"Wenn große Stückzahlen befördert werden müssen (Massenfertigung)."},
+{"v":"Vorteile von Stetigförderern (5)","r":"Dauernde Beförderungsbereitschaft, niedriger Personalbedarf, hohe Automation, keine Leerfahrten, relativ niedrige Betriebskosten."},
+{"v":"Nachteile von Stetigförderern (6)","r":"Hohe Investitionskosten bei Automatisierung, ortsgebunden, wenig flexibel, erst bei großer Auslastung wirtschaftlich, nur für bestimmtes Fördergut geeignet, Stillstand des Materialflusses bei Ausfall."},
+{"v":"Welche Stetigförderer waren auf dem Bilder-Arbeitsblatt (Seite 1)?","r":"Kettenförderer, Rollenbahn, Unterflurschleppkettenförderer, Röllchenbahn, Gurtförderer, Becherwerk."},
+{"v":"Woran erkennt man einen Power-and-Free-Förderer?","r":"Flurfrei an der Decke: Eine umlaufende Kette (Power Chain) zieht Laufwagen (Trolleys), die an Stoppstationen angehalten und wieder mitgenommen werden können."}
 ],
 "fragen":[
 {"f":"Zu welcher Gruppe der Förderhilfsmittel gehört eine Gitterboxpalette?","a":["Paletten","Formstabile Behälter","Formlabile Packmittel","Flurförderfahrzeuge"],"k":0,"e":"Paletten: Einweg-, Mehrweg-, Gitterbox- und Sonderpaletten."},
@@ -51,27 +69,57 @@
 {"f":"Welche Aussage über Förderhilfsmittel ist richtig?","a":["Sie schützen das Fördergut und machen es lade-, transport- und lagerfähig","Sie transportieren Güter selbstständig durch den Betrieb","Es sind immer Fahrzeuge","Sie werden nur im außerbetrieblichen Materialfluss genutzt"],"k":0,"e":"FHM sind Lademittel, die selbst nichts bewegen."},
 {"f":"Welches davon ist ein Fördermittel (kein Förderhilfsmittel)?","a":["Hubwagen","Europalette","Fass","Plane"],"k":0,"e":"Der Hubwagen transportiert. Palette, Fass und Plane sind Lademittel (FHM)."},
 {"f":"Was ist typisch für Aufzüge?","a":["Sie arbeiten vertikal mit begrenztem Volumen und Tragfähigkeit","Sie fahren waagerecht auf Schienen","Sie haben unbegrenzte Tragfähigkeit","Sie sind formlabile Packmittel"],"k":0,"e":"Aufzüge arbeiten senkrecht und sind in Volumen und Tragfähigkeit begrenzt."},
-{"f":"Fördermittel werden unterteilt in …","a":["unstetige und stetige Fördermittel","Paletten und Behälter","innerbetriebliche und außerbetriebliche","formstabile und formlabile"],"k":0,"e":"Unstetig (z. B. Stapler) und stetig (Stetigförderer)."}
+{"f":"Fördermittel werden unterteilt in …","a":["unstetige und stetige Fördermittel","Paletten und Behälter","innerbetriebliche und außerbetriebliche","formstabile und formlabile"],"k":0,"e":"Unstetig (z. B. Stapler) und stetig (Stetigförderer)."},
+{"f":"Eine Elektrohängebahn ist ein …","a":["flurfreier Stetigförderer","flurgebundener Stetigförderer","gleisloses Flurförderfahrzeug","Hebezeug"],"k":0,"e":"Sie hängt an einer Deckenschiene."},
+{"f":"Ein Gurtförderer ist ein …","a":["flurgebundener Stetigförderer","flurfreier Stetigförderer","Regalförderzeug","Förderhilfsmittel"],"k":0,"e":"Er fördert am Boden."},
+{"f":"Ein Unterflurschleppkettenförderer ist ein …","a":["flurgebundener Stetigförderer","flurfreier Stetigförderer","spurgeführtes Flurförderfahrzeug","Aufzug"],"k":0,"e":"Die Kette läuft im Boden, deshalb flurgebunden."},
+{"f":"Ein Power-and-Free-Förderer ist ein …","a":["flurfreier Stetigförderer","flurgebundener Stetigförderer","gleisgebundenes Flurförderfahrzeug","Hebezeug"],"k":0,"e":"Er läuft an der Decke."},
+{"f":"Ein Kreiskettenförderer ist ein …","a":["flurfreier Stetigförderer","flurgebundener Stetigförderer","Regalförderzeug","formstabiler Behälter"],"k":0,"e":"Kreiskettenförderer laufen an einer Deckenschiene."},
+{"f":"Rollenbahnen und Röllchenbahnen sind …","a":["flurgebundene Stetigförderer","flurfreie Stetigförderer","Hebezeuge","Förderhilfsmittel"],"k":0,"e":"Sie stehen am Boden."},
+{"f":"Welche Anlage ist ein Stetigförderer?","a":["Becherwerk","Gabelstapler","Kran","Hubwagen"],"k":0,"e":"Stapler und Hubwagen sind Flurförderfahrzeuge, der Kran ist ein Hebezeug."},
+{"f":"Wann sind Stetigförderer vorteilhaft?","a":["Wenn große Stückzahlen befördert werden müssen (Massenfertigung)","Bei Einzelstücken mit ständig wechselnder Größe","Wenn sich die Förderwege häufig ändern","Nur im außerbetrieblichen Materialfluss"],"k":0,"e":"Sie lohnen sich erst bei großer Auslastung."},
+{"f":"Welcher ist ein VORTEIL von Stetigförderern?","a":["Keine Leerfahrten","Hohe Flexibilität","Niedrige Investitionskosten bei Automatisierung","Für jedes Fördergut geeignet"],"k":0,"e":"Weitere Vorteile: dauernde Beförderungsbereitschaft, niedriger Personalbedarf, hohe Automation, relativ niedrige Betriebskosten."},
+{"f":"Welcher ist ein NACHTEIL von Stetigförderern?","a":["Stillstand des Materialflusses bei Ausfall","Hoher Personalbedarf","Viele Leerfahrten","Hohe Betriebskosten"],"k":0,"e":"Fällt die Anlage aus, steht der ganze Materialfluss."},
+{"f":"Wie ist der Förderweg eines Stetigförderers?","a":["Linienförmig und gleichbleibend","Frei wählbar","Ändert sich mit jedem Auftrag","Nur senkrecht"],"k":0,"e":"Deshalb sind sie auch ortsgebunden und wenig flexibel."},
+{"f":"Wie transportieren Stetigförderer die Güter?","a":["Ständig oder taktweise","Nur auf Abruf mit einem Fahrer","Nur einmal pro Schicht","Nur nachts"],"k":0,"e":"Sie laufen dauernd oder im Takt."},
+{"f":"Warum gelten Stetigförderer als „wenig flexibel“?","a":["Sie sind ortsgebunden und haben einen festen Förderweg","Sie brauchen viel Personal","Sie machen viele Leerfahrten","Sie können nur Paletten transportieren"],"k":0,"e":"Der Förderweg ist fest eingebaut."},
+{"f":"Wie kommt das Fördergut auf den Stetigförderer?","a":["Manuell oder automatisch, während er sich bewegt","Nur mit einem Kran","Nur wenn die Anlage stillsteht","Nur automatisch"],"k":0,"e":"Auflegen und Entnehmen geht manuell oder automatisch."},
+{"f":"Ein Gabelstapler ist ein … Fördermittel.","a":["unstetiges","stetiges","flurfreies","formlabiles"],"k":0,"e":"Stapler fahren einzelne Transporte, also unstetig. Stetig sind z. B. Gurtförderer und Rollenbahnen."},
+{"f":"Ein Gurtförderer ist ein … Fördermittel.","a":["stetiges","unstetiges","spurgeführtes","gleisgebundenes"],"k":0,"e":"Er fördert ständig auf einem festen Weg: ein Stetigförderer."}
 ],
 "pruefung":[
-{"f":"Nenne die zwei Mittel, die zur Realisierung der Ziele im innerbetrieblichen Materialfluss eingesetzt werden.","n":2,"g":[["foerderhilfsmittel","fhm"],["foerdermittel"]],"l":"Förderhilfsmittel (FHM) und Fördermittel"},
-{"f":"Nenne die drei Gruppen der Förderhilfsmittel.","n":3,"g":[["palette"],["formstabil"],["formlabil"]],"l":"Paletten, formstabile Behälter, formlabile Packmittel"},
-{"f":"Nenne vier Palettenarten.","n":4,"g":[["einweg"],["mehrweg"],["gitterbox"],["sonder"],["europalette"]],"l":"Einwegpaletten, Mehrwegpaletten, Gitterboxpaletten, Sonderpaletten"},
-{"f":"Nenne vier formstabile Behälter.","n":4,"g":[["kasten","kaesten","kiste"],["box"],["tablar"],["fass","faesser"],["kanister"]],"l":"Lagerkästen, Boxen, Tablare, Fässer, Kanister"},
+{"f":"Nenne die zwei Mittel, die zur Realisierung der Ziele im innerbetrieblichen Materialfluss eingesetzt werden.","n":2,"g":[["foerderhilfsmittel","fhm","hilfsmittel"],["foerdermittel"]],"l":"Förderhilfsmittel (FHM) und Fördermittel"},
+{"f":"Nenne zwei der drei Gruppen der Förderhilfsmittel.","n":2,"g":[["palette"],["formstabil","behaelter"],["formlabil","packmittel"]],"l":"Paletten, formstabile Behälter, formlabile Packmittel"},
+{"f":"Nenne drei Palettenarten.","n":3,"g":[["einweg"],["mehrweg"],["gitterbox"],["sonder"],["europalette","europ"]],"l":"Einwegpaletten, Mehrwegpaletten, Gitterboxpaletten, Sonderpaletten"},
+{"f":"Nenne drei formstabile Behälter.","n":3,"g":[["kasten","kaesten","kiste"],["box"],["tablar"],["fass","faesser"],["kanister"]],"l":"Lagerkästen, Boxen, Tablare, Fässer, Kanister"},
 {"f":"Nenne drei formlabile Packmittel.","n":3,"g":[["netz"],["sack","saecke"],["beutel"],["plane"]],"l":"Netze, Säcke, Beutel, Planen"},
+{"f":"Nenne, wozu Förderhilfsmittel dienen.","n":2,"g":[["schuetz","schutz"],["ladefaehig","transportfaehig","lagerfaehig","lade","lager"]],"l":"Sie schützen das Fördergut und machen es lade-, transport- und lagerfähig"},
 {"f":"Nenne die zwei Hauptgruppen der Fördermittel.","n":2,"g":[["unstetig"],["stetig"]],"l":"Unstetige und stetige Fördermittel"},
-{"f":"Nenne die vier Gruppen der unstetigen Fördermittel.","n":4,"g":[["flurfoerder"],["hebezeug"],["regalfoerder","regalbedien"],["aufzug","aufzuege"]],"l":"Flurförderfahrzeuge, Hebezeuge, Regalförderzeuge, Aufzüge"},
-{"f":"Nenne die drei Arten von Flurförderfahrzeugen.","n":3,"g":[["gleislos"],["gleisgebunden"],["spurgefuehrt"]],"l":"Gleislose, gleisgebundene, spurgeführte"},
+{"f":"Nenne drei der vier Gruppen der unstetigen Fördermittel.","n":3,"g":[["flurfoerder"],["hebezeug"],["regalfoerder","regalbedien"],["aufzug","aufzuege"]],"l":"Flurförderfahrzeuge, Hebezeuge, Regalförderzeuge, Aufzüge"},
+{"f":"Nenne zwei der drei Arten von Flurförderfahrzeugen.","n":2,"g":[["gleislos"],["gleisgebunden"],["spurgefuehrt"]],"l":"Gleislose, gleisgebundene, spurgeführte"},
 {"f":"Nenne zwei Beispiele für gleislose Flurförderfahrzeuge.","n":2,"g":[["stapler"],["hubwagen"]],"l":"Hubwagen, Stapler"},
 {"f":"Nenne ein Beispiel für ein spurgeführtes Flurförderfahrzeug.","n":1,"g":[["fahrerlos","fts"]],"l":"Fahrerloses Transportsystem (FTS)"},
-{"f":"Nenne ein Beispiel für ein Hebezeug.","n":1,"g":[["kran"]],"l":"Kran"},
-{"f":"Nenne ein Beispiel für ein Regalförderzeug.","n":1,"g":[["regalbedien","rbg"]],"l":"Regalbediengerät"},
-{"f":"Definiere den Begriff Förderhilfsmittel.","t":"b","p":2,"l":"Unter FHM werden alle Lademittel verstanden, die das Fördergut schützen und es lade-, transport- und lagerfähig machen."}
+{"f":"Nenne je ein Beispiel für ein Hebezeug und ein Regalförderzeug.","n":2,"g":[["kran"],["regalbedien","rbg"]],"l":"Hebezeug: Kran · Regalförderzeug: Regalbediengerät"},
+{"f":"Nenne ein unstetiges und ein stetiges Fördermittel.","n":2,"g":[["stapler","hubwagen","kran","fts","fahrerlos","aufzug","regalbedien"],["gurt","rollenbahn","roellchen","kettenfoerder","haengebahn","becherwerk","power","unterflur","kreiskette"]],"l":"Unstetig z. B. Stapler, Hubwagen, Kran · Stetig z. B. Gurtförderer, Rollenbahn, Elektrohängebahn"},
+{"f":"Nenne die zwei Arten von Stetigförderern.","n":2,"g":[["flurfrei"],["flurgebunden"]],"l":"Flurfreie und flurgebundene Stetigförderer"},
+{"f":"Nenne zwei flurfreie Stetigförderer.","n":2,"g":[["kreiskette"],["power"],["elektrohaenge","haengebahn","ehb"]],"l":"Kreiskettenförderer, Power-and-Free-Förderer, Elektrohängebahn"},
+{"f":"Nenne zwei flurgebundene Stetigförderer.","n":2,"g":[["unterflur"],["rollenbahn","roellchen","rollbahn"],["kettenfoerder"],["gurt","band"],["becherwerk"]],"l":"Unterflurschleppkettenförderer, Rollen-/Röllchenbahn, Kettenförderer, Gurtförderer"},
+{"f":"Nenne drei Vorteile von Stetigförderern.","n":3,"g":[["bereitschaft","dauernd"],["personal"],["automation","automatisch","automatisier"],["leerfahrt"],["betriebskosten","kosten"]],"l":"Dauernde Beförderungsbereitschaft, niedriger Personalbedarf, hohe Automation, keine Leerfahrten, relativ niedrige Betriebskosten"},
+{"f":"Nenne drei Nachteile von Stetigförderern.","n":3,"g":[["investition","anschaffung","teuer"],["ortsgebunden","ortsfest"],["flexib"],["auslastung"],["bestimmt","foerdergut"],["stillstand","ausfall"]],"l":"Hohe Investitionskosten, ortsgebunden, wenig flexibel, erst bei großer Auslastung wirtschaftlich, nur für bestimmtes Fördergut, Stillstand bei Ausfall"},
+{"f":"Nenne, wann Stetigförderer besonders geeignet sind.","n":1,"g":[["stueckzahl","massenfertigung","massenproduktion","grosse menge","grossemenge","viele"]],"l":"Wenn große Stückzahlen befördert werden müssen (Massenfertigung)"},
+{"f":"Nenne, wo flurfreie und wo flurgebundene Stetigförderer das Gut befördern.","n":2,"g":[["decke"],["boden"]],"l":"Flurfrei: an einer Deckenschiene · Flurgebunden: am bzw. im Boden"},
+{"f":"Nenne die zwei Arten, wie Stetigförderer Güter transportieren.","n":2,"g":[["staendig","dauernd","kontinuierlich","durchgehend"],["takt"]],"l":"Ständig oder taktweise"},
+{"f":"Nenne den Stetigförderer, bei dem Laufwagen an Stoppstationen angehalten werden können.","n":1,"g":[["power"]],"l":"Power-and-Free-Förderer"},
+{"f":"Beschreibe die Arbeitsweise von Stetigförderern.","t":"b","p":3,"l":"1. Linienförmiger, gleichbleibender Förderweg. 2. Transport ständig oder taktweise. 3. Fördergut wird manuell oder automatisch aufgelegt bzw. entnommen."},
+{"f":"Beschreibe den Unterschied zwischen unstetigen und stetigen Fördermitteln.","t":"b","p":2,"l":"Unstetige Fördermittel (z. B. Stapler) befördern das Gut in einzelnen Fahrten und sind flexibel. Stetigförderer (z. B. Gurtförderer) befördern ständig oder taktweise auf einem festen Weg."}
 ],
 "frei":[
 {"f":"Erkläre den Unterschied zwischen Fördermitteln und Förderhilfsmitteln. Nenne je zwei Beispiele.","l":"Fördermittel sind Transportmittel, die Güter bewegen (z. B. Stapler, Kran). Förderhilfsmittel sind Lademittel, die das Gut schützen und lade-, transport- und lagerfähig machen (z. B. Palette, Kanister)."},
 {"f":"Ordne zu: Fass, Netz, Einwegpalette, Box, Beutel.","l":"Paletten: Einwegpalette. Formstabile Behälter: Fass, Box. Formlabile Packmittel: Netz, Beutel."},
 {"f":"Nenne die vier Gruppen der unstetigen Fördermittel mit je einem Beispiel.","l":"Flurförderfahrzeuge (Stapler), Hebezeuge (Kran), Regalförderzeuge (Regalbediengerät), Aufzüge."},
-{"f":"Nenne die drei Arten von Flurförderfahrzeugen mit Beispielen.","l":"Gleislos: Hubwagen, Stapler. Gleisgebunden: Plattformwagen, Kipploren. Spurgeführt: fahrerlose Transportsysteme."}
+{"f":"Nenne die drei Arten von Flurförderfahrzeugen mit Beispielen.","l":"Gleislos: Hubwagen, Stapler. Gleisgebunden: Plattformwagen, Kipploren. Spurgeführt: fahrerlose Transportsysteme."},
+{"f":"Nenne je drei Vor- und Nachteile von Stetigförderern.","l":"Vorteile z. B.: dauernde Beförderungsbereitschaft, niedriger Personalbedarf, keine Leerfahrten (auch: hohe Automation, relativ niedrige Betriebskosten). Nachteile z. B.: hohe Investitionskosten bei Automatisierung, wenig flexibel, Stillstand des Materialflusses bei Ausfall (auch: ortsgebunden, erst bei großer Auslastung wirtschaftlich, nur für bestimmtes Fördergut)."},
+{"f":"Erkläre den Unterschied zwischen flurfreien und flurgebundenen Stetigförderern. Nenne je zwei Beispiele.","l":"Flurfrei: befördern das Gut an einer Deckenschiene, z. B. Elektrohängebahn, Kreiskettenförderer. Flurgebunden: befördern das Gut am bzw. im Boden, z. B. Gurtförderer, Rollenbahn."},
+{"f":"Ein Betrieb stellt Einzelanfertigungen in wechselnden Größen her. Ist ein Stetigförderer sinnvoll? Begründe.","l":"Eher nicht: Stetigförderer lohnen sich bei großen Stückzahlen (Massenfertigung), sind erst bei großer Auslastung wirtschaftlich, wenig flexibel und nur für bestimmtes Fördergut geeignet. Besser ist ein unstetiges Fördermittel wie ein Stapler."}
 ]
 }

@@ -80,6 +80,7 @@ textarea{width:100%;min-height:120px;font:inherit;padding:12px;border-radius:10p
 .result{text-align:center;padding:30px 20px}
 .big{font-family:var(--display);font-weight:800;font-size:4rem;line-height:1;font-variant-numeric:tabular-nums}
 .note{display:inline-block;margin-top:8px;background:var(--mark);padding:.15em .6em;border-radius:6px;font-weight:600}
+.ihk{margin:12px auto 0;max-width:340px;text-align:left;font-size:.85rem}.ihk summary{cursor:pointer;color:var(--accent);text-align:center}.ihk table{width:100%;border-collapse:collapse;margin-top:8px}.ihk td{padding:4px 6px;border-bottom:1px solid var(--line)}.ihk td:nth-child(2){text-align:center;font-weight:600}
 .empty{padding:28px;border:2px dashed var(--line);border-radius:14px;text-align:center;color:var(--muted)}
 footer{margin-top:36px;font-size:.8rem;color:var(--muted);display:flex;justify-content:space-between;align-items:flex-end;gap:16px;flex-wrap:wrap}
 footer .fr{margin-left:auto;display:flex;gap:14px;align-items:baseline;white-space:nowrap}
@@ -207,6 +208,11 @@ const store={get(k,d){try{const v=localStorage.getItem('lz:'+k);return v?JSON.pa
 const prog=s=>Object.assign({karten:{},wrong:[],best:null,last:null},store.get('p:'+s.id,{}));
 const save=(s,p)=>store.set('p:'+s.id,p);
 const note=p=>p>=92?1:p>=81?2:p>=67?3:p>=50?4:p>=30?5:6;
+const NOTEN=['sehr gut','gut','befriedigend','ausreichend','mangelhaft','ungenügend'];
+const noteTxt=p=>'Note '+note(p)+' · '+NOTEN[note(p)-1];
+const IHK=()=>`<details class="ihk"><summary>IHK-Notenschlüssel</summary><table>${[['100 – 92 %',1],['unter 92 – 81 %',2],['unter 81 – 67 %',3],['unter 67 – 50 %',4],['unter 50 – 30 %',5],['unter 30 – 0 %',6]].map(([r,n])=>`<tr><td>${r}</td><td>${n}</td><td>${NOTEN[n-1]}</td></tr>`).join('')}</table><p class="muted small">Bestanden ab 50 % (Note 4).</p></details>`;
+const TMAX=15,PMAX=12;
+const pCount=s=>Math.min(s.pruefung.filter(q=>q.t!=='b').length,PMAX)+(s.pruefung.some(q=>q.t==='b')?1:0);
 document.addEventListener('keydown',e=>{if(keyFn&&!(e.target.tagName==='TEXTAREA'))keyFn(e)});
 document.getElementById('imp').onclick=()=>impressum();document.getElementById('ds').onclick=()=>datenschutz();
 
@@ -330,8 +336,8 @@ function setView(s){
   keyFn=null;const p=prog(s),known=Object.values(p.karten).filter(v=>v).length,d=stepsDone(s,p);
   const steps=[
     {k:'lernen',t:'Wichtiges',x:`${s.lernen.length} Themen mit Übersichten zum Lernen`,st:p.read?'Gelesen':'',on:s.lernen.length},
-    {k:'test',t:'Testaufgaben',x:`${s.fragen.length} Fragen zum Ankreuzen · ab 67 % geschafft`,st:p.best!=null?`Bestes Ergebnis: ${p.best} %`:'',on:s.fragen.length},
-    {k:'pruefung',t:'Prüfung',x:`${s.pruefung.length} Aufgaben wie in der Arbeit · mit Punkten und Note`,st:p.pruefBest!=null?`Bestes Ergebnis: ${p.pruefBest} % · Note ${note(p.pruefBest)}`:'',on:s.pruefung.length}];
+    {k:'test',t:'Testaufgaben',x:`${Math.min(s.fragen.length,TMAX)} Fragen zum Ankreuzen (zufällig aus ${s.fragen.length}) · ab 67 % geschafft`,st:p.best!=null?`Bestes Ergebnis: ${p.best} %`:'',on:s.fragen.length},
+    {k:'pruefung',t:'Prüfung',x:`${pCount(s)} Aufgaben wie in der Arbeit · Note nach IHK-Schlüssel`,st:p.pruefBest!=null?`Bestes Ergebnis: ${p.pruefBest} % · ${noteTxt(p.pruefBest)}`:'',on:s.pruefung.length}];
   const next=steps.findIndex((x,i)=>!d[i]&&x.on);
   app.innerHTML=`${back()}<h2 style="margin-top:8px">${esc(s.titel)}</h2><p class="muted small">${esc(s.fach)}${s.quelle?' · '+esc(s.quelle):''}</p>
   <div class="path">${steps.map((x,i)=>`<button class="step ${i===0?'big':''} ${d[i]?'done':''} ${i===next?'next':''}" data-m="${x.k}" ${x.on?'':'disabled'}><span class="num">${d[i]?'✓':i+1}</span><span class="sb"><span class="sl">Schritt ${i+1}</span><b>${x.t}</b><span class="muted small">${x.x}</span>${x.st?`<span class="st">${x.st}</span>`:''}</span>${i===next?'<span class="go">Weiter →</span>':''}</button>`).join('')}</div>
@@ -397,6 +403,7 @@ function karten(s){
 function test(s,onlyWrong){
   const p0=prog(s);let qs=s.fragen.map((q,i)=>({...q,i}));
   if(onlyWrong)qs=qs.filter(q=>p0.wrong.includes(q.i));
+  else qs=shuffle(qs).slice(0,TMAX);
   shuffle(qs);let pos=0,right=0;const wrongNow=[],rightNow=[];
   function show(){
     if(pos>=qs.length)return finish();
@@ -419,9 +426,9 @@ function test(s,onlyWrong){
   function finish(){
     const pct=Math.round(right/qs.length*100),p=prog(s);
     if(onlyWrong)p.wrong=p.wrong.filter(i=>!rightNow.includes(i));
-    else{p.wrong=wrongNow;p.last=pct;p.best=Math.max(p.best??0,pct)}
+    else{const asked=qs.map(q=>q.i);p.wrong=p.wrong.filter(i=>!asked.includes(i)).concat(wrongNow);p.last=pct;p.best=Math.max(p.best??0,pct)}
     save(s,p);keyFn=e=>{if(e.key==='Enter')setView(s)};
-    app.innerHTML=`${back(s)}<div class="q result"><div class="big">${pct} %</div><p class="muted">${right} von ${qs.length} richtig</p><span class="note">Note ${note(pct)} (Richtwert)</span>
+    app.innerHTML=`${back(s)}<div class="q result"><div class="big">${pct} %</div><p class="muted">${right} von ${qs.length} richtig</p><span class="note">${noteTxt(pct)} · ${pct>=50?'bestanden':'nicht bestanden'}</span>${IHK()}
     <div class="row">${!onlyWrong&&pct>=67&&s.pruefung.length?'<button class="primary" id="go3">Weiter zur Prüfung</button>':''}${p.wrong.length?`<button id="fw">${p.wrong.length} Fehler wiederholen</button>`:''}<button id="nt">Neuer Durchgang</button></div>${!onlyWrong&&pct<67?'<p class="small muted" style="margin:14px 0 0">Ab 67 % ist der Schritt geschafft und es geht weiter zur Prüfung.</p>':''}</div>`;
     bindBack(s);document.getElementById('nt').onclick=()=>s.regen?s.regen():test(s,false);
     const g3=document.getElementById('go3');if(g3)g3.onclick=()=>pruefung(s);
@@ -460,7 +467,7 @@ function grade(q,vals){const used=new Set();return vals.map(a=>{if(!a.trim())ret
 
 function pruefung(s){
   keyFn=null;
-  const qs=shuffle(s.pruefung.filter(q=>q.t!=='b').map(q=>({...q}))).concat(s.pruefung.filter(q=>q.t==='b').map(q=>({...q})));
+  const qs=shuffle(s.pruefung.filter(q=>q.t!=='b').map(q=>({...q}))).slice(0,s.virtual?999:PMAX).concat(shuffle(s.pruefung.filter(q=>q.t==='b').map(q=>({...q}))).slice(0,s.virtual?999:1));
   const pts=q=>q.t==='b'?q.p:q.n,max=qs.reduce((a,q)=>a+pts(q),0),bestBefore=prog(s).pruefBest;
   const verb=f=>esc(f).replace(/^(\S+)/,'<span class="verb">$1</span>');
   app.innerHTML=`${back(s)}<div class="top"><h2>${s.virtual?esc(s.titel):'Prüfung'}</h2><span class="muted small">${qs.length} Aufgaben · ${max} Punkte</span></div>
@@ -483,7 +490,7 @@ function pruefung(s){
     const badge=i=>{const v=got[i],m=pts(qs[i]),el=document.getElementById('p'+i);el.textContent=(v==null?'?':v)+' / '+m+' P.';el.className='pts '+(v==null?'':v>=m?'full':v>0?'part':'zero')};
     const summary=()=>{const t=got.reduce((a,v)=>a+(v||0),0),pct=Math.round(t/max*100),open=got.filter(v=>v==null).length;
       const p=prog(s);p.pruefLast=pct;p.pruefBest=Math.max(bestBefore??0,pct);save(s,p);
-      document.getElementById('sum').innerHTML=`<div class="q result" style="margin-bottom:14px"><div class="big">${pct} %</div><p class="muted">${t} von ${max} Punkten${open?` · noch ${open} Aufgabe${open>1?'n':''} selbst bewerten`:''}</p><span class="note">Note ${note(pct)} (Richtwert)</span></div>`};
+      document.getElementById('sum').innerHTML=`<div class="q result" style="margin-bottom:14px"><div class="big">${pct} %</div><p class="muted">${t} von ${max} Punkten${open?` · noch ${open} Aufgabe${open>1?'n':''} selbst bewerten`:''}</p><span class="note">${noteTxt(pct)} · ${pct>=50?'bestanden':'nicht bestanden'}</span>${IHK()}</div>`};
     qs.forEach((q,i)=>{const r=document.getElementById('r'+i);
       if(q.t==='b'){r.innerHTML=`<div class="sol"><b>Musterlösung:</b> ${esc(q.l)}</div>${got[i]==null?`<p class="small muted" style="margin:10px 0 0">Vergleiche mit der Musterlösung und vergib deine Punkte:</p><div class="row" style="margin-top:8px">${Array.from({length:q.p+1},(_,v)=>`<button data-v="${v}">${v} P.</button>`).join('')}</div>`:''}`;
         r.querySelectorAll('[data-v]').forEach(b=>b.onclick=()=>{got[i]=+b.dataset.v;r.querySelectorAll('[data-v]').forEach(x=>x.classList.toggle('primary',x===b));badge(i);summary()});}
