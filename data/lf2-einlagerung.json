@@ -1,0 +1,58 @@
+{
+"id":"lf2-einlagerung","fach":"Lernfeld 2","gruppe":"Lagerorganisation","titel":"Einlagerungssysteme und Einlagerungsgrundsätze","quelle":"Festplatz- und Freiplatzsystem · Einlagerungsgrundsätze · MHD und Verfallsdatum",
+"lernen":[
+{"t":"baum","titel":"Einlagerungssysteme","wurzel":"Wo kommt die Ware hin?","aeste":[
+ {"n":"Festplatzsystem","d":"Jede Ware hat ihren festen Lagerort","b":["auch: starre oder feste Einlagerung"]},
+ {"n":"Freiplatzsystem","d":"Ware kommt dorthin, wo gerade ein Platz frei ist","b":["auch: chaotische, freie oder flexible Einlagerung","Voraussetzung: EDV-Lagerverwaltungssystem"]}]},
+{"t":"pc","titel":"Festplatzsystem: Vorteile und Nachteile","pro":["Mitarbeiter kennen nach kurzer Einarbeitung die Lagerplätze","Keine EDV-Unterstützung nötig","Kürzere Wege durch Einlagerung nach Gängigkeit"],"contra":["Lagerplatz muss auf die maximale Menge ausgerichtet sein","Geringe Ausnutzung bei niedrigen Beständen","Hoher Aufwand bei Sortimentsänderung","Leere Plätze bei Artikelbereinigung"]},
+{"t":"pc","titel":"Freiplatzsystem: Vorteile und Nachteile","pro":["Bessere Ausnutzung der Lagerkapazität","Sortimentsänderungen schneller umsetzbar","EDV entlastet die Mitarbeiter","Wechselnde Gängigkeit kann berücksichtigt werden"],"contra":["EDV-Lagerverwaltungssystem dringend erforderlich","Ausfall der EDV bedeutet meist Stillstand","Hoher Aufwand für die Organisation der EDV","Lagergut fast nur mit EDV auffindbar","Hohe Investitionskosten"]},
+{"t":"baum","titel":"Einlagerungsgrundsätze","wurzel":"Welche Ware geht zuerst raus?","aeste":[
+ {"n":"FIFO – first in, first out","d":"Was zuerst eingelagert wird, wird zuerst ausgelagert","b":["Waren mit MHD","Lebensmittel, Futtermittel, Holz"]},
+ {"n":"LIFO – last in, first out","d":"Was zuletzt eingelagert wird, wird zuerst ausgelagert","b":["Schüttgüter: Kohle, Kies, Sand, Erze, Getreide","Blocklagerung, Ware ohne MHD"]},
+ {"n":"HIFO – highest in, first out","d":"Teuerste Ware zuerst verbrauchen – nur buchhalterisch","b":["gebundenes Kapital im Lager möglichst gering halten"]}]},
+{"t":"baum","titel":"MHD und Verfallsdatum","wurzel":"Haltbarkeit","aeste":[
+ {"n":"Mindesthaltbarkeitsdatum (MHD)","d":"Bis dahin garantiert der Hersteller Geschmack, Geruch, Aussehen und Konsistenz","b":["danach eingeschränkt noch verwendbar"]},
+ {"n":"Verfallsdatum","d":"Bis dahin muss die Ware verkauft oder verbraucht sein","b":["danach entsorgen"]}]}
+],
+"karten":[
+{"v":"Festplatzsystem","r":"Jede Ware hat ihren festen Lagerort. Auch starre oder feste Einlagerung."},
+{"v":"Freiplatzsystem","r":"Ware wird dort gelagert, wo gerade ein Platz frei ist. Auch chaotische, freie oder flexible Einlagerung. Voraussetzung: EDV-Lagerverwaltungssystem."},
+{"v":"Vorteile Festplatzsystem","r":"Mitarbeiter kennen die Plätze schnell, keine EDV nötig, kürzere Wege durch Einlagerung nach Gängigkeit."},
+{"v":"Nachteile Festplatzsystem","r":"Platz auf Maximalmenge ausgelegt, schlechte Ausnutzung bei kleinen Beständen, hoher Aufwand bei Sortimentsänderung, leere Plätze."},
+{"v":"Vorteile Freiplatzsystem","r":"Bessere Ausnutzung der Kapazität, Sortimentsänderungen schnell, EDV entlastet, wechselnde Gängigkeit berücksichtigt."},
+{"v":"Nachteile Freiplatzsystem","r":"EDV dringend nötig, EDV-Ausfall = Stillstand, hoher Organisationsaufwand, Ware nur mit EDV auffindbar, hohe Investitionskosten."},
+{"v":"FIFO","r":"First in, first out: Zuerst eingelagert wird zuerst ausgelagert. Für Waren mit MHD, z. B. Lebensmittel, Futtermittel, Holz."},
+{"v":"LIFO","r":"Last in, first out: Zuletzt eingelagert wird zuerst ausgelagert. Vor allem bei Schüttgütern (Kohle, Kies, Sand, Erze, Getreide) und Blocklagerung."},
+{"v":"HIFO","r":"Highest in, first out: Ware mit dem höchsten Einkaufspreis zuerst verbrauchen – nur buchhalterisch, hält das gebundene Kapital gering."},
+{"v":"MHD vs. Verfallsdatum","r":"MHD: Hersteller garantiert bis dahin Geschmack, Geruch, Aussehen, Konsistenz – danach eingeschränkt verwendbar. Verfallsdatum: bis dahin verkauft/verbraucht, danach entsorgen."}
+],
+"fragen":[
+{"f":"Jede Ware hat ihren festen Lagerplatz. Welches System ist das?","a":["Festplatzsystem","Freiplatzsystem","Chaotische Lagerung","HIFO"],"k":0,"e":"Auch starre oder feste Einlagerung genannt."},
+{"f":"Wie nennt man das Freiplatzsystem noch?","a":["Chaotische Lagerung","Starre Lagerung","Handlager","Trennungslagerung"],"k":0,"e":"Auch freie oder flexible Einlagerung."},
+{"f":"Was ist die Grundvoraussetzung für das Freiplatzsystem?","a":["Ein EDV-Lagerverwaltungssystem","Ein Hochregallager","Möglichst wenige Artikel","Feste Lagerplätze"],"k":0,"e":"Ohne EDV findet man die Ware kaum wieder."},
+{"f":"Welcher ist ein VORTEIL des Festplatzsystems?","a":["Keine EDV-Unterstützung nötig","Beste Ausnutzung der Lagerkapazität","Sortimentsänderungen sind schnell umsetzbar","Wechselnde Gängigkeit wird berücksichtigt"],"k":0,"e":"Die anderen Antworten sind Vorteile des Freiplatzsystems."},
+{"f":"Welcher ist ein NACHTEIL des Freiplatzsystems?","a":["Ein EDV-Ausfall bedeutet meist Stillstand","Mitarbeiter müssen alle Plätze auswendig kennen","Viele leere Plätze","Platz muss auf die Maximalmenge ausgelegt sein"],"k":0,"e":"Außerdem: hohe Investitionskosten, Ware nur mit EDV auffindbar."},
+{"f":"Joghurt mit MHD wird eingelagert. Welcher Grundsatz passt?","a":["FIFO","LIFO","HIFO","Keiner"],"k":0,"e":"Was zuerst kommt, geht zuerst raus – damit nichts abläuft."},
+{"f":"Kies wird auf einen Haufen geschüttet und von oben entnommen. Welcher Grundsatz ist das?","a":["LIFO","FIFO","HIFO","Festplatz"],"k":0,"e":"Schüttgüter: zuletzt rein, zuerst raus."},
+{"f":"Welcher Grundsatz ist nur buchhalterisch von Bedeutung?","a":["HIFO","FIFO","LIFO","Festplatzsystem"],"k":0,"e":"Teuerste Ware zuerst – hält das gebundene Kapital gering."},
+{"f":"Was garantiert der Hersteller bis zum Mindesthaltbarkeitsdatum?","a":["Geschmack, Geruch, Aussehen und Konsistenz","Dass die Ware danach giftig ist","Den Verkaufspreis","Die Lieferzeit"],"k":0,"e":"Nach dem MHD ist die Ware eingeschränkt noch verwendbar."},
+{"f":"Was passiert mit Ware nach dem Verfallsdatum?","a":["Sie muss entsorgt werden","Sie darf weiter verkauft werden","Sie wird umetikettiert","Sie kommt ins Handlager"],"k":0,"e":"Bis zum Verfallsdatum muss sie verkauft oder verbraucht sein."}
+],
+"pruefung":[
+{"f":"Nenne die zwei Einlagerungssysteme.","n":2,"g":[["festplatz","fest"],["freiplatz","chaotisch","frei"]],"l":"Festplatzsystem und Freiplatzsystem"},
+{"f":"Nenne zwei andere Namen für das Freiplatzsystem.","n":2,"g":[["chaotisch"],["frei"],["flexib"]],"l":"Chaotische, freie oder flexible Einlagerung"},
+{"f":"Nenne die Grundvoraussetzung für das Freiplatzsystem.","n":1,"g":[["edv","lagerverwaltungssystem","computer","software"]],"l":"Ein EDV-Lagerverwaltungssystem"},
+{"f":"Nenne zwei Vorteile des Festplatzsystems.","n":2,"g":[["kennen","einarbeitung","lagerplaetze"],["edv","computer"],["weg","gaengigkeit"]],"l":"Mitarbeiter kennen schnell die Plätze, keine EDV nötig, kürzere Wege durch Einlagerung nach Gängigkeit"},
+{"f":"Nenne zwei Vorteile des Freiplatzsystems.","n":2,"g":[["ausnutz","kapazitaet","platz"],["sortiment"],["entlast"],["gaengigkeit"]],"l":"Bessere Ausnutzung der Kapazität, schnelle Sortimentsänderung, EDV entlastet, wechselnde Gängigkeit"},
+{"f":"Nenne zwei Nachteile des Freiplatzsystems.","n":2,"g":[["edv erforderlich","dringend","edvnoetig","abhaengig"],["ausfall","stillstand"],["organisation","aufwand"],["auffinden","finden"],["investition","kosten","teuer"]],"l":"EDV dringend nötig, EDV-Ausfall = Stillstand, hoher Organisationsaufwand, Ware nur mit EDV auffindbar, hohe Investitionskosten"},
+{"f":"Nenne zwei der drei Einlagerungsgrundsätze.","n":2,"g":[["fifo","first in first"],["lifo","last in"],["hifo","highest"]],"l":"FIFO, LIFO, HIFO"},
+{"f":"Nenne zwei Beispiele für Waren, die nach dem FIFO-Verfahren gelagert werden.","n":2,"g":[["lebensmittel","joghurt","milch"],["futtermittel","futter"],["holz"],["mhd","haltbar"]],"l":"Lebensmittel, Futtermittel, Holz – alles mit MHD"},
+{"f":"Nenne zwei Beispiele für Waren, die nach dem LIFO-Verfahren gelagert werden.","n":2,"g":[["kohle"],["kies"],["sand"],["erz"],["getreide"],["schuett"]],"l":"Kohle, Kies, Sand, Erze, Getreide (Schüttgüter)"},
+{"f":"Nenne, was nach dem Verfallsdatum mit der Ware passiert.","n":1,"g":[["entsorg","wegwerf","vernicht","muell"]],"l":"Sie muss entsorgt werden"},
+{"f":"Beschreibe den Unterschied zwischen dem FIFO- und dem LIFO-Verfahren.","t":"b","p":2,"l":"FIFO: Die zuerst eingelagerte Ware wird zuerst ausgelagert (Waren mit MHD, z. B. Lebensmittel). LIFO: Die zuletzt eingelagerte Ware wird zuerst ausgelagert (Schüttgüter wie Kies, Kohle)."}
+],
+"frei":[
+{"f":"Ein Online-Händler hat ein sich ständig änderndes Sortiment. Fest- oder Freiplatzsystem? Begründe.","l":"Freiplatzsystem: bessere Ausnutzung der Kapazität und Sortimentsänderungen schnell umsetzbar. Voraussetzung ist ein EDV-Lagerverwaltungssystem."},
+{"f":"Erkläre FIFO, LIFO und HIFO mit je einem Beispiel.","l":"FIFO: zuerst rein, zuerst raus – Lebensmittel mit MHD. LIFO: zuletzt rein, zuerst raus – Kies, Kohle. HIFO: teuerste Ware zuerst – nur in der Buchhaltung, hält gebundenes Kapital gering."}
+]
+}

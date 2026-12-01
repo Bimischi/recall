@@ -1,0 +1,55 @@
+{
+"id":"lf2-eigen-fremd","fach":"Lernfeld 2","gruppe":"Lagerarten","titel":"Eigenlagerung und Fremdlagerung","quelle":"Der Lagereigentümer (02.10.) · Outsourcing · Vor- und Nachteile der Fremdlagerung",
+"lernen":[
+{"t":"baum","titel":"Der Lagereigentümer","wurzel":"Wem gehört das Lager?","aeste":[
+ {"n":"Eigenlagerung","d":"Das Lager gehört dem Unternehmen selbst und ist in den betrieblichen Ablauf integriert","b":["Kommunikation betriebsintern möglich","Unternehmen trägt alle Kosten selbst"]},
+ {"n":"Fremdlagerung","d":"Eine fremde Firma (Lagerhalter) lagert die Güter für Dritte ein","b":["Lagerhalter ist meist auch Spediteur und Frachtführer"]}]},
+{"t":"baum","titel":"Formen der Fremdlagerung","wurzel":"Fremdlagerung","aeste":[
+ {"n":"Trennungslagerung","d":"Jeder Einlagerer hat einen eigenen Lagerplatz nur für seine Güter","b":["trägt die Lagerkosten allein","nutzt die Lagerkapazität allein"]},
+ {"n":"Sammellagerung","d":"Gleiche Güter verschiedener Einlagerer werden gemeinsam gelagert","b":["nur wenn alle Beteiligten einverstanden sind"]},
+ {"n":"Mietlagerung","d":"Der Einlagerer mietet Lagerraum für eine bestimmte Zeit","b":["Warenpflege und Warenkontrolle macht er selbst"]}]},
+{"t":"pc","titel":"Fremdlagerung: Vorteile und Nachteile","pro":["Bessere Nutzung der Lagerfläche","Niedrige Investitionskosten (weniger eigener Lagerraum)","Lagermiete nur für die Dauer der Nutzung (Speziallager)","Moderne Lagereinrichtung und sachgemäße Warenpflege garantiert","Einfache Eigentumsübertragung durch Lagerschein","Lagerrisiko trägt der Lagerhalter"],"contra":["Abhängigkeit vom Lagerhalter (Öffnungszeiten)","Beschränkte Finanzierungsmöglichkeiten","Längere Wege zur Entnahme, langsamerer Informationsfluss","Kosten für Transport zum Lagerhalter und Abholung","Abholung nur gegen Vorlage des Lagerscheins","Eventuell Verlust des Ansehens, da kein eigenes Lager"]},
+{"t":"merke","titel":"Outsourcing","text":"Wird die Fremdlagerung an einen Logistikdienstleister (z. B. eine Spedition) übergeben, spricht man von Outsourcing. Der Dienstleister übernimmt dann auch Lageraufgaben wie Kommissionierung, Vormontage, Verpackung, Warenpflege und Zollabfertigung."},
+{"t":"merke","titel":"Kritische Lagermenge","text":"Die kritische Lagermenge ist die Menge, ab der die Eigenlagerung günstiger ist als die Fremdlagerung. Ansatz: Kosten Fremdlager = Kosten Eigenlager. Beispiel aus der Prüfungsaufgabe: 8,20 € · x = 80.000 € + 2,20 € · x → 6,00 € · x = 80.000 € → x = 13.333,33. Ab 13.334 Einheiten lohnt sich das eigene Lager."}
+],
+"karten":[
+{"v":"Was ist Eigenlagerung?","r":"Das Unternehmen hat ein eigenes Lager, das in den betrieblichen Ablauf integriert ist. Die Lagerräume gehören dem Unternehmen, es trägt auch die Kosten."},
+{"v":"Was ist Fremdlagerung?","r":"Eine fremde Firma (Lagerhalter) lagert Güter für Dritte ein. Der Lagerhalter ist meist auch Spediteur und Frachtführer."},
+{"v":"Welche 3 Formen der Fremdlagerung gibt es?","r":"Trennungslagerung, Sammellagerung, Mietlagerung."},
+{"v":"Trennungslagerung","r":"Jeder Einlagerer hat einen eigenen Lagerplatz nur für seine Güter. Er trägt die Kosten und nutzt die Kapazität allein."},
+{"v":"Sammellagerung","r":"Gleiche Güter verschiedener Einlagerer werden gemeinsam gelagert, wenn alle Beteiligten einverstanden sind."},
+{"v":"Mietlagerung","r":"Der Einlagerer mietet den Lagerraum für eine bestimmte Zeit und übernimmt Warenpflege und Warenkontrolle selbst."},
+{"v":"Was ist Outsourcing in der Lagerhaltung?","r":"Die Fremdlagerung wird an einen Logistikdienstleister (z. B. Spedition) übergeben, der auch Kommissionierung, Vormontage, Verpackung, Warenpflege, Zollabfertigung usw. übernimmt."},
+{"v":"Vorteile der Fremdlagerung","r":"Bessere Nutzung der Lagerfläche, niedrige Investitionskosten, Miete nur für die Nutzungsdauer, moderne Einrichtung und sachgemäße Warenpflege, einfache Eigentumsübertragung durch Lagerschein, Lagerrisiko beim Lagerhalter."},
+{"v":"Nachteile der Fremdlagerung","r":"Abhängigkeit vom Lagerhalter (Öffnungszeiten), beschränkte Finanzierungsmöglichkeiten, längere Wege und langsamerer Informationsfluss, Transportkosten, Abholung nur gegen Lagerschein, evtl. Ansehensverlust."},
+{"v":"Was ist die kritische Lagermenge?","r":"Die Menge, ab der die Eigenlagerung weniger kostet als die Fremdlagerung. Man setzt die Kosten beider Varianten gleich und löst nach x auf."}
+],
+"fragen":[
+{"f":"Ein Unternehmen lagert seine Güter in eigenen Räumen, die in den Betriebsablauf integriert sind. Das ist …","a":["Eigenlagerung","Fremdlagerung","Mietlagerung","Sammellagerung"],"k":0,"e":"Eigenes Lager = Eigenlagerung."},
+{"f":"Eine Spedition lagert Waren für andere Unternehmen ein. Das ist …","a":["Fremdlagerung","Eigenlagerung","Handlagerung","Veredelung"],"k":0,"e":"Der Lagerhalter lagert für Dritte: Fremdlagerung."},
+{"f":"Jeder Einlagerer bekommt einen eigenen Lagerplatz nur für seine Güter. Das ist …","a":["Trennungslagerung","Sammellagerung","Mietlagerung","Eigenlagerung"],"k":0,"e":"Trennungslagerung: eigener Platz, Kosten und Kapazität allein."},
+{"f":"Gleiche Güter mehrerer Einlagerer werden gemeinsam gelagert. Das ist …","a":["Sammellagerung","Trennungslagerung","Mietlagerung","Outsourcing"],"k":0,"e":"Sammellagerung – nur mit Einverständnis aller Beteiligten."},
+{"f":"Bei welcher Form muss der Einlagerer Warenpflege und Warenkontrolle selbst übernehmen?","a":["Mietlagerung","Trennungslagerung","Sammellagerung","Eigenlagerung beim Lagerhalter"],"k":0,"e":"Bei der Mietlagerung mietet er nur den Raum und ist selbst verantwortlich."},
+{"f":"Wann spricht man von Outsourcing?","a":["Wenn die Fremdlagerung an einen Logistikdienstleister übergeben wird, der auch Lageraufgaben übernimmt","Wenn ein Unternehmen ein eigenes Lager baut","Wenn Waren ins Ausland verkauft werden","Wenn das Lager geschlossen wird"],"k":0,"e":"Der Dienstleister übernimmt z. B. Kommissionierung, Verpackung, Zollabfertigung."},
+{"f":"Welcher ist ein VORTEIL der Fremdlagerung?","a":["Das Lagerrisiko trägt der Lagerhalter","Unabhängig von Öffnungszeiten","Kürzere Wege zur Entnahme","Keine Transportkosten"],"k":0,"e":"Weitere Vorteile: niedrige Investitionskosten, moderne Einrichtung, einfache Eigentumsübertragung durch Lagerschein."},
+{"f":"Welcher ist ein NACHTEIL der Fremdlagerung?","a":["Abhängigkeit vom Lagerhalter (Öffnungszeiten)","Niedrige Investitionskosten","Moderne Lagereinrichtung","Lagerrisiko trägt der Lagerhalter"],"k":0,"e":"Außerdem: längere Wege, Transportkosten, evtl. Ansehensverlust."},
+{"f":"Was gibt die kritische Lagermenge an?","a":["Ab welcher Menge die Eigenlagerung günstiger ist als die Fremdlagerung","Die maximale Lagerkapazität","Den Mindestbestand im Lager","Die Menge, die täglich ausgelagert wird"],"k":0,"e":"Man setzt die Kosten von Fremd- und Eigenlager gleich."},
+{"f":"Fremdlager: 8,20 € je Einheit. Eigenlager: 80.000 € fix + 2,20 € je Einheit. Ab welcher Menge lohnt sich das Eigenlager?","a":["Ab 13.334 Einheiten","Ab 9.757 Einheiten","Ab 36.364 Einheiten","Ab 8.000 Einheiten"],"k":0,"e":"80.000 € : (8,20 € − 2,20 €) = 13.333,33 → ab 13.334 Einheiten."}
+],
+"pruefung":[
+{"f":"Nenne die zwei Arten der Lagerung nach dem Lagereigentümer.","n":2,"g":[["eigen"],["fremd"]],"l":"Eigenlagerung und Fremdlagerung"},
+{"f":"Nenne zwei der drei Formen der Fremdlagerung.","n":2,"g":[["trennung"],["sammel"],["miet"]],"l":"Trennungslagerung, Sammellagerung, Mietlagerung"},
+{"f":"Nenne die Form der Fremdlagerung, bei der gleiche Güter verschiedener Einlagerer gemeinsam gelagert werden.","n":1,"g":[["sammel"]],"l":"Sammellagerung"},
+{"f":"Nenne drei Vorteile der Fremdlagerung.","n":3,"g":[["lagerflaeche","flaeche"],["investition"],["miete","dauer"],["modern","warenpflege","einrichtung"],["eigentum","lagerschein"],["risiko"]],"l":"Bessere Nutzung der Lagerfläche, niedrige Investitionskosten, Miete nur für die Nutzungsdauer, moderne Einrichtung und Warenpflege, einfache Eigentumsübertragung durch Lagerschein, Lagerrisiko trägt der Lagerhalter"},
+{"f":"Nenne zwei Nachteile der Fremdlagerung.","n":2,"g":[["abhaengig","oeffnungszeit"],["finanzierung"],["weg","informationsfluss"],["transport","kosten"],["ansehen","image"]],"l":"Abhängigkeit vom Lagerhalter, beschränkte Finanzierungsmöglichkeiten, längere Wege und langsamer Informationsfluss, Transportkosten, evtl. Ansehensverlust"},
+{"f":"Nenne zwei Aufgaben, die ein Logistikdienstleister beim Outsourcing übernehmen kann.","n":2,"g":[["kommission"],["vormontage","montage"],["verpack"],["warenpflege","pflege"],["zoll"]],"l":"Kommissionierung, Vormontage, Verpackung, Warenpflege, Zollabfertigung"},
+{"f":"Nenne, wer bei der Fremdlagerung meist der Lagerhalter ist.","n":1,"g":[["spedit","frachtfuehrer","logistikdienst"]],"l":"Meist ein Spediteur bzw. Frachtführer"},
+{"f":"Nenne, was der Einlagerer bei der Mietlagerung selbst übernehmen muss.","n":2,"g":[["warenpflege","pflege"],["warenkontrolle","kontrolle"]],"l":"Warenpflege und Warenkontrolle"},
+{"f":"Berechne die kritische Lagermenge: Fremdlager 8,20 € je Einheit, Eigenlager 80.000 € fix + 2,20 € je Einheit. Nenne die Menge, ab der sich das Eigenlager lohnt.","n":1,"g":[["13334","13333"]],"l":"80.000 € : (8,20 € − 2,20 €) = 13.333,33 → ab 13.334 Einheiten"},
+{"f":"Beschreibe den Unterschied zwischen Eigenlagerung und Fremdlagerung.","t":"b","p":2,"l":"Eigenlagerung: Das Unternehmen besitzt das Lager selbst, es ist in den Betriebsablauf integriert, das Unternehmen trägt die Kosten. Fremdlagerung: Ein fremder Lagerhalter (meist Spediteur) lagert die Güter für Dritte ein."}
+],
+"frei":[
+{"f":"Erkläre die drei Formen der Fremdlagerung.","l":"Trennungslagerung: eigener Platz je Einlagerer. Sammellagerung: gleiche Güter mehrerer Einlagerer gemeinsam (mit Einverständnis). Mietlagerung: Einlagerer mietet Raum und übernimmt Warenpflege und -kontrolle selbst."},
+{"f":"Ein Unternehmen überlegt, ein eigenes Lager zu bauen. Nenne je zwei Argumente für und gegen die Fremdlagerung.","l":"Für Fremdlagerung: niedrige Investitionskosten, Lagerrisiko trägt der Lagerhalter (auch: moderne Einrichtung, Miete nur für die Nutzungsdauer). Dagegen: Abhängigkeit von Öffnungszeiten, längere Wege und Transportkosten."}
+]
+}

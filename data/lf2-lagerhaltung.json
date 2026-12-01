@@ -1,0 +1,68 @@
+{
+"id":"lf2-lagerhaltung","fach":"Lernfeld 2","gruppe":"Grundlagen","titel":"Lagerhaltung: Bedeutung, Träger und Aufgaben","quelle":"Güter lagern (30.9.) · Aufgaben der Lagerhaltung · Vorverpackung",
+"lernen":[
+{"t":"merke","titel":"Bedeutung der Lagerhaltung","text":"Die Bedeutung der Lagerhaltung besteht darin, eine ausgeglichene Güterversorgung des Unternehmens zu gewährleisten. Merke: Lager sind Räume, in denen Güter auf Vorrat aufbewahrt werden – und die gelagerten Gegenstände selbst. Man unterscheidet produktionsorientierte und konsumorientierte Lagerung."},
+{"t":"baum","titel":"Träger der Lagerlogistik","wurzel":"Träger der Lagerlogistik","aeste":[
+ {"n":"Private Wirtschaft","d":"lagert für …","b":["eigene Zwecke","genossenschaftliche Lagerhaltung","Dritte (Lagerhausbetrieb)"]},
+ {"n":"Staatliche Wirtschaft","d":"lagert für übergeordnete Aufgaben","b":["Bevorratung für Notzeiten","Sicherung der landwirtschaftlichen Produktion (Mengen- und Preisregulierung)"]}]},
+{"t":"baum","titel":"Aufgaben der Lagerhaltung","wurzel":"Aufgaben der Lagerhaltung","aeste":[
+ {"n":"Sicherungsaufgabe","d":"kontinuierliche Versorgung von Kunden und Produktion","b":["bei Lieferverzögerungen","bei Transportschwierigkeiten (Stau)","bei Mehrverbrauch oder erhöhter Nachfrage"]},
+ {"n":"Ausgleichsaufgabe (Überbrückung, Puffer)","d":"zeitlicher und mengenmäßiger Ausgleich zwischen Beschaffung, Gewinnung und Verbrauch","b":["Getreide wird einmal im Jahr geerntet, aber das ganze Jahr verkauft","Fahrräder lagern bis zur Auslieferung"]},
+ {"n":"Spekulationsaufgabe","d":"vor Preiserhöhungen in großen Mengen einkaufen, Rabatte nutzen","b":["Heizöl vor der Heizperiode kaufen"]},
+ {"n":"Umformungsaufgabe","d":"Misch-, Umfüll- und Sortiervorgänge","b":["Umfüllen: 2000 Griffe je Einheit → 20 Stück je Einheit","Sortieren: veraltete Sportbekleidung","Mischen: Reparaturset zusammenstellen"]},
+ {"n":"Veredelungsaufgabe","d":"erst durch die Lagerung erhält die Ware ihre endgültige Qualität","b":["Wein im Holzfass (5–10 °C, 70 % Luftfeuchte)","Tabak (max. 15 °C, 50–60 % Luftfeuchte)"]}]},
+{"t":"merke","titel":"Vorverpackung","text":"Vorverpackung ist das Schaffen von kleinen Lager-, Lade-, Entnahme-, Kommissionier- und Transporteinheiten. Sie gehört zur Umformungsaufgabe."},
+{"t":"liste","titel":"Vorteile der Vorverpackung","punkte":["schützt die Ware während der Lagerung","bessere Stapelung möglich","Platzersparnis","schnellere Entnahme","erleichtert die Bestandsaufnahme","ermöglicht den Einsatz von Fördermitteln","dient als Versandverpackung"]},
+{"t":"merke","titel":"Komplettierung und Preisauszeichnung","text":"Komplettierung ist das Abfüllen, Zusammenstellen und Zusammenführen verschiedener Einzelteile zu einer Kombinationspackung. Etiketten zur Preisauszeichnung: Klebe-Etikett (Lebensmittel), Hänge-Etikett (Bekleidung, Spielzeug), Anstecke-Etikett (Bekleidung), Sicherungs-Etikett (Unterhaltungselektronik). Nach dem Grundsatz Preisklarheit und Preiswahrheit enthalten Preisschilder z. B. Artikelnummer/-name, Lieferdatum, Einkaufspreis und Lieferantennummer – teils verschlüsselt."}
+],
+"karten":[
+{"v":"Worin besteht die Bedeutung der Lagerhaltung?","r":"Eine ausgeglichene Güterversorgung des Unternehmens zu gewährleisten."},
+{"v":"Was sind Lager? (Merke)","r":"Räume, in denen Güter auf Vorrat aufbewahrt werden – und die gelagerten Gegenstände selbst."},
+{"v":"In welche zwei Arten kann man Lagerhaltung unterscheiden?","r":"Produktionsorientierte und konsumorientierte Lagerung."},
+{"v":"Wer sind die Träger der Lagerlogistik?","r":"Private Wirtschaft und staatliche Wirtschaft."},
+{"v":"Wofür lagert die private Wirtschaft?","r":"Für eigene Zwecke, als genossenschaftliche Lagerhaltung und für Dritte (Lagerhausbetrieb)."},
+{"v":"Wofür lagert der Staat?","r":"Bevorratung für Notzeiten und Sicherung der landwirtschaftlichen Produktion (Mengen- und Preisregulierung)."},
+{"v":"Welche 5 Aufgaben der Lagerhaltung gibt es?","r":"Sicherung, Ausgleich (Überbrückung/Puffer), Spekulation, Umformung, Veredelung."},
+{"v":"Sicherungsaufgabe – was und warum?","r":"Kontinuierliche Versorgung von Kunden und Produktion. Gründe: Lieferverzögerungen, Transportschwierigkeiten, unerwarteter Mehrverbrauch, erhöhte Nachfrage."},
+{"v":"Ausgleichsaufgabe – was und Beispiel?","r":"Zeitlicher und mengenmäßiger Ausgleich zwischen Beschaffung, Gewinnung und Verbrauch. Beispiel: Getreide wird einmal im Jahr geerntet, aber das ganze Jahr verkauft."},
+{"v":"Spekulationsaufgabe – was und Beispiel?","r":"Vor Preiserhöhungen in großen Mengen günstig einkaufen (auch Rabatte). Beispiel: Heizöl vor der Heizperiode kaufen."},
+{"v":"Umformungsaufgabe – welche Vorgänge?","r":"Mischen, Umfüllen, Sortieren. Güter werden in kleinere Abpackungen, Kombinations- oder Separatpackungen vorverpackt."},
+{"v":"Veredelungsaufgabe – was und Beispiel?","r":"Die Ware erhält erst durch die Lagerung ihre endgültige Qualität. Beispiel: Wein im Holzfass, Tabak."},
+{"v":"Was ist Vorverpackung?","r":"Das Schaffen von kleinen Lager-, Lade-, Entnahme-, Kommissionier- und Transporteinheiten."},
+{"v":"Was ist Komplettierung?","r":"Das Abfüllen, Zusammenstellen und Zusammenführen verschiedener Einzelteile zu einer Kombinationspackung."},
+{"v":"Welche Etiketten gibt es zur Preisauszeichnung?","r":"Klebe-Etikett (Lebensmittel), Hänge-Etikett (Bekleidung, Spielzeug), Anstecke-Etikett (Bekleidung), Sicherungs-Etikett (Unterhaltungselektronik)."}
+],
+"fragen":[
+{"f":"Worin besteht die Bedeutung der Lagerhaltung?","a":["Eine ausgeglichene Güterversorgung des Unternehmens zu gewährleisten","Möglichst viel Ware im Lager zu haben","Die Produktion zu ersetzen","Nur Kosten zu sparen"],"k":0,"e":"Lagerhaltung sorgt für eine ausgeglichene Güterversorgung."},
+{"f":"Die Produktion braucht dringend Gangschaltungen, die Spedition steht aber oft im Stau. Welche Lageraufgabe hilft?","a":["Sicherungsaufgabe","Veredelungsaufgabe","Spekulationsaufgabe","Umformungsaufgabe"],"k":0,"e":"Die Sicherungsaufgabe gewährleistet die Versorgung bei Lieferverzögerungen und Transportschwierigkeiten."},
+{"f":"Kartoffeln werden einmal im Jahr geerntet, aber das ganze Jahr verkauft. Welche Lageraufgabe ist das?","a":["Ausgleichsaufgabe","Sicherungsaufgabe","Veredelungsaufgabe","Spekulationsaufgabe"],"k":0,"e":"Ausgleich (Überbrückung, Puffer) zwischen Gewinnung und Verbrauch."},
+{"f":"Ein Betrieb kauft Heizöl vor der Heizperiode, weil die Preise danach steigen. Welche Lageraufgabe ist das?","a":["Spekulationsaufgabe","Ausgleichsaufgabe","Sicherungsaufgabe","Umformungsaufgabe"],"k":0,"e":"Vor Preiserhöhungen günstig in großen Mengen einkaufen."},
+{"f":"Wein reift im Holzfass bei 5–10 °C und erhält so sein Aroma. Welche Lageraufgabe ist das?","a":["Veredelungsaufgabe","Umformungsaufgabe","Sicherungsaufgabe","Spekulationsaufgabe"],"k":0,"e":"Die Ware erhält erst durch die Lagerung ihre endgültige Qualität."},
+{"f":"Griffe kommen zu 2000 Stück je Einheit und werden zu 20 Stück je Einheit abgegeben. Welche Lageraufgabe ist das?","a":["Umformungsaufgabe","Veredelungsaufgabe","Spekulationsaufgabe","Ausgleichsaufgabe"],"k":0,"e":"Umfüllen gehört zur Umformungsaufgabe (Mischen, Umfüllen, Sortieren)."},
+{"f":"Was gehört NICHT zu den Lagerzwecken der privaten Wirtschaft?","a":["Bevorratung für Notzeiten","Eigene Zwecke","Genossenschaftliche Lagerhaltung","Lagerung für Dritte"],"k":0,"e":"Die Bevorratung für Notzeiten ist Aufgabe der staatlichen Wirtschaft."},
+{"f":"Ein Lagerhausbetrieb lagert …","a":["für Dritte","nur für den Staat","nur für eigene Zwecke","nur Lebensmittel"],"k":0,"e":"Lagerung für Dritte = Lagerhausbetrieb (private Wirtschaft)."},
+{"f":"Was ist Vorverpackung?","a":["Das Schaffen von kleinen Lager-, Lade-, Entnahme-, Kommissionier- und Transporteinheiten","Das Verpacken nach dem Verkauf","Das Entsorgen von Verpackungen","Das Beschriften von Paletten"],"k":0,"e":"Vorverpackung schafft kleine Einheiten für Lager und Transport."},
+{"f":"Welcher ist KEIN Vorteil der Vorverpackung?","a":["Höherer Platzbedarf","Schutz der Ware","Bessere Stapelung","Schnellere Entnahme"],"k":0,"e":"Vorverpackung bedeutet Platzersparnis."},
+{"f":"Mehrere Einzelteile werden zu einem Reparaturset in eine Schachtel gepackt. Das nennt man …","a":["Komplettierung","Veredelung","Spekulation","Fremdlagerung"],"k":0,"e":"Komplettierung: Einzelteile zu einer Kombinationspackung zusammenführen."},
+{"f":"Welches Etikett wird typischerweise bei Unterhaltungselektronik verwendet?","a":["Sicherungs-Etikett","Hänge-Etikett","Klebe-Etikett für Lebensmittel","Anstecke-Etikett"],"k":0,"e":"Sicherungs-Etiketten schützen teure Ware vor Diebstahl."}
+],
+"pruefung":[
+{"f":"Nenne die Bedeutung der Lagerhaltung.","n":1,"g":[["ausgeglichen","gueterversorgung","versorgung"]],"l":"Eine ausgeglichene Güterversorgung des Unternehmens gewährleisten"},
+{"f":"Nenne die zwei Träger der Lagerlogistik.","n":2,"g":[["privat"],["staatlich","staat"]],"l":"Private Wirtschaft und staatliche Wirtschaft"},
+{"f":"Nenne zwei Zwecke, für die die private Wirtschaft lagert.","n":2,"g":[["eigene"],["genossenschaft"],["dritte","lagerhaus"]],"l":"Eigene Zwecke, genossenschaftliche Lagerhaltung, Lagerung für Dritte (Lagerhausbetrieb)"},
+{"f":"Nenne zwei Gründe, warum der Staat Güter lagert.","n":2,"g":[["notzeit","notfall","krise","bevorratung"],["landwirtschaft","preis","menge"]],"l":"Bevorratung für Notzeiten, Sicherung der landwirtschaftlichen Produktion (Mengen- und Preisregulierung)"},
+{"f":"Nenne drei Aufgaben der Lagerhaltung.","n":3,"g":[["sicherung"],["ausgleich","ueberbrueck","puffer"],["spekulation"],["umform","umfuell","sortier","misch"],["veredel"]],"l":"Sicherung, Ausgleich (Überbrückung/Puffer), Spekulation, Umformung, Veredelung"},
+{"f":"Nenne zwei Gründe für die Sicherungsaufgabe.","n":2,"g":[["lieferverzoeger","verzoeger","lieferverzug","lieferschwierig"],["transport","stau"],["mehrverbrauch","verbrauch"],["nachfrage"]],"l":"Lieferverzögerungen, Transportschwierigkeiten, unerwarteter Mehrverbrauch, erhöhte Nachfrage"},
+{"f":"Nenne zwei Vorgänge der Umformungsaufgabe.","n":2,"g":[["misch"],["umfuell","abfuell"],["sortier"]],"l":"Mischen, Umfüllen, Sortieren"},
+{"f":"Nenne ein Beispiel für die Veredelungsaufgabe.","n":1,"g":[["wein","tabak","kaese","whisky","whiskey","schinken","holz"]],"l":"Z. B. Wein im Holzfass, Tabak"},
+{"f":"Nenne die Lageraufgabe: Heizöl wird vor der Heizperiode günstig eingekauft.","n":1,"g":[["spekulation"]],"l":"Spekulationsaufgabe"},
+{"f":"Nenne drei Vorteile einer Vorverpackung.","n":3,"g":[["schutz","schuetz"],["stapel"],["platz"],["entnahme","schneller"],["bestandsaufnahme","inventur","bestand"],["foerdermittel"],["versand"]],"l":"Schutz der Ware, bessere Stapelung, Platzersparnis, schnellere Entnahme, leichtere Bestandsaufnahme, Einsatz von Fördermitteln, dient als Versandverpackung"},
+{"f":"Nenne zwei Arten von Etiketten zur Preisauszeichnung.","n":2,"g":[["klebe"],["haenge"],["anstecke","steck"],["sicherung"]],"l":"Klebe-, Hänge-, Anstecke-, Sicherungs-Etikett"},
+{"f":"Beschreibe die Ausgleichsaufgabe der Lagerhaltung und nenne ein Beispiel.","t":"b","p":3,"l":"Güter werden gelagert, um den zeitlichen und mengenmäßigen Ausgleich zwischen Beschaffung, Gewinnung und Verbrauch zu erreichen (Überbrückung, Puffer). Beispiel: Getreide wird einmal im Jahr geerntet, aber das ganze Jahr verkauft."}
+],
+"frei":[
+{"f":"Nenne die fünf Aufgaben der Lagerhaltung mit je einem Beispiel.","l":"Sicherung (Lieferverzögerung durch Stau), Ausgleich (Getreideernte einmal im Jahr), Spekulation (Heizöl vor der Heizperiode), Umformung (2000 Griffe in 20er-Einheiten umfüllen), Veredelung (Wein im Holzfass)."},
+{"f":"Erkläre, für wen die private und die staatliche Wirtschaft lagern.","l":"Private Wirtschaft: für eigene Zwecke, genossenschaftlich, für Dritte (Lagerhausbetrieb). Staatliche Wirtschaft: Bevorratung für Notzeiten, Sicherung der landwirtschaftlichen Produktion (Mengen- und Preisregulierung)."},
+{"f":"Was ist der Unterschied zwischen Vorverpackung und Komplettierung?","l":"Vorverpackung schafft kleine Lager-, Lade-, Entnahme-, Kommissionier- und Transporteinheiten. Komplettierung führt verschiedene Einzelteile zu einer Kombinationspackung zusammen."}
+]
+}

@@ -1,0 +1,48 @@
+{
+"id":"lf2-grundsaetze","fach":"Lernfeld 2","gruppe":"Lagerorganisation","titel":"Grundsätze der ordnungsgemäßen Lagerung","quelle":"Lagerorganisation · Grundsätze der ordnungsgemäßen Lagerung (23.11.)",
+"lernen":[
+{"t":"merke","titel":"Lagerorganisation","text":"Durch die Lagerorganisation werden die Aufgaben der Lagerhaltung erfüllt. Zu ihr gehören: Grundsätze ordnungsgemäßer Lagerung, Bestands- und Platzverwaltung, Fördermittel- und Förderhilfsmittelverwaltung sowie Auftragsannahme und Auftragsbearbeitung."},
+{"t":"baum","titel":"Grundsätze der ordnungsgemäßen Lagerung","wurzel":"Ordnungsgemäße Lagerung","aeste":[
+ {"n":"Sauberkeit","d":"Arbeitsräume, Transportwege, Lagereinrichtung, Ware, Werkzeuge, Transportmittel und Personal"},
+ {"n":"Geräumigkeit","d":"Voraussetzung für übersichtliche und saubere Lagerung","b":["Einsatz von Fördermitteln","schnellere Ein- und Auslagerung","breite Wege → weniger Unfälle"]},
+ {"n":"Übersichtlichkeit","d":"durch eine weitere Aufteilung des Lagers","b":["Einlagerungssysteme","Einlagerungsgrundsätze","Lagerzonen, Lagerplatz- und Materialnummern"]},
+ {"n":"Art- und sachgerechte Lagerung","d":"nach Eigenschaften und Merkmalen der Güter","b":["Kühllager","Gefahrstofflager","Kunststofflager"]}]},
+{"t":"liste","titel":"Sauberkeit – Auswirkungen","punkte":["geringere Unfall- und Verletzungsgefahr","längere Haltbarkeit von Einrichtung, Werkzeugen und Transportmitteln","weniger Verderb bzw. Ausschuss an der Ware","besseres Arbeitsklima","positiver Eindruck bei Kunden und Besuchern"]},
+{"t":"merke","titel":"Sauberkeit – Umsetzung","text":"Tägliche Reinigung, zusätzliche Reinigung bei Bedarf sowie bei der Ein- und Auslagerung oder der Inventur. Jeder Mitarbeiter kann diesem Grundsatz nachkommen – manche Unternehmen beauftragen auch eine Fremdfirma (Reinigungsservice)."},
+{"t":"liste","titel":"Übersichtlichkeit erreicht man durch …","punkte":["Unterscheidung nach Einlagerungssystemen (Festplatz/Freiplatz)","Einlagerungsgrundsätze (FIFO, LIFO, HIFO)","Unterteilung nach Lagerzonen bzw. Lagerräumen","Unterteilung nach dem Lagerplatznummernsystem","Unterteilung nach Teile- bzw. Materialnummern"]}
+],
+"karten":[
+{"v":"Wozu dient die Lagerorganisation?","r":"Durch sie werden die Aufgaben der Lagerhaltung erfüllt."},
+{"v":"Was gehört zur Lagerorganisation?","r":"Grundsätze ordnungsgemäßer Lagerung, Bestands- und Platzverwaltung, Fördermittel- und Förderhilfsmittelverwaltung, Auftragsannahme und -bearbeitung."},
+{"v":"Welche 4 Grundsätze der ordnungsgemäßen Lagerung gibt es?","r":"Sauberkeit, Geräumigkeit, Übersichtlichkeit, art- und sachgerechte Lagerung."},
+{"v":"Welche Bereiche betrifft die Sauberkeit?","r":"Arbeitsräume, Transportwege, Lagereinrichtung, gelagerte Ware, Werkzeuge, Transportmittel und das Personal."},
+{"v":"Auswirkungen der Sauberkeit","r":"Weniger Unfälle, längere Haltbarkeit der Einrichtung, weniger Verderb/Ausschuss, besseres Arbeitsklima, positiver Eindruck bei Kunden."},
+{"v":"Wie wird Sauberkeit umgesetzt?","r":"Tägliche Reinigung, zusätzlich bei Bedarf und bei Ein-/Auslagerung oder Inventur. Durch jeden Mitarbeiter oder eine Fremdfirma."},
+{"v":"Warum ist Geräumigkeit wichtig?","r":"Sie ist Voraussetzung für übersichtliche und saubere Lagerung, ermöglicht Fördermittel (schnellere Ein-/Auslagerung) und breite Wege vermeiden Unfälle."},
+{"v":"Wie erreicht man Übersichtlichkeit?","r":"Durch Einlagerungssysteme, Einlagerungsgrundsätze, Lagerzonen, Lagerplatznummernsystem und Teile-/Materialnummern."},
+{"v":"Was bedeutet art- und sachgerechte Lagerung?","r":"Güter werden nach ihren Eigenschaften und Merkmalen gelagert, z. B. Kühllager, Gefahrstofflager."}
+],
+"fragen":[
+{"f":"Welcher ist KEIN Grundsatz der ordnungsgemäßen Lagerung?","a":["Schnelligkeit","Sauberkeit","Geräumigkeit","Übersichtlichkeit"],"k":0,"e":"Die vier Grundsätze: Sauberkeit, Geräumigkeit, Übersichtlichkeit, art- und sachgerechte Lagerung."},
+{"f":"Welcher Grundsatz ist die Voraussetzung für eine übersichtliche und saubere Lagerung?","a":["Geräumigkeit","Spekulation","Sauberkeit","Veredelung"],"k":0,"e":"Geräumigkeit ermöglicht auch den Einsatz von Fördermitteln."},
+{"f":"Medikamente kommen ins Kühllager, Lacke ins Gefahrstofflager. Welcher Grundsatz ist das?","a":["Art- und sachgerechte Lagerung","Geräumigkeit","Sauberkeit","Übersichtlichkeit"],"k":0,"e":"Lagerung nach Eigenschaften und Merkmalen der Güter."},
+{"f":"Welche Auswirkung hat Sauberkeit im Lager?","a":["Geringere Unfall- und Verletzungsgefahr","Höhere Lagerkosten","Mehr Ausschuss","Längere Wege"],"k":0,"e":"Außerdem: längere Haltbarkeit, weniger Verderb, besseres Arbeitsklima, guter Eindruck."},
+{"f":"Wodurch wird Übersichtlichkeit im Lager erreicht?","a":["Durch Einlagerungssysteme und Lagerplatznummern","Durch möglichst enge Gänge","Durch Lagerung ohne System","Durch weniger Personal"],"k":0,"e":"Weitere Aufteilung: Einlagerungsgrundsätze, Lagerzonen, Materialnummern."},
+{"f":"Was bewirken ausreichend breite Wege im Lager?","a":["Unfallgefahren werden vermieden","Die Ware verdirbt schneller","Fördermittel können nicht eingesetzt werden","Der Lagerplatz wird kleiner"],"k":0,"e":"Geräumigkeit = Sicherheit und Einsatz von Fördermitteln."},
+{"f":"Was gehört NICHT zur Lagerorganisation?","a":["Werbung für neue Produkte","Bestands- und Platzverwaltung","Fördermittelverwaltung","Auftragsannahme und -bearbeitung"],"k":0,"e":"Dazu gehören außerdem die Grundsätze ordnungsgemäßer Lagerung."},
+{"f":"Wann wird laut Unterricht zusätzlich gereinigt?","a":["Bei Bedarf und bei Ein-/Auslagerung oder Inventur","Nur einmal im Jahr","Nie","Nur wenn Besuch kommt"],"k":0,"e":"Dazu kommt die tägliche Reinigung."}
+],
+"pruefung":[
+{"f":"Nenne drei der vier Grundsätze der ordnungsgemäßen Lagerung.","n":3,"g":[["sauber"],["geraeumig"],["uebersicht"],["artgerecht","sachgerecht","art und","sach"]],"l":"Sauberkeit, Geräumigkeit, Übersichtlichkeit, art- und sachgerechte Lagerung"},
+{"f":"Nenne zwei Bereiche, die zur Lagerorganisation gehören.","n":2,"g":[["grundsaetze","grundsatz","ordnungsgemaess"],["bestand","platzverwaltung"],["foerdermittel","foerderhilfsmittel"],["auftrag"]],"l":"Grundsätze ordnungsgemäßer Lagerung, Bestands- und Platzverwaltung, Fördermittel- und FHM-Verwaltung, Auftragsannahme und -bearbeitung"},
+{"f":"Nenne drei Auswirkungen der Sauberkeit im Lager.","n":3,"g":[["unfall","verletz"],["haltbar"],["verderb","ausschuss"],["arbeitsklima","klima"],["eindruck","kunde","besucher"]],"l":"Weniger Unfälle, längere Haltbarkeit, weniger Verderb/Ausschuss, besseres Arbeitsklima, positiver Eindruck"},
+{"f":"Nenne zwei Möglichkeiten, wie Sauberkeit umgesetzt wird.","n":2,"g":[["taeglich"],["bedarf"],["einlagerung","auslagerung","inventur"],["fremdfirma","reinigungsservice","reinigungsfirma"]],"l":"Tägliche Reinigung, bei Bedarf, bei Ein-/Auslagerung oder Inventur, durch eine Fremdfirma"},
+{"f":"Nenne zwei Vorteile der Geräumigkeit.","n":2,"g":[["foerdermittel"],["schnell","ein und auslager","einlagerung"],["unfall"],["uebersicht","sauber"]],"l":"Einsatz von Fördermitteln, schnellere Ein- und Auslagerung, weniger Unfälle, Voraussetzung für Übersichtlichkeit und Sauberkeit"},
+{"f":"Nenne drei Möglichkeiten, Übersichtlichkeit im Lager zu erreichen.","n":3,"g":[["einlagerungssystem","festplatz","freiplatz"],["einlagerungsgrundsa","fifo","lifo"],["zone","lagerraum"],["lagerplatznummer","platznummer"],["materialnummer","teilenummer"]],"l":"Einlagerungssysteme, Einlagerungsgrundsätze, Lagerzonen, Lagerplatznummernsystem, Teile-/Materialnummern"},
+{"f":"Nenne zwei Beispiele für art- und sachgerechte Lagerung.","n":2,"g":[["kuehl"],["gefahrstoff","gefahrgut"],["kunststoff"],["tiefkuehl","frost"],["trocken"]],"l":"Z. B. Kühllager, Gefahrstofflager, Kunststofflager"},
+{"f":"Beschreibe, warum Sauberkeit im Lager wichtig ist.","t":"b","p":2,"l":"Sauberkeit verringert die Unfall- und Verletzungsgefahr, verlängert die Haltbarkeit von Einrichtung und Transportmitteln, verringert Verderb und Ausschuss, verbessert das Arbeitsklima und den Eindruck bei Kunden."}
+],
+"frei":[
+{"f":"Erkläre die vier Grundsätze der ordnungsgemäßen Lagerung.","l":"Sauberkeit (Räume, Wege, Ware, Personal sauber halten), Geräumigkeit (genug Platz für Fördermittel und breite Wege), Übersichtlichkeit (Aufteilung nach Systemen, Zonen, Nummern), art- und sachgerechte Lagerung (nach Eigenschaften der Güter, z. B. Kühllager)."}
+]
+}

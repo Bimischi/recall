@@ -1,1 +1,2 @@
-{"sets":["lf4-materialfluss.json","lf4-foerdermittel.json"]}
+{"felder":{"Lernfeld 2":"Güter lagern","Lernfeld 4":"Güter im Betrieb transportieren"},
+"sets":["lf2-lagerhaltung.json","lf2-eigen-fremd.json","lf2-lagervertrag.json","lf2-standort.json","lf2-grundsaetze.json","lf2-einlagerung.json","lf2-nummern.json","lf4-materialfluss.json","lf4-foerdermittel.json"]}

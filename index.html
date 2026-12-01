@@ -37,6 +37,9 @@ header{display:flex;align-items:center;justify-content:space-between;gap:12px;fl
 .mod .st{font-size:.82rem;color:var(--muted);margin-top:4px}
 .mod .st.ok{color:var(--good)}
 .lf{margin-bottom:24px}
+.feld .lbl{margin:0}.feld b{font-size:1.3rem}.bar{display:block;height:6px;border-radius:3px;background:var(--line);overflow:hidden;margin-top:6px}.bar i{display:block;height:100%;background:var(--good)}
+.feldkopf{margin:0 0 14px}.feldkopf .lbl{margin:0}.feldkopf h2{margin:2px 0 0}
+.lbl.grp{margin:22px 0 8px}.feldkopf+.lbl.grp{margin-top:4px}
 h1{font-family:var(--display);font-weight:800;font-size:2rem;margin:0;letter-spacing:-.01em}
 h1 span{background:linear-gradient(transparent 55%,var(--mark) 55%);padding:0 .1em}
 h2{font-family:var(--display);font-weight:700;font-size:1.45rem;margin:0;text-wrap:balance}
@@ -183,6 +186,11 @@ button.flink{font-size:inherit;color:var(--muted);text-decoration:underline;text
   .tree.many .br{position:relative}
   .tree.many .br::before{content:"";position:absolute;left:-18px;top:22px;width:18px;height:2px;background:var(--accent)}
 }
+.tree.vert .links{display:none}.tree.vert .root{margin:0;display:inline-block}
+.tree.vert .branches{grid-template-columns:repeat(auto-fill,minmax(220px,1fr));margin-left:22px;padding:14px 0 0 18px;border-left:2px solid var(--accent)}
+@media (max-width:600px){.tree.vert .branches{grid-template-columns:1fr}
+.tree.vert .br{position:relative}.tree.vert .br::before{content:"";position:absolute;left:-18px;top:22px;width:18px;height:2px;background:var(--accent)}
+}
 @media (max-width:520px){h1{font-size:1.6rem}.card{font-size:1.1rem;min-height:200px}.big{font-size:3rem}}
 @media (prefers-reduced-motion:reduce){*{transition:none!important}}
 </style>
@@ -201,7 +209,7 @@ button.flink{font-size:inherit;color:var(--muted);text-decoration:underline;text
 
 <script>
 const app=document.getElementById('app');
-let SETS=[],FACH='Alle',keyFn=null;
+let SETS=[],FACH='Alle',keyFn=null,FELDNAMEN={};
 const esc=s=>String(s??'').replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
 const shuffle=a=>{for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a};
 const store={get(k,d){try{const v=localStorage.getItem('lz:'+k);return v?JSON.parse(v):d}catch(e){return d}},set(k,v){try{localStorage.setItem('lz:'+k,JSON.stringify(v))}catch(e){}}};
@@ -220,6 +228,7 @@ async function load(){
   try{
     const idx=await (await fetch('data/index.json',{cache:'no-store'})).json();
     const res=await Promise.all(idx.sets.map(f=>fetch('data/'+f,{cache:'no-store'}).then(r=>r.json()).catch(()=>null)));
+    FELDNAMEN=idx.felder||{};
     SETS=res.filter(Boolean).map(s=>({lernen:[],karten:[],fragen:[],frei:[],pruefung:[],...s}));
     document.getElementById('stand').textContent=SETS.length+' Lernset'+(SETS.length===1?'':'s');
     document.getElementById('mixbtn').hidden=!mixFaecher().length;
@@ -231,7 +240,7 @@ async function load(){
 
 let TAB='weg';
 function setTab(t){TAB=t;document.querySelectorAll('.tab').forEach(b=>b.setAttribute('aria-selected',String(b.dataset.tab===t)))}
-const mixFaecher=()=>[...new Set(SETS.map(s=>s.fach))].filter(f=>SETS.filter(s=>s.fach===f).length>1).sort();
+const mixFaecher=()=>[...new Set(SETS.map(s=>s.fach))].filter(f=>SETS.filter(s=>s.fach===f).length>1).sort(byNum);
 function mixStart(){
   const fs=mixFaecher();if(fs.length===1)return mix(fs[0]);
   keyFn=null;
@@ -266,26 +275,37 @@ function datenschutz(){legalPage(`<h2>Datenschutzerklärung</h2><p class="muted 
 
 function lernTab(){
   setTab('lernen');keyFn=null;
-  const faecher=[...new Set(SETS.map(s=>s.fach))].sort();
+  const faecher=FELDER();
   app.innerHTML=`<h2 style="margin:4px 0 2px">Lernen</h2><p class="muted small" style="margin:0 0 20px">Das Wichtigste aus allen Modulen. Tippe ein Modul an, um die Übersichten zu öffnen.</p>
-  ${faecher.map(f=>{const mods=SETS.filter(s=>s.fach===f&&s.lernen.length);return mods.length?`<section class="lf"><span class="lbl">${esc(f)}</span><div class="mods">${mods.map(s=>{const p=prog(s);
-    return `<button class="mod" data-id="${esc(s.id)}"><b>${esc(s.titel)}</b><span class="muted small">${s.lernen.map(b=>esc(b.titel)).join(' · ')}</span><span class="st ${p.read?'ok':''}">${p.read?'✓ Gelesen':s.lernen.length+' Übersichten'}</span></button>`}).join('')}</div></section>`:''}).join('')||'<div class="empty">Noch keine Lerninhalte.</div>'}`;
+  ${faecher.map(f=>{const mods=SETS.filter(s=>s.fach===f&&s.lernen.length);return mods.length?`<section class="lf"><span class="lbl">${esc(f)}${FELDNAMEN[f]?' · '+esc(FELDNAMEN[f]):''}</span><div class="mods">${mods.map(s=>{const p=prog(s);
+    return `<button class="mod" data-id="${esc(s.id)}">${s.gruppe?`<span class="lbl" style="margin:0">${esc(s.gruppe)}</span>`:''}<b>${esc(s.titel)}</b><span class="muted small">${s.lernen.map(b=>esc(b.titel)).join(' · ')}</span><span class="st ${p.read?'ok':''}">${p.read?'✓ Gelesen':s.lernen.length+' Übersichten'}</span></button>`}).join('')}</div></section>`:''}).join('')||'<div class="empty">Noch keine Lerninhalte.</div>'}`;
   app.querySelectorAll('.mod').forEach(b=>b.onclick=()=>lernen(SETS.find(s=>s.id===b.dataset.id)));
   window.scrollTo(0,0);
 }
 
+const byNum=(a,b)=>String(a).localeCompare(String(b),'de',{numeric:true});
+const FELDER=()=>[...new Set(SETS.map(s=>s.fach))].sort(byNum);
+function setRow(s){const p=prog(s),d=stepsDone(s,p);
+  return `<button class="set" data-id="${esc(s.id)}"><div class="t">${esc(s.titel)}</div>
+    <div class="meta"><span class="dots">${d.map(x=>`<i class="${x?'on':''}"></i>`).join('')}</span>${d.every(Boolean)?'Alle Schritte geschafft':`Schritt ${d.indexOf(false)+1} von 3`} · ${s.lernen.length} Übersichten · ${s.fragen.length} Testfragen</div>
+    <div class="score">${p.pruefBest!=null?p.pruefBest+' %':p.last!=null?p.last+' %':'<span class="muted small">neu</span>'}</div></button>`}
+function grouped(list,fn){const gs=[...new Set(list.map(s=>s.gruppe||''))];
+  return gs.map(g=>`${g?`<span class="lbl grp">${esc(g)}</span>`:''}<div class="list">${list.filter(s=>(s.gruppe||'')===g).map(fn).join('')}</div>`).join('')}
 function home(){
   setTab('weg');keyFn=null;
-  const faecher=['Alle',...[...new Set(SETS.map(s=>s.fach))].sort()];
+  const faecher=['Alle',...FELDER()];
   if(!faecher.includes(FACH))FACH='Alle';
-  const list=SETS.filter(s=>FACH==='Alle'||s.fach===FACH);
-  app.innerHTML=`<div class="chips" role="group" aria-label="Fach">${faecher.map(f=>`<button class="chip" aria-pressed="${f===FACH}" data-f="${esc(f)}">${esc(f)}</button>`).join('')}</div>
-  <div class="list">${list.map(s=>{const p=prog(s),d=stepsDone(s,p);
-    return `<button class="set" data-id="${esc(s.id)}"><div class="t"><span class="tag">${esc(s.fach)}</span>${esc(s.titel)}</div>
-    <div class="meta"><span class="dots">${d.map(x=>`<i class="${x?'on':''}"></i>`).join('')}</span>${d.every(Boolean)?'Alle Schritte geschafft':`Schritt ${d.indexOf(false)+1} von 3`} · ${s.lernen.length} Themen · ${s.fragen.length} Testfragen · ${s.pruefung.length} Prüfungsaufgaben</div>
-    <div class="score">${p.pruefBest!=null?p.pruefBest+' %':p.last!=null?p.last+' %':'<span class="muted small">neu</span>'}</div></button>`}).join('')||'<div class="empty">Noch keine Lernsets in diesem Fach.</div>'}</div>`;
+  const chips=`<div class="chips" role="group" aria-label="Lernfeld">${faecher.map(f=>`<button class="chip" aria-pressed="${f===FACH}" data-f="${esc(f)}">${esc(f)}</button>`).join('')}</div>`;
+  if(FACH==='Alle'){
+    app.innerHTML=chips+`<div class="mods felder">${FELDER().map(f=>{const sets=SETS.filter(s=>s.fach===f),done=sets.filter(s=>stepsDone(s,prog(s)).every(Boolean)).length;
+      return `<button class="mod feld" data-f="${esc(f)}"><span class="lbl">${esc(f)}</span><b>${esc(FELDNAMEN[f]||f)}</b><span class="muted small">${sets.length} ${sets.length===1?'Thema':'Themen'}${[...new Set(sets.map(s=>s.gruppe).filter(Boolean))].length?' · '+[...new Set(sets.map(s=>s.gruppe).filter(Boolean))].map(esc).join(' · '):''}</span><span class="bar"><i style="width:${sets.length?Math.round(done/sets.length*100):0}%"></i></span><span class="muted small">${done} von ${sets.length} fertig</span></button>`}).join('')||'<div class="empty">Noch keine Lernsets.</div>'}</div>`;
+    app.querySelectorAll('.feld').forEach(b=>b.onclick=()=>{FACH=b.dataset.f;home()});
+  }else{
+    const list=SETS.filter(s=>s.fach===FACH);
+    app.innerHTML=chips+`<div class="feldkopf"><span class="lbl">${esc(FACH)}</span><h2>${esc(FELDNAMEN[FACH]||FACH)}</h2></div>${grouped(list,setRow)||'<div class="empty">Noch keine Lernsets in diesem Lernfeld.</div>'}`;
+    app.querySelectorAll('.set').forEach(b=>b.onclick=()=>setView(SETS.find(s=>s.id===b.dataset.id)));
+  }
   app.querySelectorAll('.chip').forEach(b=>b.onclick=()=>{FACH=b.dataset.f;home()});
-  app.querySelectorAll('.set').forEach(b=>b.onclick=()=>setView(SETS.find(s=>s.id===b.dataset.id)));
 }
 
 function buildMix(fach,ids,art,len){
@@ -358,7 +378,7 @@ function lernen(s){
   const li=a=>a.map(x=>`<li>${esc(x)}</li>`).join('');
   const blk=b=>{const h=`<h3>${esc(b.titel)}</h3>`;
     if(b.t==='baum'){const n=b.aeste.length;
-      return `<section class="blk">${h}<div class="tree${n>2?' many':''}"><div style="--n:${n}${n>2?`;min-width:${n*165}px`:''}"><div class="root">${esc(b.wurzel)}</div>
+      return `<section class="blk">${h}<div class="tree${n>2?' many':''}${n>4?' vert':''}"><div style="--n:${n}${n>2&&n<5?`;min-width:${n*165}px`:''}"><div class="root">${esc(b.wurzel)}</div>
       <svg class="links" viewBox="0 0 100 40" preserveAspectRatio="none" aria-hidden="true">${b.aeste.map((_,i)=>`<line x1="50" y1="1" x2="${(i+.5)/n*100}" y2="40"/>`).join('')}</svg>
       <div class="branches">${b.aeste.map(a=>`<div class="br"><div class="bn">${esc(a.n)}</div>${a.d?`<p class="bd">${esc(a.d)}</p>`:''}${a.b?`<div class="bx"><span class="lbl">${a.d?'Beispiele':'Dazu gehören'}</span><ul>${li(a.b)}</ul></div>`:''}${a.x?`<p class="bd muted" style="margin:10px 0 0">${esc(a.x)}</p>`:''}</div>`).join('')}</div></div></div></section>`}
     if(b.t==='liste')return `<section class="blk">${h}<ul class="checks">${li(b.punkte)}</ul></section>`;

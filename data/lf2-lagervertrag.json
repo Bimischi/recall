@@ -1,0 +1,56 @@
+{
+"id":"lf2-lagervertrag","fach":"Lernfeld 2","gruppe":"Lagerarten","titel":"Lagervertrag und Lagerschein","quelle":"Rechte und Pflichten des Lagervertrages · § 475 HGB Lagerschein",
+"lernen":[
+{"t":"baum","titel":"Rechte beim Lagervertrag","wurzel":"Rechte","aeste":[
+ {"n":"Lagerhalter","b":["Vergütung und Aufwendungsersatz","Pfandrecht bei Nichtzahlung","Vermischung (Sammellagerung), wenn die Einlagerer einverstanden sind","Rückgabe nach Ablauf der Lagerzeit oder Kündigung","Lagerschein ausstellen"]},
+ {"n":"Einlagerer","b":["Information über drohende Veränderungen oder Schäden am Gut","Gut besichtigen und Proben entnehmen","Vermischung ablehnen","Gut jederzeit herausverlangen"]}]},
+{"t":"baum","titel":"Pflichten beim Lagervertrag","wurzel":"Pflichten","aeste":[
+ {"n":"Lagerhalter","b":["ordnungsgemäße Lagerung und Aufbewahrung","Schadensersatzansprüche sichern und sofort Nachricht geben, wenn das Gut mangelhaft ankommt","Besichtigung und Proben erlauben","Gut versichern, wenn der Einlagerer es verlangt"]},
+ {"n":"Einlagerer","b":["vereinbarte Vergütung zahlen","über gefährliche Güter und Vorsichtsmaßnahmen informieren","Urkunden und Begleitpapiere bereitstellen","Gut ordnungsgemäß verpacken und kennzeichnen"]}]},
+{"t":"liste","titel":"Inhalt des Lagerscheins (§ 475 HGB)","punkte":["Ort und Tag der Ausstellung","Name und Anschrift des Einlagerers","Name und Anschrift des Lagerhalters","Ort und Tag der Einlagerung","Art des Gutes und Art der Verpackung (bei Gefahrgut die Gefahrgutbezeichnung)","Anzahl, Zeichen und Nummer der Packstücke","Rohgewicht oder andere Menge des Gutes","bei Sammellagerung ein Vermerk darüber","Unterschrift des Lagerhalters (Druck oder Stempel genügt)"]},
+{"t":"baum","titel":"Drei Formen des Lagerscheins","wurzel":"Lagerschein = Warenwertpapier","aeste":[
+ {"n":"Namenslagerschein","d":"Übertragung durch Abtretungserklärung"},
+ {"n":"Orderlagerschein","d":"Übertragung durch Übergabevermerk auf der Rückseite"},
+ {"n":"Inhaberlagerschein","d":"formlose Übergabe berechtigt zur Entnahme der Ware"}]},
+{"t":"merke","titel":"Warenwertpapier","text":"Der Lagerschein verkörpert den Wert der Ware. Er wird bei der Einlagerung ausgestellt und kann auf andere Personen übertragen werden. Wer ihn hat, kann über die Ware verfügen."}
+],
+"karten":[
+{"v":"Rechte des Lagerhalters","r":"Vergütung und Aufwendungsersatz, Pfandrecht bei Nichtzahlung, Vermischung mit Einverständnis, Rückgabe nach Ablauf der Lagerzeit, Lagerschein ausstellen."},
+{"v":"Rechte des Einlagerers","r":"Information über Veränderungen am Gut, Besichtigung und Probenentnahme, Vermischung ablehnen, Gut jederzeit herausverlangen."},
+{"v":"Pflichten des Lagerhalters","r":"Ordnungsgemäße Lagerung, Schadensersatzansprüche sichern und Mängel sofort melden, Besichtigung und Proben erlauben, Gut auf Verlangen versichern."},
+{"v":"Pflichten des Einlagerers","r":"Vergütung zahlen, über Gefahrgut informieren, Urkunden und Begleitpapiere bereitstellen, Gut ordnungsgemäß verpacken und kennzeichnen."},
+{"v":"Was ist ein Lagerschein?","r":"Ein Warenwertpapier: Er verkörpert den Wert der Ware, wird bei Einlagerung ausgestellt und ist übertragbar (§ 475 HGB)."},
+{"v":"Welche 3 Formen des Lagerscheins gibt es?","r":"Namenslagerschein, Orderlagerschein, Inhaberlagerschein."},
+{"v":"Wie wird ein Namenslagerschein übertragen?","r":"Durch eine Abtretungserklärung."},
+{"v":"Wie wird ein Orderlagerschein übertragen?","r":"Durch einen Übergabevermerk auf der Rückseite."},
+{"v":"Wie wird ein Inhaberlagerschein übertragen?","r":"Durch formlose Übergabe – wer ihn hat, darf die Ware entnehmen."},
+{"v":"Was steht im Lagerschein? (Auswahl)","r":"Ort/Tag der Ausstellung, Einlagerer, Lagerhalter, Ort/Tag der Einlagerung, Art des Gutes und der Verpackung, Anzahl/Zeichen/Nummer der Packstücke, Gewicht/Menge, Vermerk Sammellagerung, Unterschrift."}
+],
+"fragen":[
+{"f":"Der Einlagerer zahlt die Lagerkosten nicht. Welches Recht hat der Lagerhalter?","a":["Pfandrecht am eingelagerten Gut","Er darf das Gut sofort vernichten","Er muss das Gut kostenlos weiter lagern","Gar keines"],"k":0,"e":"Pfandrecht bei Nichtzahlung der Vergütung oder des Aufwendungsersatzes."},
+{"f":"Welches Recht hat der Einlagerer?","a":["Er kann das Gut jederzeit herausverlangen","Er darf das Lager des Lagerhalters nutzen, wann er will","Er muss nie zahlen","Er darf andere Güter vermischen"],"k":0,"e":"Außerdem: Besichtigung, Proben, Information über Veränderungen, Vermischung ablehnen."},
+{"f":"Wann darf der Lagerhalter Güter verschiedener Einlagerer vermischen?","a":["Wenn die beteiligten Einlagerer ausdrücklich einverstanden sind","Immer","Nie","Nur bei Gefahrgut"],"k":0,"e":"Sammellagerung nur mit Einverständnis."},
+{"f":"Welche Pflicht hat der Einlagerer?","a":["Er muss über gefährliche Güter informieren","Er muss das Gut versichern lassen, wenn der Lagerhalter es will","Er muss das Lager reinigen","Er muss den Lagerschein ausstellen"],"k":0,"e":"Weitere Pflichten: Vergütung, Begleitpapiere, Verpackung und Kennzeichnung."},
+{"f":"Welche Pflicht hat der Lagerhalter?","a":["Das Gut versichern, wenn der Einlagerer es verlangt","Das Gut verpacken und kennzeichnen","Die Begleitpapiere erstellen","Die Ware verkaufen"],"k":0,"e":"Außerdem ordnungsgemäße Lagerung, Mängel sofort melden, Besichtigung erlauben."},
+{"f":"Was ist ein Lagerschein?","a":["Ein Warenwertpapier, das den Wert der Ware verkörpert","Eine Rechnung des Lagerhalters","Ein Lieferschein","Eine Inventurliste"],"k":0,"e":"Er wird bei Einlagerung ausgestellt und ist übertragbar."},
+{"f":"Welcher Lagerschein wird durch eine Abtretungserklärung übertragen?","a":["Namenslagerschein","Orderlagerschein","Inhaberlagerschein","Sammellagerschein"],"k":0,"e":"Orderlagerschein: Vermerk auf der Rückseite. Inhaberlagerschein: formlose Übergabe."},
+{"f":"Bei welchem Lagerschein genügt die formlose Übergabe?","a":["Inhaberlagerschein","Namenslagerschein","Orderlagerschein","Bei keinem"],"k":0,"e":"Wer den Inhaberlagerschein hat, darf die Ware entnehmen."},
+{"f":"Was gehört NICHT in den Lagerschein?","a":["Der Verkaufspreis der Ware","Name und Anschrift des Einlagerers","Anzahl der Packstücke","Ort und Tag der Einlagerung"],"k":0,"e":"Siehe § 475 HGB – ein Verkaufspreis ist nicht vorgesehen."},
+{"f":"Wer muss den Lagerschein unterschreiben?","a":["Der Lagerhalter (Druck oder Stempel genügt)","Der Einlagerer","Der Spediteur","Niemand"],"k":0,"e":"§ 475 Abs. 3 HGB."}
+],
+"pruefung":[
+{"f":"Nenne zwei Rechte des Lagerhalters.","n":2,"g":[["verguetung","aufwendung","bezahl"],["pfand"],["vermisch","sammel"],["rueckgabe","zurueck"],["lagerschein"]],"l":"Vergütung und Aufwendungsersatz, Pfandrecht, Vermischung mit Einverständnis, Rückgabe nach Ablauf, Lagerschein ausstellen"},
+{"f":"Nenne zwei Rechte des Einlagerers.","n":2,"g":[["information","info"],["besichtig","probe"],["ablehn"],["heraus","jederzeit"]],"l":"Information über Veränderungen, Besichtigung und Proben, Vermischung ablehnen, Gut jederzeit herausverlangen"},
+{"f":"Nenne zwei Pflichten des Lagerhalters.","n":2,"g":[["ordnungsgemaess","lagerung","aufbewahr"],["schadensersatz","nachricht","mangel"],["besichtig","probe"],["versicher"]],"l":"Ordnungsgemäße Lagerung, Schadensersatzansprüche sichern und Mängel melden, Besichtigung erlauben, auf Verlangen versichern"},
+{"f":"Nenne zwei Pflichten des Einlagerers.","n":2,"g":[["verguetung","zahl"],["gefaehrlich","gefahr"],["urkunde","papier","begleit"],["verpack","kennzeichn"]],"l":"Vergütung zahlen, über Gefahrgut informieren, Begleitpapiere bereitstellen, Gut verpacken und kennzeichnen"},
+{"f":"Nenne zwei der drei Formen des Lagerscheins.","n":2,"g":[["namen"],["order"],["inhaber"]],"l":"Namens-, Order- und Inhaberlagerschein"},
+{"f":"Nenne, wie ein Orderlagerschein übertragen wird.","n":1,"g":[["rueckseite","uebergabevermerk","vermerk","indossament"]],"l":"Durch einen Übergabevermerk auf der Rückseite"},
+{"f":"Nenne drei Angaben, die ein Lagerschein enthalten soll.","n":3,"g":[["ausstellung"],["einlagerer"],["lagerhalter"],["einlagerung"],["art"],["anzahl","packstueck","zeichen","nummer"],["gewicht","menge"],["sammel"],["unterschrift"]],"l":"Ort und Tag der Ausstellung, Einlagerer, Lagerhalter, Ort und Tag der Einlagerung, Art des Gutes und der Verpackung, Anzahl/Zeichen/Nummer der Packstücke, Gewicht/Menge, Vermerk Sammellagerung, Unterschrift"},
+{"f":"Nenne die Art von Wertpapier, die der Lagerschein ist.","n":1,"g":[["warenwertpapier","wertpapier"]],"l":"Warenwertpapier"},
+{"f":"Beschreibe, was ein Lagerschein ist und wofür er genutzt wird.","t":"b","p":2,"l":"Ein Warenwertpapier nach § 475 HGB, das der Lagerhalter bei Einlagerung ausstellt. Er verkörpert den Wert der Ware und kann übertragen werden; wer ihn besitzt, kann über die Ware verfügen."}
+],
+"frei":[
+{"f":"Nenne je zwei Rechte und zwei Pflichten von Lagerhalter und Einlagerer.","l":"Lagerhalter – Rechte: Vergütung, Pfandrecht. Pflichten: ordnungsgemäße Lagerung, auf Verlangen versichern. Einlagerer – Rechte: Besichtigung/Proben, Gut jederzeit herausverlangen. Pflichten: Vergütung zahlen, Gut verpacken und kennzeichnen."},
+{"f":"Erkläre die drei Formen des Lagerscheins und wie sie übertragen werden.","l":"Namenslagerschein: Abtretungserklärung. Orderlagerschein: Übergabevermerk auf der Rückseite. Inhaberlagerschein: formlose Übergabe."}
+]
+}

@@ -1,0 +1,56 @@
+{
+"id":"lf2-nummern","fach":"Lernfeld 2","gruppe":"Lagerorganisation","titel":"Artikelnummern und Prüfziffern","quelle":"Aufgaben eines Nummernsystems · GTIN-13 · Modul-11- und Modul-10-Verfahren",
+"lernen":[
+{"t":"baum","titel":"Aufgaben eines Nummernsystems","wurzel":"Eine Artikelnummer kann …","aeste":[
+ {"n":"Identifizieren","d":"Jede Nummer steht für genau ein bestimmtes Teil","b":["5-stellig: bis 99.999 verschiedene Teile"]},
+ {"n":"Klassifizieren","d":"Die Nummer ordnet ein Merkmal zu","b":["alle Cityräder beginnen mit 1","alle Textilien mit 7"]},
+ {"n":"Informieren","d":"Die Nummer enthält eine verständliche Aussage","b":["0510 = hergestellt im Mai 2010","40 = Herkunft Deutschland"]},
+ {"n":"Kontrollieren","d":"Prüfziffer schließt Eingabefehler in der EDV aus","b":["einfachste Form einer Prüfsumme","z. B. GTIN-13 (früher EAN)"]}]},
+{"t":"baum","titel":"Aufbau der GTIN-13 (Beispiel 40 17301 43557 9)","wurzel":"GTIN-13","aeste":[
+ {"n":"40","d":"Landeskennziffer (Deutschland)"},
+ {"n":"17301","d":"Betriebsnummer"},
+ {"n":"43557","d":"Artikelnummer"},
+ {"n":"9","d":"Prüfziffer"}]},
+{"t":"liste","titel":"Prüfziffer nach Modul 11 (max. 10 Stellen) – Beispiel 6583","punkte":["Gewichte von hinten vergeben: 2, 3, 4, 5 … → 6·5, 5·4, 8·3, 3·2","Produkte: 30 + 20 + 24 + 6","Summe bilden: 80","Durch 11 teilen: 80 : 11 = 7 Rest 3","11 minus Rest: 11 − 3 = 8","Prüfziffer anhängen: 65838"]},
+{"t":"liste","titel":"Prüfziffer nach Modul 10 (GTIN-13) – Beispiel 40 25436 21345","punkte":["Gewichte abwechselnd 1 und 3 (erste Stelle ·1, zweite ·3 …)","Produkte: 4, 0, 2, 15, 4, 9, 6, 6, 1, 9, 4, 15","Summe bilden: 75","Durch 10 teilen: 75 : 10 = 7 Rest 5","10 minus Rest: 10 − 5 = 5","Prüfziffer anhängen: 40 25436 213455"]},
+{"t":"merke","titel":"Merkhilfe","text":"Modul 11: Gewichte 2, 3, 4, 5 … von hinten, Summe durch 11, Prüfziffer = 11 − Rest. Modul 10 (GTIN-13): Gewichte 1, 3, 1, 3 … von vorne, Summe durch 10, Prüfziffer = 10 − Rest (ist der Rest 0, ist die Prüfziffer 0)."}
+],
+"karten":[
+{"v":"Welche 4 Aufgaben hat ein Nummernsystem?","r":"Identifizieren, Klassifizieren, Informieren, Kontrollieren."},
+{"v":"Identifizieren","r":"Eine Nummer steht für ein bestimmtes Teil. Mit 5 Stellen lassen sich 99.999 Teile bezeichnen."},
+{"v":"Klassifizieren","r":"Einer Nummer wird ein Merkmal zugeordnet, z. B. alle Cityräder beginnen mit 1, alle Textilien mit 7."},
+{"v":"Informieren","r":"Die Nummer enthält eine verständliche Aussage, z. B. 0510 = Mai 2010 hergestellt, 40 = Herkunft Deutschland."},
+{"v":"Kontrollieren","r":"Selbstprüfende Nummern (Prüfziffer) schließen Eingabefehler in der EDV aus."},
+{"v":"Aufbau der GTIN-13","r":"Landeskennziffer (40 = Deutschland) – Betriebsnummer – Artikelnummer – Prüfziffer."},
+{"v":"Wie hieß die GTIN-13 früher?","r":"EAN-Code."},
+{"v":"Modul-11-Verfahren – Schritte","r":"Gewichte 2, 3, 4 … von hinten vergeben, Produkte bilden, Summe, durch 11 teilen, 11 − Rest = Prüfziffer. Nur für Nummern bis 10 Stellen."},
+{"v":"Modul-10-Verfahren (GTIN-13) – Schritte","r":"Gewichte abwechselnd 1 und 3, Produkte bilden, Summe, durch 10 teilen, 10 − Rest = Prüfziffer."},
+{"v":"Prüfziffer für 6583 nach Modul 11?","r":"6·5 + 5·4 + 8·3 + 3·2 = 80; 80 : 11 = 7 Rest 3; 11 − 3 = 8 → 65838."}
+],
+"fragen":[
+{"f":"Alle Cityräder einer Firma beginnen mit der Ziffer 1. Welche Aufgabe des Nummernsystems ist das?","a":["Klassifizieren","Identifizieren","Informieren","Kontrollieren"],"k":0,"e":"Einer Nummer wird ein Merkmal zugeordnet."},
+{"f":"Die Ziffern 0510 bedeuten: hergestellt im Mai 2010. Welche Aufgabe ist das?","a":["Informieren","Klassifizieren","Kontrollieren","Identifizieren"],"k":0,"e":"Die Nummer enthält eine allgemein verständliche Aussage."},
+{"f":"Wozu dient die Prüfziffer?","a":["Sie schließt fehlerhafte Eingaben in die EDV aus","Sie gibt den Preis an","Sie zeigt das Herkunftsland","Sie nummeriert die Lagerplätze"],"k":0,"e":"Kontrollieren = selbstprüfende Nummern."},
+{"f":"Wofür steht die 40 am Anfang einer GTIN-13?","a":["Landeskennziffer Deutschland","Betriebsnummer","Prüfziffer","Artikelnummer"],"k":0,"e":"Aufbau: Land – Betrieb – Artikel – Prüfziffer."},
+{"f":"Wie hieß die GTIN-13 früher?","a":["EAN-Code","QR-Code","RFID","Modul-11-Code"],"k":0,"e":"GTIN-13 (alt: EAN-Code)."},
+{"f":"Durch welche Zahl teilt man beim Modul-11-Verfahren die Summe?","a":["11","10","13","9"],"k":0,"e":"Prüfziffer = 11 − Rest."},
+{"f":"Welche Gewichte nutzt das Modul-10-Verfahren bei der GTIN-13?","a":["Abwechselnd 1 und 3","2, 3, 4, 5 …","Immer 10","Abwechselnd 2 und 5"],"k":0,"e":"1, 3, 1, 3 … von der ersten Stelle an."},
+{"f":"Modul 11: Die Summe der Produkte ist 35. Wie lautet die Prüfziffer?","a":["9","2","3","8"],"k":0,"e":"35 : 11 = 3 Rest 2; 11 − 2 = 9."},
+{"f":"Modul 10: Die Summe der Produkte ist 89. Wie lautet die Prüfziffer?","a":["1","9","0","8"],"k":0,"e":"89 : 10 = 8 Rest 9; 10 − 9 = 1."},
+{"f":"Für wie viele Stellen gilt das Modul-11-Verfahren höchstens?","a":["10","13","5","20"],"k":0,"e":"Nur für Nummern mit maximal 10 Stellen."}
+],
+"pruefung":[
+{"f":"Nenne drei der vier Aufgaben eines Nummernsystems.","n":3,"g":[["identifi"],["klassifi"],["informi"],["kontroll","pruef"]],"l":"Identifizieren, Klassifizieren, Informieren, Kontrollieren"},
+{"f":"Nenne drei der vier Bestandteile der GTIN-13.","n":3,"g":[["land"],["betrieb"],["artikel"],["pruefziffer","pruef"]],"l":"Landeskennziffer, Betriebsnummer, Artikelnummer, Prüfziffer"},
+{"f":"Nenne die Aufgabe des Nummernsystems, die Eingabefehler in der EDV verhindert.","n":1,"g":[["kontroll","pruefziffer"]],"l":"Kontrollieren (Prüfziffer)"},
+{"f":"Nenne den alten Namen der GTIN-13.","n":1,"g":[["ean"]],"l":"EAN-Code"},
+{"f":"Berechne mit dem Modul-11-Verfahren die Prüfziffer für die Grundnummer 2315. Nenne die vollständige Nummer.","n":1,"g":[["23159"]],"l":"2·5 + 3·4 + 1·3 + 5·2 = 35; 35 : 11 = 3 Rest 2; 11 − 2 = 9 → 23159"},
+{"f":"Berechne die Prüfziffer der GTIN-13 mit der Grundnummer 40 12345 67890. Nenne die vollständige GTIN.","n":1,"g":[["4012345678901"]],"l":"Gewichte 1,3,1,3 …: 4+0+1+6+3+12+5+18+7+24+9+0 = 89; 89 : 10 = 8 Rest 9; 10 − 9 = 1 → 40 12345 67890 1"},
+{"f":"Nenne die Zahl, durch die beim Modul-10-Verfahren geteilt wird, und die Gewichte.","n":2,"g":[["10","zehn"],["1 und 3","13","eins und drei"]],"l":"Durch 10 teilen; Gewichte abwechselnd 1 und 3"},
+{"f":"Beschreibe die Schritte zur Berechnung einer Prüfziffer nach dem Modul-11-Verfahren.","t":"b","p":3,"l":"1. Gewichte 2, 3, 4 … von der letzten Stelle aus vergeben. 2. Produkte bilden und addieren. 3. Summe durch 11 teilen. 4. 11 minus Rest = Prüfziffer, an die Grundnummer anhängen."}
+],
+"frei":[
+{"f":"Berechne die Prüfziffer nach Modul 11 für 6583 und zeige den Rechenweg.","l":"6·5 = 30, 5·4 = 20, 8·3 = 24, 3·2 = 6 → Summe 80; 80 : 11 = 7 Rest 3; 11 − 3 = 8 → 65838."},
+{"f":"Erkläre die vier Aufgaben eines Nummernsystems mit Beispielen.","l":"Identifizieren (jede Nummer = ein Teil), Klassifizieren (alle Cityräder beginnen mit 1), Informieren (0510 = Mai 2010), Kontrollieren (Prüfziffer, z. B. GTIN-13)."}
+]
+}
