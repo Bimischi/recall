@@ -290,13 +290,13 @@ function skizze(b){
   const W=800,BH=46,GAP=46,P=4;let leaves=0,D=0;const all=[];
   const place=(n,d)=>{n._d=d;D=Math.max(D,d);all.push(n);if(n.k&&n.k.length){n.k.forEach(c=>place(c,d+1));n._x0=n.k[0]._x0;n._x1=n.k[n.k.length-1]._x1}else{n._x0=leaves;n._x1=++leaves}};
   b.knoten.forEach(n=>place(n,0));
-  const sw=W/leaves,H=(D+1)*BH+D*GAP+P*2,y=d=>P+(D-d)*(BH+GAP);
+  const sw=W/leaves,H=(D+1)*BH+D*GAP+P*2,y=d=>P+d*(BH+GAP);
   const wrap=(t,w)=>{const max=Math.max(6,Math.floor(w/7.4)),out=[];let cur='';for(const wd of String(t).split(' ')){if(cur&&(cur+' '+wd).length>max){out.push(cur);cur=wd}else cur=cur?cur+' '+wd:wd}if(cur)out.push(cur);return out.slice(0,3)};
   let g='';
   for(const n of all){const x=n._x0*sw+5,w=(n._x1-n._x0)*sw-10,yy=y(n._d),leaf=!(n.k&&n.k.length),ls=wrap(n.n,w);
     g+=`<rect class="${leaf?'sk-ziel':'sk-lager'}" x="${x}" y="${yy}" width="${w}" height="${BH}" rx="8"/>`;
     ls.forEach((l,i)=>g+=`<text class="${leaf?'':'sk-w'}" x="${x+w/2}" y="${yy+BH/2+(i-(ls.length-1)/2)*15+5}">${esc(l)}</text>`);
-    (n.k||[]).forEach(c=>{const cx=(c._x0+c._x1)/2*sw;g+=`<line x1="${cx}" y1="${yy-1}" x2="${cx}" y2="${y(c._d)+BH+4}" marker-end="url(#skpf)"/>`})}
+    (n.k||[]).forEach(c=>{const cx=(c._x0+c._x1)/2*sw;g+=`<line x1="${cx}" y1="${yy+BH+1}" x2="${cx}" y2="${y(c._d)-4}" marker-end="url(#skpf)"/>`})}
   return `<div class="skizze"><svg viewBox="0 0 ${W} ${H}" style="min-width:${Math.max(460,leaves*74)}px" role="img" aria-label="${esc(b.titel)}"><defs><marker id="skpf" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0,0 L10,5 L0,10 z"/></marker></defs>${g}</svg></div>${b.text?`<p class="muted small" style="margin:10px 0 0">${esc(b.text)}</p>`:''}`;
 }
 const heute=()=>{const d=new Date();return d.getFullYear()+'-'+String(d.getMonth()+1).padStart(2,'0')+'-'+String(d.getDate()).padStart(2,'0')};
