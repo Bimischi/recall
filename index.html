@@ -37,6 +37,9 @@ header{display:flex;align-items:center;justify-content:space-between;gap:12px;fl
 .mod .st{font-size:.82rem;color:var(--muted);margin-top:4px}
 .mod .st.ok{color:var(--good)}
 .lf{margin-bottom:24px}
+.skizze{overflow-x:auto;padding:4px 0}.skizze svg{width:100%;height:auto;display:block}.skizze text{font-family:var(--body);font-size:13px;fill:var(--ink);text-anchor:middle}.skizze text.sk-w{fill:var(--accent-ink);font-weight:600}.sk-lager{fill:var(--accent)}.sk-ziel{fill:var(--bg);stroke:var(--line);stroke-width:1.5}.skizze line{stroke:var(--accent);stroke-width:2}.skizze marker path{fill:var(--accent)}
+.testbadge{display:inline-block;margin-left:8px;vertical-align:middle;background:var(--bad);color:#fff;font-size:.72rem;font-weight:600;letter-spacing:.02em;padding:.2em .6em;border-radius:999px}.mod .testbadge{margin:0;justify-self:start}
+.testbanner{display:grid;gap:8px;margin-bottom:16px}.tb{display:grid;gap:4px;text-align:left;padding:14px 18px;border-radius:12px;border:1.5px solid var(--bad);background:var(--bad-bg)}.tb .testbadge{margin:0;justify-self:start}.tb b{font-family:var(--display);font-size:1.1rem}
 .feld .lbl{margin:0}.feld b{font-size:1.3rem}.bar{display:block;height:6px;border-radius:3px;background:var(--line);overflow:hidden;margin-top:6px}.bar i{display:block;height:100%;background:var(--good)}
 .feldkopf{margin:0 0 14px}.feldkopf .lbl{margin:0}.feldkopf h2{margin:2px 0 0}
 .lbl.grp{margin:22px 0 8px}.feldkopf+.lbl.grp{margin-top:4px}
@@ -278,15 +281,33 @@ function lernTab(){
   const faecher=FELDER();
   app.innerHTML=`<h2 style="margin:4px 0 2px">Lernen</h2><p class="muted small" style="margin:0 0 20px">Das Wichtigste aus allen Modulen. Tippe ein Modul an, um die Übersichten zu öffnen.</p>
   ${faecher.map(f=>{const mods=SETS.filter(s=>s.fach===f&&s.lernen.length);return mods.length?`<section class="lf"><span class="lbl">${esc(f)}${FELDNAMEN[f]?' · '+esc(FELDNAMEN[f]):''}</span><div class="mods">${mods.map(s=>{const p=prog(s);
-    return `<button class="mod" data-id="${esc(s.id)}">${s.gruppe?`<span class="lbl" style="margin:0">${esc(s.gruppe)}</span>`:''}<b>${esc(s.titel)}</b><span class="muted small">${s.lernen.map(b=>esc(b.titel)).join(' · ')}</span><span class="st ${p.read?'ok':''}">${p.read?'✓ Gelesen':s.lernen.length+' Übersichten'}</span></button>`}).join('')}</div></section>`:''}).join('')||'<div class="empty">Noch keine Lerninhalte.</div>'}`;
+    return `<button class="mod" data-id="${esc(s.id)}">${s.gruppe?`<span class="lbl" style="margin:0">${esc(s.gruppe)}</span>`:''}<b>${esc(s.titel)}</b>${testBadge(s)}<span class="muted small">${s.lernen.map(b=>esc(b.titel)).join(' · ')}</span><span class="st ${p.read?'ok':''}">${p.read?'✓ Gelesen':s.lernen.length+' Übersichten'}</span></button>`}).join('')}</div></section>`:''}).join('')||'<div class="empty">Noch keine Lerninhalte.</div>'}`;
   app.querySelectorAll('.mod').forEach(b=>b.onclick=()=>lernen(SETS.find(s=>s.id===b.dataset.id)));
   window.scrollTo(0,0);
 }
 
+function skizze(b){
+  const W=800,BH=46,GAP=46,P=4;let leaves=0,D=0;const all=[];
+  const place=(n,d)=>{n._d=d;D=Math.max(D,d);all.push(n);if(n.k&&n.k.length){n.k.forEach(c=>place(c,d+1));n._x0=n.k[0]._x0;n._x1=n.k[n.k.length-1]._x1}else{n._x0=leaves;n._x1=++leaves}};
+  b.knoten.forEach(n=>place(n,0));
+  const sw=W/leaves,H=(D+1)*BH+D*GAP+P*2,y=d=>P+(D-d)*(BH+GAP);
+  const wrap=(t,w)=>{const max=Math.max(6,Math.floor(w/7.4)),out=[];let cur='';for(const wd of String(t).split(' ')){if(cur&&(cur+' '+wd).length>max){out.push(cur);cur=wd}else cur=cur?cur+' '+wd:wd}if(cur)out.push(cur);return out.slice(0,3)};
+  let g='';
+  for(const n of all){const x=n._x0*sw+5,w=(n._x1-n._x0)*sw-10,yy=y(n._d),leaf=!(n.k&&n.k.length),ls=wrap(n.n,w);
+    g+=`<rect class="${leaf?'sk-ziel':'sk-lager'}" x="${x}" y="${yy}" width="${w}" height="${BH}" rx="8"/>`;
+    ls.forEach((l,i)=>g+=`<text class="${leaf?'':'sk-w'}" x="${x+w/2}" y="${yy+BH/2+(i-(ls.length-1)/2)*15+5}">${esc(l)}</text>`);
+    (n.k||[]).forEach(c=>{const cx=(c._x0+c._x1)/2*sw;g+=`<line x1="${cx}" y1="${yy-1}" x2="${cx}" y2="${y(c._d)+BH+4}" marker-end="url(#skpf)"/>`})}
+  return `<div class="skizze"><svg viewBox="0 0 ${W} ${H}" style="min-width:${Math.max(460,leaves*74)}px" role="img" aria-label="${esc(b.titel)}"><defs><marker id="skpf" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0,0 L10,5 L0,10 z"/></marker></defs>${g}</svg></div>${b.text?`<p class="muted small" style="margin:10px 0 0">${esc(b.text)}</p>`:''}`;
+}
+const heute=()=>{const d=new Date();return d.getFullYear()+'-'+String(d.getMonth()+1).padStart(2,'0')+'-'+String(d.getDate()).padStart(2,'0')};
+function testInfo(s){if(!s.test||s.test<heute())return null;const diff=Math.round((new Date(s.test+'T00:00')-new Date(heute()+'T00:00'))/864e5),[,m,d]=s.test.split('-');return diff===0?'Test heute':diff===1?'Test morgen':`Test am ${d}.${m}.`}
+const testBadge=s=>{const t=testInfo(s);return t?`<span class="testbadge">${t}</span>`:''};
+function testBanner(){const ts=SETS.filter(testInfo);return ts.length?`<div class="testbanner">${ts.map(s=>`<button class="tb" data-id="${esc(s.id)}"><span class="testbadge">${testInfo(s)}</span><b>${esc(s.titel)}</b><span class="muted small">${esc(s.fach)}${FELDNAMEN[s.fach]?' · '+esc(FELDNAMEN[s.fach]):''} · Jetzt wiederholen →</span></button>`).join('')}</div>`:''}
+
 const byNum=(a,b)=>String(a).localeCompare(String(b),'de',{numeric:true});
 const FELDER=()=>[...new Set(SETS.map(s=>s.fach))].sort(byNum);
 function setRow(s){const p=prog(s),d=stepsDone(s,p);
-  return `<button class="set" data-id="${esc(s.id)}"><div class="t">${esc(s.titel)}</div>
+  return `<button class="set" data-id="${esc(s.id)}"><div class="t">${esc(s.titel)}${testBadge(s)}</div>
     <div class="meta"><span class="dots">${d.map(x=>`<i class="${x?'on':''}"></i>`).join('')}</span>${d.every(Boolean)?'Alle Schritte geschafft':`Schritt ${d.indexOf(false)+1} von 3`} · ${s.lernen.length} Übersichten · ${s.fragen.length} Testfragen</div>
     <div class="score">${p.pruefBest!=null?p.pruefBest+' %':p.last!=null?p.last+' %':'<span class="muted small">neu</span>'}</div></button>`}
 function grouped(list,fn){const gs=[...new Set(list.map(s=>s.gruppe||''))];
@@ -297,9 +318,10 @@ function home(){
   if(!faecher.includes(FACH))FACH='Alle';
   const chips=`<div class="chips" role="group" aria-label="Lernfeld">${faecher.map(f=>`<button class="chip" aria-pressed="${f===FACH}" data-f="${esc(f)}">${esc(f)}</button>`).join('')}</div>`;
   if(FACH==='Alle'){
-    app.innerHTML=chips+`<div class="mods felder">${FELDER().map(f=>{const sets=SETS.filter(s=>s.fach===f),done=sets.filter(s=>stepsDone(s,prog(s)).every(Boolean)).length;
+    app.innerHTML=chips+testBanner()+`<div class="mods felder">${FELDER().map(f=>{const sets=SETS.filter(s=>s.fach===f),done=sets.filter(s=>stepsDone(s,prog(s)).every(Boolean)).length;
       return `<button class="mod feld" data-f="${esc(f)}"><span class="lbl">${esc(f)}</span><b>${esc(FELDNAMEN[f]||f)}</b><span class="muted small">${sets.length} ${sets.length===1?'Thema':'Themen'}${[...new Set(sets.map(s=>s.gruppe).filter(Boolean))].length?' · '+[...new Set(sets.map(s=>s.gruppe).filter(Boolean))].map(esc).join(' · '):''}</span><span class="bar"><i style="width:${sets.length?Math.round(done/sets.length*100):0}%"></i></span><span class="muted small">${done} von ${sets.length} fertig</span></button>`}).join('')||'<div class="empty">Noch keine Lernsets.</div>'}</div>`;
     app.querySelectorAll('.feld').forEach(b=>b.onclick=()=>{FACH=b.dataset.f;home()});
+    app.querySelectorAll('.tb').forEach(b=>b.onclick=()=>setView(SETS.find(s=>s.id===b.dataset.id)));
   }else{
     const list=SETS.filter(s=>s.fach===FACH);
     app.innerHTML=chips+`<div class="feldkopf"><span class="lbl">${esc(FACH)}</span><h2>${esc(FELDNAMEN[FACH]||FACH)}</h2></div>${grouped(list,setRow)||'<div class="empty">Noch keine Lernsets in diesem Lernfeld.</div>'}`;
@@ -359,7 +381,7 @@ function setView(s){
     {k:'test',t:'Testaufgaben',x:`${Math.min(s.fragen.length,TMAX)} Fragen zum Ankreuzen (zufällig aus ${s.fragen.length}) · ab 67 % geschafft`,st:p.best!=null?`Bestes Ergebnis: ${p.best} %`:'',on:s.fragen.length},
     {k:'pruefung',t:'Prüfung',x:`${pCount(s)} Aufgaben wie in der Arbeit · Note nach IHK-Schlüssel`,st:p.pruefBest!=null?`Bestes Ergebnis: ${p.pruefBest} % · ${noteTxt(p.pruefBest)}`:'',on:s.pruefung.length}];
   const next=steps.findIndex((x,i)=>!d[i]&&x.on);
-  app.innerHTML=`${back()}<h2 style="margin-top:8px">${esc(s.titel)}</h2><p class="muted small">${esc(s.fach)}${s.quelle?' · '+esc(s.quelle):''}</p>
+  app.innerHTML=`${back()}<h2 style="margin-top:8px">${esc(s.titel)}${testBadge(s)}</h2><p class="muted small">${esc(s.fach)}${s.quelle?' · '+esc(s.quelle):''}</p>
   <div class="path">${steps.map((x,i)=>`<button class="step ${i===0?'big':''} ${d[i]?'done':''} ${i===next?'next':''}" data-m="${x.k}" ${x.on?'':'disabled'}><span class="num">${d[i]?'✓':i+1}</span><span class="sb"><span class="sl">Schritt ${i+1}</span><b>${x.t}</b><span class="muted small">${x.x}</span>${x.st?`<span class="st">${x.st}</span>`:''}</span>${i===next?'<span class="go">Weiter →</span>':''}</button>`).join('')}</div>
   ${next<0?'<p class="allgood">Alle drei Schritte geschafft. Du bist bereit für die Arbeit!</p>':''}
   <div class="extras"><span class="lbl">Extras zum Üben</span><div class="xrow">
@@ -381,6 +403,7 @@ function lernen(s){
       return `<section class="blk">${h}<div class="tree${n>2?' many':''}${n>4?' vert':''}"><div style="--n:${n}${n>2&&n<5?`;min-width:${n*165}px`:''}"><div class="root">${esc(b.wurzel)}</div>
       <svg class="links" viewBox="0 0 100 40" preserveAspectRatio="none" aria-hidden="true">${b.aeste.map((_,i)=>`<line x1="50" y1="1" x2="${(i+.5)/n*100}" y2="40"/>`).join('')}</svg>
       <div class="branches">${b.aeste.map(a=>`<div class="br"><div class="bn">${esc(a.n)}</div>${a.d?`<p class="bd">${esc(a.d)}</p>`:''}${a.b?`<div class="bx"><span class="lbl">${a.d?'Beispiele':'Dazu gehören'}</span><ul>${li(a.b)}</ul></div>`:''}${a.x?`<p class="bd muted" style="margin:10px 0 0">${esc(a.x)}</p>`:''}</div>`).join('')}</div></div></div></section>`}
+    if(b.t==='skizze')return `<section class="blk">${h}${skizze(b)}</section>`;
     if(b.t==='liste')return `<section class="blk">${h}<ul class="checks">${li(b.punkte)}</ul></section>`;
     if(b.t==='merke')return `<section class="blk merke"><span class="tagm">Merke</span>${h}<p style="margin:0">${esc(b.text)}</p></section>`;
     if(b.t==='pc')return `<section class="blk">${h}<div class="pc"><div class="pro"><h4>+ Vorteile</h4><ul>${li(b.pro)}</ul></div><div class="con"><h4>− Nachteile</h4><ul>${li(b.contra)}</ul></div></div></section>`;

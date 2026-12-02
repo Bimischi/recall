@@ -1,0 +1,19 @@
+{
+"id":"beispiel",
+"fach":"Beispiel",
+"titel":"So funktioniert Recall",
+"karten":[
+{"v":"Was passiert, wenn du auf eine Karteikarte klickst?","r":"Sie dreht sich um und zeigt die Antwort."},
+{"v":"Wohin kommen Karten, bei denen du „Nochmal“ wählst?","r":"Ans Ende des Stapels. Sie kommen in derselben Runde wieder."},
+{"v":"Wo wird dein Fortschritt gespeichert?","r":"In diesem Browser auf deinem Gerät."}
+],
+"fragen":[
+{"f":"Welche Taste dreht eine Karteikarte um?","a":["Leertaste","Escape","Tab","F5"],"k":0,"e":"Leertaste oder Klick auf die Karte."},
+{"f":"Was macht „Fehler wiederholen“?","a":["Es fragt nur die Fragen ab, die du zuletzt falsch hattest","Es löscht alle Ergebnisse","Es startet einen neuen Test mit neuen Fragen","Es zeigt die Lösungen ohne Fragen"],"k":0,"e":"Falsch beantwortete Fragen werden gemerkt, bis du sie richtig hast."},
+{"f":"Ab wie viel Prozent zeigt die Seite die Note 1 an?","a":["92 %","100 %","85 %","75 %"],"k":0,"e":"Richtwert-Skala: 92 / 81 / 67 / 50 / 30 %."}
+],
+"frei":[
+{"f":"Erkläre in eigenen Worten, wie du mit Karteikarten lernst.","l":"Frage lesen, Antwort im Kopf formulieren, umdrehen, ehrlich bewerten. Was du nicht wusstest, kommt nochmal dran."},
+{"f":"Warum lohnt es sich, Antworten selbst aufzuschreiben?","l":"Selbst formulieren zeigt, ob du es wirklich verstanden hast, statt es nur wiederzuerkennen."}
+]
+}
